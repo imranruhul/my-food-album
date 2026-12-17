@@ -58,3 +58,6 @@ node_modules/
 .env
 .env.*
 
+
+# the list of setting names (no values) is safe to share
+!.env.example
