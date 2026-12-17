@@ -1,0 +1,14 @@
+{
+  "_readme": "The short profile that opens from 'Made by Imran Ruhul' at the bottom right of the site. Edit freely. Leave 'about' or 'photo' empty to hide them. 'photo' is a file in the public folder, for example 'profile/imran.jpg'. Each link needs a label and a full address starting with https://",
+  "name": "Imran Ruhul",
+  "role": {
+    "bn": "“আমার খাবারের অ্যালবাম”-এর নির্মাতা",
+    "en": "Maker of My Food Album"
+  },
+  "about": {
+    "bn": "",
+    "en": ""
+  },
+  "photo": "",
+  "links": []
+}

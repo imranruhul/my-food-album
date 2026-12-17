@@ -1,0 +1,1023 @@
+{
+  "_readme": "Draft Italian dishes. Same rules as bangladeshi.json. 'style' is used in the photo prompts. A dish with rights.status 'awaiting-photo' stays off the site until its photo is imported.",
+  "style": "Italian",
+  "dishes": [
+    {
+      "id": "margherita-pizza",
+      "photoNo": 117,
+      "name": {
+        "bn": "মার্গারিটা পিৎজা",
+        "en": "Margherita Pizza"
+      },
+      "aliases": [],
+      "subcategory": "bread",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 40,
+      "description": {
+        "bn": "",
+        "en": "A whole round pizza with tomato sauce, melted mozzarella and basil leaves."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/margherita-pizza.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (117-margherita-pizza.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "calzone",
+      "photoNo": 118,
+      "name": {
+        "bn": "কালজোনে",
+        "en": "Calzone"
+      },
+      "aliases": [],
+      "subcategory": "bread",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 39,
+      "description": {
+        "bn": "",
+        "en": "A folded half-moon baked pizza, golden, with a little tomato sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/calzone.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (118-calzone.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "focaccia",
+      "photoNo": 119,
+      "name": {
+        "bn": "ফোকাচিয়া",
+        "en": "Focaccia"
+      },
+      "aliases": [],
+      "subcategory": "bread",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 38,
+      "description": {
+        "bn": "",
+        "en": "Thick golden flatbread squares with rosemary and coarse salt."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/focaccia.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (119-focaccia.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "bruschetta",
+      "photoNo": 120,
+      "name": {
+        "bn": "ব্রুশেটা",
+        "en": "Bruschetta"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 37,
+      "description": {
+        "bn": "",
+        "en": "Toasted bread slices topped with chopped tomato and basil."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/bruschetta.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (120-bruschetta.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "arancini",
+      "photoNo": 121,
+      "name": {
+        "bn": "আরানচিনি",
+        "en": "Arancini"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 36,
+      "description": {
+        "bn": "",
+        "en": "Golden fried rice balls, one cut open to show melted cheese."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/arancini.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (121-arancini.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "lasagna",
+      "photoNo": 122,
+      "name": {
+        "bn": "লাজানিয়া",
+        "en": "Lasagna"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 35,
+      "description": {
+        "bn": "",
+        "en": "A square slice of layered pasta with beef sauce, white sauce and browned cheese."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/lasagna.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (122-lasagna.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "spaghetti-bolognese",
+      "photoNo": 123,
+      "name": {
+        "bn": "স্প্যাগেটি বোলোনিজ",
+        "en": "Spaghetti Bolognese"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 34,
+      "description": {
+        "bn": "",
+        "en": "Spaghetti topped with minced beef and tomato sauce and grated cheese."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/spaghetti-bolognese.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (123-spaghetti-bolognese.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "penne-arrabbiata",
+      "photoNo": 124,
+      "name": {
+        "bn": "পেনে আরাবিয়াতা",
+        "en": "Penne Arrabbiata"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 33,
+      "description": {
+        "bn": "",
+        "en": "Penne pasta in a spicy red tomato sauce with chilli flakes and parsley."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/penne-arrabbiata.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (124-penne-arrabbiata.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "pesto-pasta",
+      "photoNo": 125,
+      "name": {
+        "bn": "পেস্তো পাস্তা",
+        "en": "Pesto Pasta"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 32,
+      "description": {
+        "bn": "",
+        "en": "Pasta coated in green basil pesto with pine nuts."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/pesto-pasta.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (125-pesto-pasta.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "aglio-olio",
+      "photoNo": 126,
+      "name": {
+        "bn": "স্প্যাগেটি আলিও অলিও",
+        "en": "Spaghetti Aglio e Olio"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 31,
+      "description": {
+        "bn": "",
+        "en": "Spaghetti with olive oil, sliced garlic, chilli flakes and parsley."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/aglio-olio.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (126-aglio-olio.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "seafood-pasta",
+      "photoNo": 127,
+      "name": {
+        "bn": "সিফুড পাস্তা",
+        "en": "Seafood Spaghetti"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 30,
+      "description": {
+        "bn": "",
+        "en": "Spaghetti with prawns, mussels and clams in a light tomato sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/seafood-pasta.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (127-seafood-pasta.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "ravioli",
+      "photoNo": 128,
+      "name": {
+        "bn": "রাভিওলি",
+        "en": "Ravioli"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 29,
+      "description": {
+        "bn": "",
+        "en": "Square stuffed pasta parcels in butter and sage with grated cheese."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/ravioli.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (128-ravioli.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "gnocchi",
+      "photoNo": 129,
+      "name": {
+        "bn": "নিয়োকি",
+        "en": "Gnocchi"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 28,
+      "description": {
+        "bn": "",
+        "en": "Small soft potato dumplings in tomato sauce with basil."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/gnocchi.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (129-gnocchi.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "mushroom-risotto",
+      "photoNo": 130,
+      "name": {
+        "bn": "মাশরুম রিসোত্তো",
+        "en": "Mushroom Risotto"
+      },
+      "aliases": [],
+      "subcategory": "rice",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 27,
+      "description": {
+        "bn": "",
+        "en": "Creamy rice with sliced mushrooms and parsley."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/mushroom-risotto.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (130-mushroom-risotto.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "minestrone",
+      "photoNo": 131,
+      "name": {
+        "bn": "মিনেস্ত্রোনে স্যুপ",
+        "en": "Minestrone"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 26,
+      "description": {
+        "bn": "",
+        "en": "Thick vegetable soup with beans and small pasta."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/minestrone.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (131-minestrone.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "caprese-salad",
+      "photoNo": 132,
+      "name": {
+        "bn": "কাপ্রেজে সালাদ",
+        "en": "Caprese Salad"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 25,
+      "description": {
+        "bn": "",
+        "en": "Alternating slices of tomato and white mozzarella with basil leaves and olive oil."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/caprese-salad.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (132-caprese-salad.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "eggplant-parmigiana",
+      "photoNo": 133,
+      "name": {
+        "bn": "বেগুনের পারমিজানা",
+        "en": "Eggplant Parmigiana"
+      },
+      "aliases": [],
+      "subcategory": "veg",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 24,
+      "description": {
+        "bn": "",
+        "en": "Baked layers of aubergine, tomato sauce and melted cheese."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/eggplant-parmigiana.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (133-eggplant-parmigiana.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "tiramisu",
+      "photoNo": 134,
+      "name": {
+        "bn": "তিরামিসু",
+        "en": "Tiramisu"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 23,
+      "description": {
+        "bn": "",
+        "en": "A square slice of layered coffee and cream dessert dusted with cocoa."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/tiramisu.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (134-tiramisu.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "panna-cotta",
+      "photoNo": 135,
+      "name": {
+        "bn": "পান্না কোত্তা",
+        "en": "Panna Cotta"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 22,
+      "description": {
+        "bn": "",
+        "en": "A white set cream pudding with red berry sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/panna-cotta.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (135-panna-cotta.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "cannoli",
+      "photoNo": 136,
+      "name": {
+        "bn": "ক্যানোলি",
+        "en": "Cannoli"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 21,
+      "description": {
+        "bn": "",
+        "en": "Crisp pastry tubes filled with sweet ricotta, the ends dipped in pistachio."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/cannoli.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (136-cannoli.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "gelato",
+      "photoNo": 137,
+      "name": {
+        "bn": "জেলাতো",
+        "en": "Gelato"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 20,
+      "description": {
+        "bn": "",
+        "en": "Three scoops of gelato: pistachio, chocolate and strawberry."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/gelato.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (137-gelato.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "espresso",
+      "photoNo": 138,
+      "name": {
+        "bn": "এসপ্রেসো",
+        "en": "Espresso"
+      },
+      "aliases": [],
+      "subcategory": "drink",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 19,
+      "description": {
+        "bn": "",
+        "en": "A small cup of dark espresso coffee with golden crema."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/espresso.jpg",
+        "vessel": "cup"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (138-espresso.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "cappuccino",
+      "photoNo": 139,
+      "name": {
+        "bn": "ক্যাপুচিনো",
+        "en": "Cappuccino"
+      },
+      "aliases": [],
+      "subcategory": "drink",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 18,
+      "description": {
+        "bn": "",
+        "en": "Coffee with thick milk foam and a leaf pattern on top."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/cappuccino.jpg",
+        "vessel": "cup"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (139-cappuccino.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "spaghetti-carbonara",
+      "photoNo": 214,
+      "name": {
+        "bn": "স্প্যাগেটি কার্বোনারা",
+        "en": "Spaghetti Carbonara (Beef Bacon)"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 17,
+      "description": {
+        "bn": "",
+        "en": "Spaghetti in a creamy egg and cheese sauce with crisp pieces of beef bacon and cracked black pepper."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/spaghetti-carbonara.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (214-spaghetti-carbonara.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "fettuccine-alfredo",
+      "photoNo": 215,
+      "name": {
+        "bn": "ফেটুচিনি আলফ্রেডো",
+        "en": "Fettuccine Alfredo"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 16,
+      "description": {
+        "bn": "",
+        "en": "Ribbons of fettuccine in a smooth creamy butter and parmesan sauce, sprinkled with chopped parsley."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/fettuccine-alfredo.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (215-fettuccine-alfredo.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chicken-parmigiana",
+      "photoNo": 216,
+      "name": {
+        "bn": "চিকেন পারমিজানা",
+        "en": "Chicken Parmigiana"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "italian"
+      ],
+      "occasions": [],
+      "popular": 15,
+      "description": {
+        "bn": "",
+        "en": "A breaded chicken cutlet topped with tomato sauce and melted golden mozzarella, with a few basil leaves."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/chicken-parmigiana.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (216-chicken-parmigiana.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    }
+  ]
+}

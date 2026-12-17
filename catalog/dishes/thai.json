@@ -1,0 +1,984 @@
+{
+  "_readme": "Draft Thai dishes. Same rules as bangladeshi.json. 'style' is used in the photo prompts. A dish with rights.status 'awaiting-photo' stays off the site until its photo is imported.",
+  "style": "Thai",
+  "dishes": [
+    {
+      "id": "pad-thai",
+      "photoNo": 164,
+      "name": {
+        "bn": "প্যাড থাই",
+        "en": "Pad Thai"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 40,
+      "description": {
+        "bn": "",
+        "en": "Stir-fried flat rice noodles with prawns, egg, bean sprouts and crushed peanuts, with a lime wedge."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/pad-thai.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (164-pad-thai.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "tom-yum",
+      "photoNo": 165,
+      "name": {
+        "bn": "টম ইয়াম স্যুপ",
+        "en": "Tom Yum Soup"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 39,
+      "description": {
+        "bn": "",
+        "en": "Hot and sour clear red soup with prawns, mushrooms, lemongrass and chilli."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/tom-yum.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (165-tom-yum.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "green-curry",
+      "photoNo": 166,
+      "name": {
+        "bn": "থাই গ্রিন কারি",
+        "en": "Thai Green Curry"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 38,
+      "description": {
+        "bn": "",
+        "en": "Chicken and Thai aubergine in a pale green coconut curry with basil leaves."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/green-curry.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (166-green-curry.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "red-curry",
+      "photoNo": 167,
+      "name": {
+        "bn": "থাই রেড কারি",
+        "en": "Thai Red Curry"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 37,
+      "description": {
+        "bn": "",
+        "en": "Chicken and bamboo shoots in a red coconut curry with basil leaves."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/red-curry.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (167-red-curry.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "massaman-curry",
+      "photoNo": 168,
+      "name": {
+        "bn": "মাসামান কারি",
+        "en": "Massaman Curry"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 36,
+      "description": {
+        "bn": "",
+        "en": "Beef, potato and peanuts in a rich brown coconut curry."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/massaman-curry.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (168-massaman-curry.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "panang-curry",
+      "photoNo": 169,
+      "name": {
+        "bn": "পানাং কারি",
+        "en": "Panang Curry"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 35,
+      "description": {
+        "bn": "",
+        "en": "Sliced beef in a thick red-brown coconut curry topped with fine strips of lime leaf."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/panang-curry.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (169-panang-curry.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "som-tam",
+      "photoNo": 170,
+      "name": {
+        "bn": "সোম তাম",
+        "en": "Som Tam (Green Papaya Salad)"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 34,
+      "description": {
+        "bn": "",
+        "en": "Shredded green papaya salad with tomato, long beans, peanuts and chilli."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/som-tam.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (170-som-tam.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "tom-kha-gai",
+      "photoNo": 171,
+      "name": {
+        "bn": "টম খা গাই",
+        "en": "Tom Kha Gai"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 33,
+      "description": {
+        "bn": "",
+        "en": "Creamy white coconut soup with chicken, mushrooms and galangal."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/tom-kha-gai.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (171-tom-kha-gai.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "pad-kra-pao",
+      "photoNo": 172,
+      "name": {
+        "bn": "প্যাড ক্রাপাও",
+        "en": "Pad Kra Pao"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 32,
+      "description": {
+        "bn": "",
+        "en": "Minced chicken stir-fried with holy basil and chilli, served with rice and a fried egg."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/pad-kra-pao.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (172-pad-kra-pao.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "thai-fried-rice",
+      "photoNo": 173,
+      "name": {
+        "bn": "থাই ফ্রায়েড রাইস",
+        "en": "Thai Fried Rice"
+      },
+      "aliases": [],
+      "subcategory": "rice",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 31,
+      "description": {
+        "bn": "",
+        "en": "Fried rice with egg and prawns, with cucumber slices and a lime wedge."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/thai-fried-rice.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (173-thai-fried-rice.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "pineapple-fried-rice",
+      "photoNo": 174,
+      "name": {
+        "bn": "পাইনঅ্যাপল ফ্রায়েড রাইস",
+        "en": "Pineapple Fried Rice"
+      },
+      "aliases": [],
+      "subcategory": "rice",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 30,
+      "description": {
+        "bn": "",
+        "en": "Yellow fried rice with pineapple pieces, prawns, cashew nuts and raisins."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/pineapple-fried-rice.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (174-pineapple-fried-rice.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "pad-see-ew",
+      "photoNo": 175,
+      "name": {
+        "bn": "প্যাড সি ইউ",
+        "en": "Pad See Ew"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 29,
+      "description": {
+        "bn": "",
+        "en": "Wide flat rice noodles stir-fried dark with soy sauce, chicken, egg and Chinese broccoli."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/pad-see-ew.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (175-pad-see-ew.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "khao-soi",
+      "photoNo": 176,
+      "name": {
+        "bn": "খাও সয়",
+        "en": "Khao Soi"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 28,
+      "description": {
+        "bn": "",
+        "en": "Egg noodles in yellow coconut curry soup with a chicken drumstick, topped with crispy fried noodles."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/khao-soi.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (176-khao-soi.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chicken-satay",
+      "photoNo": 177,
+      "name": {
+        "bn": "চিকেন সাতে",
+        "en": "Chicken Satay"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 27,
+      "description": {
+        "bn": "",
+        "en": "Grilled chicken skewers with a small bowl of peanut sauce and cucumber relish."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/chicken-satay.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (177-chicken-satay.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "thai-spring-roll",
+      "photoNo": 178,
+      "name": {
+        "bn": "থাই স্প্রিং রোল",
+        "en": "Thai Spring Rolls"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 26,
+      "description": {
+        "bn": "",
+        "en": "Golden fried spring rolls with a small bowl of sweet chilli sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/thai-spring-roll.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (178-thai-spring-roll.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "thai-fish-cake",
+      "photoNo": 179,
+      "name": {
+        "bn": "থাই ফিশ কেক",
+        "en": "Thai Fish Cakes"
+      },
+      "aliases": [],
+      "subcategory": "fish",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 25,
+      "description": {
+        "bn": "",
+        "en": "Small round fried fish cakes with a cucumber and sweet chilli dip."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/thai-fish-cake.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (179-thai-fish-cake.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "thai-steamed-fish",
+      "photoNo": 180,
+      "name": {
+        "bn": "লেবু-রসুনে ভাপা মাছ",
+        "en": "Steamed Fish with Lime and Garlic"
+      },
+      "aliases": [],
+      "subcategory": "fish",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 24,
+      "description": {
+        "bn": "",
+        "en": "A whole steamed sea bass in lime, garlic and chilli broth."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/thai-steamed-fish.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (180-thai-steamed-fish.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "larb",
+      "photoNo": 181,
+      "name": {
+        "bn": "লার্ব",
+        "en": "Larb"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 23,
+      "description": {
+        "bn": "",
+        "en": "Warm minced chicken salad with mint, shallots, lime and toasted rice."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/larb.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (181-larb.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "mango-sticky-rice",
+      "photoNo": 182,
+      "name": {
+        "bn": "ম্যাঙ্গো স্টিকি রাইস",
+        "en": "Mango Sticky Rice"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 22,
+      "description": {
+        "bn": "",
+        "en": "Sliced ripe mango beside sweet sticky rice with coconut cream."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/mango-sticky-rice.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (182-mango-sticky-rice.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "thai-iced-tea",
+      "photoNo": 183,
+      "name": {
+        "bn": "থাই আইসড টি",
+        "en": "Thai Iced Tea"
+      },
+      "aliases": [],
+      "subcategory": "drink",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 21,
+      "description": {
+        "bn": "",
+        "en": "Orange milk tea over ice."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/thai-iced-tea.jpg",
+        "vessel": "glass"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (183-thai-iced-tea.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "khao-man-gai",
+      "photoNo": 209,
+      "name": {
+        "bn": "খাও মান গাই",
+        "en": "Khao Man Gai (Chicken Rice)"
+      },
+      "aliases": [],
+      "subcategory": "rice",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 20,
+      "description": {
+        "bn": "",
+        "en": "Sliced poached chicken on fragrant rice cooked in chicken stock, with cucumber slices and a small bowl of ginger-soy sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/khao-man-gai.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (209-khao-man-gai.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "gai-yang",
+      "photoNo": 210,
+      "name": {
+        "bn": "গাই ইয়াং",
+        "en": "Gai Yang (Grilled Chicken)"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 19,
+      "description": {
+        "bn": "",
+        "en": "Golden grilled marinated chicken pieces with a small bowl of sweet chilli dipping sauce and a little sticky rice."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/gai-yang.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (210-gai-yang.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "yam-woon-sen",
+      "photoNo": 211,
+      "name": {
+        "bn": "ইয়াম উন সেন",
+        "en": "Yam Woon Sen (Glass Noodle Salad)"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 18,
+      "description": {
+        "bn": "",
+        "en": "Glass noodle salad with prawns, minced chicken, tomato, red onion, celery and coriander in a lime and chilli dressing."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/yam-woon-sen.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (211-yam-woon-sen.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "pad-pak-boong",
+      "photoNo": 212,
+      "name": {
+        "bn": "প্যাড পাক বুং",
+        "en": "Pad Pak Boong (Stir-fried Morning Glory)"
+      },
+      "aliases": [],
+      "subcategory": "veg",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 17,
+      "description": {
+        "bn": "",
+        "en": "Stir-fried morning glory (water spinach) with garlic and red chilli in a glossy savoury sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/pad-pak-boong.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (212-pad-pak-boong.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "thai-coconut-ice-cream",
+      "photoNo": 213,
+      "name": {
+        "bn": "থাই কোকোনাট আইসক্রিম",
+        "en": "Thai Coconut Ice Cream"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "thai"
+      ],
+      "occasions": [],
+      "popular": 16,
+      "description": {
+        "bn": "",
+        "en": "Scoops of white coconut ice cream topped with roasted peanuts and a little sticky rice."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/thai-coconut-ice-cream.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (213-thai-coconut-ice-cream.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    }
+  ]
+}

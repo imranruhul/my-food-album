@@ -1,0 +1,1106 @@
+{
+  "_readme": "Draft American dishes. Same rules as bangladeshi.json. 'style' is used in the photo prompts. 'photoNo' is the dish's permanent number in DISH-PHOTO-PROMPTS.md: never change it. A dish with rights.status 'awaiting-photo' stays off the site until its photo is imported, and the whole country stays off until its status in categories.json is 'published'.",
+  "style": "American",
+  "dishes": [
+    {
+      "id": "cheeseburger",
+      "photoNo": 276,
+      "name": {
+        "bn": "চিজবার্গার",
+        "en": "Cheeseburger"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 40,
+      "description": {
+        "bn": "",
+        "en": "A tall beef cheeseburger with melted cheddar, lettuce, tomato and red onion in a sesame bun, with a few fries."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/cheeseburger.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (276-cheeseburger.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "hot-dog",
+      "photoNo": 277,
+      "name": {
+        "bn": "হট ডগ",
+        "en": "Hot Dog"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 39,
+      "description": {
+        "bn": "",
+        "en": "A beef frankfurter in a soft long bun with yellow mustard, ketchup and chopped onion."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/hot-dog.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (277-hot-dog.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "bbq-beef-ribs",
+      "photoNo": 278,
+      "name": {
+        "bn": "বারবিকিউ বিফ রিবস",
+        "en": "BBQ Beef Ribs"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 38,
+      "description": {
+        "bn": "",
+        "en": "A rack of glazed smoky barbecue beef ribs with charred edges and a small pot of barbecue sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/bbq-beef-ribs.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (278-bbq-beef-ribs.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "buffalo-wings",
+      "photoNo": 279,
+      "name": {
+        "bn": "বাফেলো উইংস",
+        "en": "Buffalo Wings"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 37,
+      "description": {
+        "bn": "",
+        "en": "Glossy orange-red spicy chicken wings with celery sticks and a small bowl of white dip."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/buffalo-wings.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (279-buffalo-wings.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "southern-fried-chicken",
+      "photoNo": 280,
+      "name": {
+        "bn": "সাদার্ন ফ্রাইড চিকেন",
+        "en": "Southern Fried Chicken"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 36,
+      "description": {
+        "bn": "",
+        "en": "Pieces of crunchy golden buttermilk fried chicken."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/southern-fried-chicken.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (280-southern-fried-chicken.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "mac-and-cheese",
+      "photoNo": 281,
+      "name": {
+        "bn": "ম্যাক অ্যান্ড চিজ",
+        "en": "Mac and Cheese"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 35,
+      "description": {
+        "bn": "",
+        "en": "Creamy baked macaroni and cheese with a golden crumb top."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/mac-and-cheese.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (281-mac-and-cheese.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "cornbread",
+      "photoNo": 282,
+      "name": {
+        "bn": "কর্নব্রেড",
+        "en": "Cornbread"
+      },
+      "aliases": [],
+      "subcategory": "bread",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 34,
+      "description": {
+        "bn": "",
+        "en": "Squares of golden yellow cornbread with a pat of butter."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/cornbread.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (282-cornbread.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "apple-pie",
+      "photoNo": 283,
+      "name": {
+        "bn": "অ্যাপল পাই",
+        "en": "Apple Pie"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 33,
+      "description": {
+        "bn": "",
+        "en": "A whole golden lattice-top apple pie with cinnamon apple filling showing between the strips."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/apple-pie.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (283-apple-pie.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "pancakes",
+      "photoNo": 284,
+      "name": {
+        "bn": "প্যানকেক",
+        "en": "Pancakes with Maple Syrup"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 32,
+      "description": {
+        "bn": "",
+        "en": "A stack of fluffy pancakes with melting butter, maple syrup and blueberries."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/pancakes.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (284-pancakes.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "clam-chowder",
+      "photoNo": 285,
+      "name": {
+        "bn": "ক্ল্যাম চাউডার",
+        "en": "Clam Chowder"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 31,
+      "description": {
+        "bn": "",
+        "en": "Thick creamy white clam chowder with potato cubes, clams and parsley, with oyster crackers."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/clam-chowder.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (285-clam-chowder.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "philly-cheesesteak",
+      "photoNo": 286,
+      "name": {
+        "bn": "ফিলি চিজস্টেক",
+        "en": "Philly Cheesesteak"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 30,
+      "description": {
+        "bn": "",
+        "en": "A long roll filled with thin-sliced grilled beef, fried onions and melted cheese."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/philly-cheesesteak.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (286-philly-cheesesteak.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "caesar-salad",
+      "photoNo": 287,
+      "name": {
+        "bn": "সিজার সালাদ",
+        "en": "Chicken Caesar Salad"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 29,
+      "description": {
+        "bn": "",
+        "en": "Crisp romaine lettuce with grilled chicken slices, croutons, shaved parmesan and creamy dressing."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/caesar-salad.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (287-caesar-salad.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chili-con-carne",
+      "photoNo": 288,
+      "name": {
+        "bn": "চিলি কন কার্নে",
+        "en": "Chili con Carne"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 28,
+      "description": {
+        "bn": "",
+        "en": "Thick red beef and kidney bean chili topped with grated cheese and sour cream."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/chili-con-carne.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (288-chili-con-carne.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "meatloaf",
+      "photoNo": 289,
+      "name": {
+        "bn": "মিটলোফ",
+        "en": "Meatloaf"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 27,
+      "description": {
+        "bn": "",
+        "en": "Thick slices of glazed beef meatloaf with mashed potatoes and green beans."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/meatloaf.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (289-meatloaf.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "lobster-roll",
+      "photoNo": 290,
+      "name": {
+        "bn": "লবস্টার রোল",
+        "en": "Lobster Roll"
+      },
+      "aliases": [],
+      "subcategory": "fish",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 26,
+      "description": {
+        "bn": "",
+        "en": "A toasted buttery bun filled with chunks of pink lobster meat, with a lemon wedge."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/lobster-roll.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (290-lobster-roll.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "jambalaya",
+      "photoNo": 291,
+      "name": {
+        "bn": "জাম্বালায়া",
+        "en": "Jambalaya"
+      },
+      "aliases": [],
+      "subcategory": "rice",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 25,
+      "description": {
+        "bn": "",
+        "en": "Spiced red rice with chicken, prawns, peppers, celery and spring onion."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/jambalaya.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (291-jambalaya.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "crab-cakes",
+      "photoNo": 292,
+      "name": {
+        "bn": "ক্র্যাব কেক",
+        "en": "Crab Cakes"
+      },
+      "aliases": [],
+      "subcategory": "fish",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 24,
+      "description": {
+        "bn": "",
+        "en": "Golden pan-fried crab cakes with a lemon wedge and a small bowl of creamy sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/crab-cakes.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (292-crab-cakes.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "onion-rings",
+      "photoNo": 293,
+      "name": {
+        "bn": "অনিয়ন রিংস",
+        "en": "Onion Rings"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 23,
+      "description": {
+        "bn": "",
+        "en": "A pile of crisp golden battered onion rings with ketchup."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/onion-rings.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (293-onion-rings.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "sloppy-joe",
+      "photoNo": 294,
+      "name": {
+        "bn": "স্লপি জো",
+        "en": "Sloppy Joe"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 22,
+      "description": {
+        "bn": "",
+        "en": "A soft bun overflowing with saucy minced beef in a sweet tomato sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/sloppy-joe.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (294-sloppy-joe.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "grilled-cheese",
+      "photoNo": 295,
+      "name": {
+        "bn": "গ্রিলড চিজ স্যান্ডউইচ",
+        "en": "Grilled Cheese Sandwich"
+      },
+      "aliases": [],
+      "subcategory": "bread",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 21,
+      "description": {
+        "bn": "",
+        "en": "A golden toasted sandwich cut diagonally, with melted cheese stretching out, beside a small cup of tomato soup."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/grilled-cheese.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (295-grilled-cheese.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "bagel",
+      "photoNo": 296,
+      "name": {
+        "bn": "ব্যাগেল",
+        "en": "Bagel with Cream Cheese"
+      },
+      "aliases": [],
+      "subcategory": "bread",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 20,
+      "description": {
+        "bn": "",
+        "en": "A sesame bagel cut in half and spread with cream cheese."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/bagel.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (296-bagel.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "brownies",
+      "photoNo": 297,
+      "name": {
+        "bn": "ব্রাউনি",
+        "en": "Brownies"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 19,
+      "description": {
+        "bn": "",
+        "en": "Squares of fudgy chocolate brownie with a crackly top."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/brownies.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (297-brownies.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "new-york-cheesecake",
+      "photoNo": 298,
+      "name": {
+        "bn": "নিউ ইয়র্ক চিজকেক",
+        "en": "New York Cheesecake"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 18,
+      "description": {
+        "bn": "",
+        "en": "A tall slice of creamy baked cheesecake on a biscuit base with strawberry sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/new-york-cheesecake.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (298-new-york-cheesecake.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chocolate-chip-cookies",
+      "photoNo": 299,
+      "name": {
+        "bn": "চকলেট চিপ কুকি",
+        "en": "Chocolate Chip Cookies"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 17,
+      "description": {
+        "bn": "",
+        "en": "Round golden chocolate chip cookies with melting chocolate pieces."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/chocolate-chip-cookies.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (299-chocolate-chip-cookies.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "donuts",
+      "photoNo": 300,
+      "name": {
+        "bn": "ডোনাট",
+        "en": "Donuts"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 16,
+      "description": {
+        "bn": "",
+        "en": "Ring donuts with pink and chocolate glaze and colourful sprinkles."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/donuts.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (300-donuts.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "milkshake",
+      "photoNo": 301,
+      "name": {
+        "bn": "মিল্কশেক",
+        "en": "Milkshake"
+      },
+      "aliases": [],
+      "subcategory": "drink",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 15,
+      "description": {
+        "bn": "",
+        "en": "A thick chocolate milkshake topped with whipped cream and a cherry, seen from above."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/milkshake.jpg",
+        "vessel": "glass"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (301-milkshake.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "pumpkin-pie",
+      "photoNo": 302,
+      "name": {
+        "bn": "পামকিন পাই",
+        "en": "Pumpkin Pie"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 14,
+      "description": {
+        "bn": "",
+        "en": "A whole smooth orange pumpkin pie with a crimped crust and a dollop of whipped cream."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/pumpkin-pie.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (302-pumpkin-pie.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "roast-turkey",
+      "photoNo": 303,
+      "name": {
+        "bn": "রোস্ট টার্কি",
+        "en": "Roast Turkey"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "american"
+      ],
+      "occasions": [],
+      "popular": 13,
+      "description": {
+        "bn": "",
+        "en": "Slices of roast turkey with gravy, cranberry sauce, stuffing and roasted vegetables."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/roast-turkey.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (303-roast-turkey.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    }
+  ]
+}

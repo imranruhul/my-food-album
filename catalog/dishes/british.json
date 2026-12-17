@@ -1,0 +1,1066 @@
+{
+  "_readme": "Draft British dishes. Same rules as bangladeshi.json. 'style' is used in the photo prompts. 'photoNo' is the dish's permanent number in DISH-PHOTO-PROMPTS.md: never change it. A dish with rights.status 'awaiting-photo' stays off the site until its photo is imported, and the whole country stays off until its status in categories.json is 'published'.",
+  "style": "British",
+  "dishes": [
+    {
+      "id": "fish-and-chips",
+      "photoNo": 304,
+      "name": {
+        "bn": "ফিশ অ্যান্ড চিপস",
+        "en": "Fish and Chips"
+      },
+      "aliases": [],
+      "subcategory": "fish",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 40,
+      "description": {
+        "bn": "",
+        "en": "A large battered fried fish fillet with thick chips, mushy peas, tartare sauce and a lemon wedge."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/fish-and-chips.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (304-fish-and-chips.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "shepherds-pie",
+      "photoNo": 305,
+      "name": {
+        "bn": "শেফার্ডস পাই",
+        "en": "Shepherd's Pie"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 39,
+      "description": {
+        "bn": "",
+        "en": "Minced lamb and vegetables under a golden ridged mashed potato top, one spoonful taken out."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/shepherds-pie.jpg",
+        "vessel": "clay"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (305-shepherds-pie.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "sunday-roast",
+      "photoNo": 306,
+      "name": {
+        "bn": "সানডে রোস্ট",
+        "en": "Sunday Roast"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 38,
+      "description": {
+        "bn": "",
+        "en": "Slices of roast beef with Yorkshire pudding, roast potatoes, carrots, peas and gravy."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/sunday-roast.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (306-sunday-roast.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "yorkshire-pudding",
+      "photoNo": 307,
+      "name": {
+        "bn": "ইয়র্কশায়ার পুডিং",
+        "en": "Yorkshire Pudding"
+      },
+      "aliases": [],
+      "subcategory": "bread",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 37,
+      "description": {
+        "bn": "",
+        "en": "Tall puffed golden Yorkshire puddings with a little gravy."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/yorkshire-pudding.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (307-yorkshire-pudding.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "full-english-breakfast",
+      "photoNo": 308,
+      "name": {
+        "bn": "ফুল ইংলিশ ব্রেকফাস্ট",
+        "en": "Full English Breakfast"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 36,
+      "description": {
+        "bn": "",
+        "en": "Fried eggs, beef sausages, baked beans, grilled tomato, mushrooms, hash brown and toast."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/full-english-breakfast.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (308-full-english-breakfast.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "beef-wellington",
+      "photoNo": 309,
+      "name": {
+        "bn": "বিফ ওয়েলিংটন",
+        "en": "Beef Wellington"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 35,
+      "description": {
+        "bn": "",
+        "en": "Slices of beef fillet wrapped in golden puff pastry with a mushroom layer, pink in the middle."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/beef-wellington.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (309-beef-wellington.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "steak-and-kidney-pie",
+      "photoNo": 310,
+      "name": {
+        "bn": "স্টেক অ্যান্ড কিডনি পাই",
+        "en": "Steak and Kidney Pie"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 34,
+      "description": {
+        "bn": "",
+        "en": "A golden shortcrust pie cut open to show rich beef and kidney in thick gravy."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/steak-and-kidney-pie.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (310-steak-and-kidney-pie.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "cornish-pasty",
+      "photoNo": 311,
+      "name": {
+        "bn": "কর্নিশ পেস্টি",
+        "en": "Cornish Pasty"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 33,
+      "description": {
+        "bn": "",
+        "en": "A golden half-moon pastry with a crimped edge, filled with beef, potato, swede and onion."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/cornish-pasty.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (311-cornish-pasty.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "bangers-and-mash",
+      "photoNo": 312,
+      "name": {
+        "bn": "ব্যাঙ্গার্স অ্যান্ড ম্যাশ",
+        "en": "Bangers and Mash"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 32,
+      "description": {
+        "bn": "",
+        "en": "Beef sausages on creamy mashed potato with onion gravy and peas."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/bangers-and-mash.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (312-bangers-and-mash.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "toad-in-the-hole",
+      "photoNo": 313,
+      "name": {
+        "bn": "টোড ইন দ্য হোল",
+        "en": "Toad in the Hole"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 31,
+      "description": {
+        "bn": "",
+        "en": "Beef sausages baked in a tall puffed golden Yorkshire pudding batter."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/toad-in-the-hole.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (313-toad-in-the-hole.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "ploughmans-lunch",
+      "photoNo": 314,
+      "name": {
+        "bn": "প্লাউম্যান'স লাঞ্চ",
+        "en": "Ploughman's Lunch"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 30,
+      "description": {
+        "bn": "",
+        "en": "Crusty bread, a wedge of cheddar, pickle, apple slices, salad and a boiled egg."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/ploughmans-lunch.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (314-ploughmans-lunch.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "scotch-egg",
+      "photoNo": 315,
+      "name": {
+        "bn": "স্কচ এগ",
+        "en": "Scotch Egg"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 29,
+      "description": {
+        "bn": "",
+        "en": "Boiled eggs wrapped in seasoned chicken sausage meat and breadcrumbs, one cut in half to show the yolk."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/scotch-egg.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (315-scotch-egg.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "sausage-roll",
+      "photoNo": 316,
+      "name": {
+        "bn": "চিকেন সসেজ রোল",
+        "en": "Chicken Sausage Roll"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 28,
+      "description": {
+        "bn": "",
+        "en": "Flaky golden puff pastry rolls filled with chicken sausage meat."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/sausage-roll.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (316-sausage-roll.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "welsh-rarebit",
+      "photoNo": 317,
+      "name": {
+        "bn": "ওয়েলশ রেয়ারবিট",
+        "en": "Welsh Rarebit"
+      },
+      "aliases": [],
+      "subcategory": "bread",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 27,
+      "description": {
+        "bn": "",
+        "en": "Thick toast topped with a bubbling golden mustard and cheese sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/welsh-rarebit.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (317-welsh-rarebit.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "crumpets",
+      "photoNo": 318,
+      "name": {
+        "bn": "ক্রাম্পেট",
+        "en": "Crumpets"
+      },
+      "aliases": [],
+      "subcategory": "bread",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 26,
+      "description": {
+        "bn": "",
+        "en": "Round toasted crumpets full of little holes, with melting butter."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/crumpets.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (318-crumpets.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "beans-on-toast",
+      "photoNo": 319,
+      "name": {
+        "bn": "বিনস অন টোস্ট",
+        "en": "Beans on Toast"
+      },
+      "aliases": [],
+      "subcategory": "bread",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 25,
+      "description": {
+        "bn": "",
+        "en": "Hot baked beans in tomato sauce poured over buttered toast."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/beans-on-toast.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (319-beans-on-toast.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "kedgeree",
+      "photoNo": 320,
+      "name": {
+        "bn": "কেজরি",
+        "en": "Kedgeree"
+      },
+      "aliases": [],
+      "subcategory": "rice",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 24,
+      "description": {
+        "bn": "",
+        "en": "Curried rice with flakes of smoked fish, quartered boiled eggs and parsley."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/kedgeree.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (320-kedgeree.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "cullen-skink",
+      "photoNo": 321,
+      "name": {
+        "bn": "কালেন স্কিংক",
+        "en": "Cullen Skink"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 23,
+      "description": {
+        "bn": "",
+        "en": "Thick creamy smoked haddock, potato and onion soup with parsley."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/cullen-skink.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (321-cullen-skink.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "lancashire-hotpot",
+      "photoNo": 322,
+      "name": {
+        "bn": "ল্যাঙ্কাশায়ার হটপট",
+        "en": "Lancashire Hotpot"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 22,
+      "description": {
+        "bn": "",
+        "en": "Lamb and onion stew under a top of overlapping crisp golden potato slices."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/lancashire-hotpot.jpg",
+        "vessel": "clay"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (322-lancashire-hotpot.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "cream-tea-scones",
+      "photoNo": 323,
+      "name": {
+        "bn": "স্কোন (ক্রিম টি)",
+        "en": "Scones with Jam and Cream"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 21,
+      "description": {
+        "bn": "",
+        "en": "Golden scones split open with strawberry jam and clotted cream."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/cream-tea-scones.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (323-cream-tea-scones.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "sticky-toffee-pudding",
+      "photoNo": 324,
+      "name": {
+        "bn": "স্টিকি টফি পুডিং",
+        "en": "Sticky Toffee Pudding"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 20,
+      "description": {
+        "bn": "",
+        "en": "A square of dark date sponge in glossy toffee sauce with a scoop of vanilla ice cream."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/sticky-toffee-pudding.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (324-sticky-toffee-pudding.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "eton-mess",
+      "photoNo": 325,
+      "name": {
+        "bn": "ইটন মেস",
+        "en": "Eton Mess"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 19,
+      "description": {
+        "bn": "",
+        "en": "Broken white meringue, whipped cream and fresh strawberries mixed together."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/eton-mess.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (325-eton-mess.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "trifle",
+      "photoNo": 326,
+      "name": {
+        "bn": "ট্রাইফল",
+        "en": "Trifle"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 18,
+      "description": {
+        "bn": "",
+        "en": "Layers of sponge, red jelly, custard and whipped cream topped with berries, seen from above."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/trifle.jpg",
+        "vessel": "glass"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (326-trifle.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "bread-and-butter-pudding",
+      "photoNo": 327,
+      "name": {
+        "bn": "ব্রেড অ্যান্ড বাটার পুডিং",
+        "en": "Bread and Butter Pudding"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 17,
+      "description": {
+        "bn": "",
+        "en": "Baked golden triangles of buttered bread with raisins set in creamy custard."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/bread-and-butter-pudding.jpg",
+        "vessel": "clay"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (327-bread-and-butter-pudding.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "victoria-sponge",
+      "photoNo": 328,
+      "name": {
+        "bn": "ভিক্টোরিয়া স্পঞ্জ কেক",
+        "en": "Victoria Sponge Cake"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 16,
+      "description": {
+        "bn": "",
+        "en": "A round sponge cake sandwiched with raspberry jam and cream, dusted with icing sugar."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/victoria-sponge.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (328-victoria-sponge.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "apple-crumble",
+      "photoNo": 329,
+      "name": {
+        "bn": "অ্যাপল ক্রাম্বল",
+        "en": "Apple Crumble"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 15,
+      "description": {
+        "bn": "",
+        "en": "Baked apple crumble with a golden crumbly top and a pool of yellow custard."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/apple-crumble.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (329-apple-crumble.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "english-breakfast-tea",
+      "photoNo": 330,
+      "name": {
+        "bn": "ইংলিশ ব্রেকফাস্ট টি",
+        "en": "English Breakfast Tea"
+      },
+      "aliases": [],
+      "subcategory": "drink",
+      "categories": [
+        "british"
+      ],
+      "occasions": [],
+      "popular": 14,
+      "description": {
+        "bn": "",
+        "en": "Strong milky tea in a white cup with a biscuit on the saucer."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/english-breakfast-tea.jpg",
+        "vessel": "cup"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (330-english-breakfast-tea.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    }
+  ]
+}

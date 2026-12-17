@@ -1,0 +1,416 @@
+{
+  "_readme": "Edit freely. 'status' is the on/off switch: 'published' shows the category, 'hidden' keeps it and all its dishes off the site (used for a country until all its photos are in), 'draft' is an unfinished idea. A published category whose dishes lack photos stops the site from starting and lists the missing ones. 'kind' is 'cuisine' (a country's food: its own album, and its own section, flag and ratio on the 'Foods I have eaten' plate), 'collection', 'region' (the local-food map album: each of its dishes needs a \"district\" from catalog/districts.json) or 'pool' (not an album: dishes that only appear in Today's Special, Party, Treat and Favourites). '\"standIns\": true' lets the category's dishes without a photo appear with a simple drawn picture instead of stopping the site. A cuisine also needs 'country' (flags drawn so far: bd, th, jp, in, it, tr, cn, kr, us, gb) for its flag and look, and a 'short' name such as 'থাই'. Order here is the order on the site.",
+  "subcategories": [
+    {
+      "id": "rice",
+      "name": {
+        "bn": "ভাত-বিরিয়ানি",
+        "en": "Rice & Biryani"
+      }
+    },
+    {
+      "id": "noodle",
+      "name": {
+        "bn": "নুডলস-পাস্তা",
+        "en": "Noodles & Pasta"
+      }
+    },
+    {
+      "id": "fish",
+      "name": {
+        "bn": "মাছ",
+        "en": "Fish"
+      }
+    },
+    {
+      "id": "meat",
+      "name": {
+        "bn": "মাংস ও ডিম",
+        "en": "Meat & Egg"
+      }
+    },
+    {
+      "id": "bhorta",
+      "name": {
+        "bn": "ভর্তা-ভাজি",
+        "en": "Bhorta & Bhaji"
+      }
+    },
+    {
+      "id": "veg",
+      "name": {
+        "bn": "ডাল-সবজি",
+        "en": "Dal & Vegetables"
+      }
+    },
+    {
+      "id": "soup",
+      "name": {
+        "bn": "স্যুপ-সালাদ",
+        "en": "Soup & Salad"
+      }
+    },
+    {
+      "id": "bread",
+      "name": {
+        "bn": "রুটি-পরোটা",
+        "en": "Breads"
+      }
+    },
+    {
+      "id": "snack",
+      "name": {
+        "bn": "নাস্তা",
+        "en": "Snacks"
+      }
+    },
+    {
+      "id": "pitha",
+      "name": {
+        "bn": "পিঠা",
+        "en": "Pitha"
+      }
+    },
+    {
+      "id": "sweet",
+      "name": {
+        "bn": "মিষ্টি",
+        "en": "Sweets"
+      }
+    },
+    {
+      "id": "drink",
+      "name": {
+        "bn": "পানীয়",
+        "en": "Drinks"
+      }
+    }
+  ],
+  "categories": [
+    {
+      "id": "bangladeshi",
+      "kind": "cuisine",
+      "status": "published",
+      "country": "bd",
+      "short": {
+        "bn": "বাংলাদেশি",
+        "en": "Bangladeshi"
+      },
+      "name": {
+        "bn": "বাংলাদেশি খাবার",
+        "en": "Bangladeshi Food"
+      },
+      "blurb": {
+        "bn": "জীবনে কত রকম দেশি খাবার চেখে দেখেছেন?",
+        "en": "How many Bangladeshi dishes have you tasted so far?"
+      },
+      "review": {
+        "status": "needs_review",
+        "note": "Draft catalog by Claude. Everyday dishes (rice, dal, bhaji, ruti, tea…) moved to 'everyday' on Imran's request; only special, traditional and regional dishes count here."
+      },
+      "standIns": true
+    },
+    {
+      "id": "local",
+      "kind": "region",
+      "status": "published",
+      "country": "bd",
+      "short": {
+        "bn": "আঞ্চলিক",
+        "en": "Regional"
+      },
+      "name": {
+        "bn": "আঞ্চলিক খাবার",
+        "en": "Regional Food"
+      },
+      "blurb": {
+        "bn": "দেশের কোন অঞ্চলের বিখ্যাত খাবার চেখেছেন? মানচিত্রে দেখুন।",
+        "en": "Which famous regional dishes of Bangladesh have you tasted? See them on the map."
+      },
+      "review": {
+        "status": "needs_review",
+        "note": "Draft list by Claude. Each dish names its district (catalog/districts.json)."
+      },
+      "standIns": true
+    },
+    {
+      "id": "everyday",
+      "kind": "pool",
+      "status": "published",
+      "name": {
+        "bn": "রোজকার খাবার",
+        "en": "Everyday Food"
+      },
+      "review": {
+        "status": "needs_review",
+        "note": "Not an album. Everyday dishes that stay on the site for Today's Special, Party, Treat and Favourites but count in no album."
+      }
+    },
+    {
+      "id": "thai",
+      "kind": "cuisine",
+      "status": "published",
+      "country": "th",
+      "short": {
+        "bn": "থাই",
+        "en": "Thai"
+      },
+      "name": {
+        "bn": "থাই খাবার",
+        "en": "Thai Food"
+      },
+      "blurb": {
+        "bn": "কতগুলো থাই খাবার চেখে দেখেছেন?",
+        "en": "How many Thai dishes have you tasted?"
+      },
+      "review": {
+        "status": "needs_review",
+        "note": "Draft list by Claude. Hidden until Imran says all its photos are in; then status becomes \"published\"."
+      }
+    },
+    {
+      "id": "japanese",
+      "kind": "cuisine",
+      "status": "published",
+      "country": "jp",
+      "short": {
+        "bn": "জাপানিজ",
+        "en": "Japanese"
+      },
+      "name": {
+        "bn": "জাপানিজ খাবার",
+        "en": "Japanese Food"
+      },
+      "blurb": {
+        "bn": "কতগুলো জাপানিজ খাবার চেখে দেখেছেন?",
+        "en": "How many Japanese dishes have you tasted?"
+      },
+      "review": {
+        "status": "needs_review",
+        "note": "Draft list by Claude. Hidden until Imran says all its photos are in; then status becomes \"published\"."
+      }
+    },
+    {
+      "id": "indian",
+      "kind": "cuisine",
+      "status": "published",
+      "country": "in",
+      "short": {
+        "bn": "ভারতীয়",
+        "en": "Indian"
+      },
+      "name": {
+        "bn": "ভারতীয় খাবার",
+        "en": "Indian Food"
+      },
+      "blurb": {
+        "bn": "কতগুলো ভারতীয় খাবার চেখে দেখেছেন?",
+        "en": "How many Indian dishes have you tasted?"
+      },
+      "review": {
+        "status": "needs_review",
+        "note": "Draft list by Claude. Hidden until Imran says all its photos are in; then status becomes \"published\"."
+      }
+    },
+    {
+      "id": "italian",
+      "kind": "cuisine",
+      "status": "published",
+      "country": "it",
+      "short": {
+        "bn": "ইতালিয়ান",
+        "en": "Italian"
+      },
+      "name": {
+        "bn": "ইতালিয়ান খাবার",
+        "en": "Italian Food"
+      },
+      "blurb": {
+        "bn": "কতগুলো ইতালিয়ান খাবার চেখে দেখেছেন?",
+        "en": "How many Italian dishes have you tasted?"
+      },
+      "review": {
+        "status": "needs_review",
+        "note": "Draft list by Claude. Hidden until Imran says all its photos are in; then status becomes \"published\"."
+      }
+    },
+    {
+      "id": "turkish",
+      "kind": "cuisine",
+      "status": "published",
+      "country": "tr",
+      "short": {
+        "bn": "তুর্কি",
+        "en": "Turkish"
+      },
+      "name": {
+        "bn": "তুর্কি খাবার",
+        "en": "Turkish Food"
+      },
+      "blurb": {
+        "bn": "কতগুলো তুর্কি খাবার চেখে দেখেছেন?",
+        "en": "How many Turkish dishes have you tasted?"
+      },
+      "review": {
+        "status": "needs_review",
+        "note": "Draft list by Claude. Hidden until Imran says all its photos are in; then status becomes \"published\"."
+      }
+    },
+    {
+      "id": "chinese",
+      "kind": "cuisine",
+      "status": "published",
+      "country": "cn",
+      "short": {
+        "bn": "চাইনিজ",
+        "en": "Chinese"
+      },
+      "name": {
+        "bn": "চাইনিজ খাবার",
+        "en": "Chinese Food"
+      },
+      "blurb": {
+        "bn": "কতগুলো চাইনিজ খাবার চেখে দেখেছেন?",
+        "en": "How many Chinese dishes have you tasted?"
+      },
+      "review": {
+        "status": "needs_review",
+        "note": "Draft list by Claude: dishes from China plus Bangladeshi-Chinese restaurant favourites. Hidden until Imran says all its photos are in; then status becomes \"published\"."
+      }
+    },
+    {
+      "id": "korean",
+      "kind": "cuisine",
+      "status": "published",
+      "country": "kr",
+      "short": {
+        "bn": "কোরিয়ান",
+        "en": "Korean"
+      },
+      "name": {
+        "bn": "কোরিয়ান খাবার",
+        "en": "Korean Food"
+      },
+      "blurb": {
+        "bn": "কতগুলো কোরিয়ান খাবার চেখে দেখেছেন?",
+        "en": "How many Korean dishes have you tasted?"
+      },
+      "review": {
+        "status": "needs_review",
+        "note": "Draft list by Claude. Hidden until Imran says all its photos are in; then status becomes \"published\"."
+      }
+    },
+    {
+      "id": "american",
+      "kind": "cuisine",
+      "status": "published",
+      "country": "us",
+      "short": {
+        "bn": "আমেরিকান",
+        "en": "American"
+      },
+      "name": {
+        "bn": "আমেরিকান খাবার",
+        "en": "American Food"
+      },
+      "blurb": {
+        "bn": "কতগুলো আমেরিকান খাবার চেখে দেখেছেন?",
+        "en": "How many American dishes have you tasted?"
+      },
+      "review": {
+        "status": "needs_review",
+        "note": "Draft list by Claude. Hidden until Imran says all its photos are in; then status becomes \"published\"."
+      }
+    },
+    {
+      "id": "british",
+      "kind": "cuisine",
+      "status": "published",
+      "country": "gb",
+      "short": {
+        "bn": "ব্রিটিশ",
+        "en": "British"
+      },
+      "name": {
+        "bn": "ব্রিটিশ খাবার",
+        "en": "British Food"
+      },
+      "blurb": {
+        "bn": "কতগুলো ব্রিটিশ খাবার চেখে দেখেছেন?",
+        "en": "How many British dishes have you tasted?"
+      },
+      "review": {
+        "status": "needs_review",
+        "note": "Draft list by Claude. Hidden until Imran says all its photos are in; then status becomes \"published\"."
+      }
+    },
+    {
+      "id": "world",
+      "kind": "cuisine",
+      "status": "draft",
+      "name": {
+        "bn": "বিশ্ব খাবার",
+        "en": "World Food"
+      },
+      "blurb": {
+        "bn": "দুনিয়ার নানা প্রান্তের খাবার।",
+        "en": "Dishes from around the world."
+      },
+      "review": {
+        "status": "needs_review",
+        "note": "No dishes yet. Appears on the site once it has published dishes and status is 'published'."
+      }
+    },
+    {
+      "id": "street-food",
+      "kind": "collection",
+      "status": "published",
+      "name": {
+        "bn": "স্ট্রিট ফুড",
+        "en": "Street Food"
+      },
+      "blurb": {
+        "bn": "ফুচকা থেকে চা, রাস্তার ধারের সব স্বাদ।",
+        "en": "From fuchka to tea, the tastes of the street."
+      },
+      "review": {
+        "status": "needs_review",
+        "note": "Draft collection by Claude."
+      }
+    },
+    {
+      "id": "biyebari",
+      "kind": "collection",
+      "status": "published",
+      "name": {
+        "bn": "বিয়েবাড়ির খাবার",
+        "en": "Wedding Feast"
+      },
+      "blurb": {
+        "bn": "কাচ্চি, রোস্ট, বোরহানি: দাওয়াতের চেনা ম্যানু।",
+        "en": "Kacchi, roast, borhani: the familiar feast menu."
+      },
+      "review": {
+        "status": "needs_review",
+        "note": "Draft collection by Claude."
+      }
+    },
+    {
+      "id": "mishti-pitha",
+      "kind": "collection",
+      "status": "published",
+      "name": {
+        "bn": "মিষ্টি ও পিঠা",
+        "en": "Sweets & Pitha"
+      },
+      "blurb": {
+        "bn": "দই-মিষ্টি থেকে শীতের পিঠা।",
+        "en": "From doi and sweets to winter pitha."
+      },
+      "review": {
+        "status": "needs_review",
+        "note": "Draft collection by Claude."
+      }
+    }
+  ]
+}

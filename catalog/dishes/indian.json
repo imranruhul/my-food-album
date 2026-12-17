@@ -1,0 +1,990 @@
+{
+  "_readme": "Draft Indian dishes. Same rules as bangladeshi.json. 'style' is used in the photo prompts. A dish with rights.status 'awaiting-photo' stays off the site until its photo is imported.",
+  "style": "Indian",
+  "dishes": [
+    {
+      "id": "masala-dosa",
+      "photoNo": 92,
+      "name": {
+        "bn": "মাসালা দোসা",
+        "en": "Masala Dosa"
+      },
+      "aliases": [],
+      "subcategory": "bread",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 40,
+      "description": {
+        "bn": "",
+        "en": "A long crisp golden rice crepe filled with spiced potato, with small bowls of sambar and coconut chutney."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/masala-dosa.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (92-masala-dosa.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "idli",
+      "photoNo": 93,
+      "name": {
+        "bn": "ইডলি",
+        "en": "Idli"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 39,
+      "description": {
+        "bn": "",
+        "en": "Soft white steamed rice cakes with small bowls of sambar and coconut chutney."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/idli.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (93-idli.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "medu-vada",
+      "photoNo": 94,
+      "name": {
+        "bn": "মেদু বড়া",
+        "en": "Medu Vada"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 38,
+      "description": {
+        "bn": "",
+        "en": "Fried lentil doughnuts with coconut chutney."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/medu-vada.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (94-medu-vada.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "uttapam",
+      "photoNo": 95,
+      "name": {
+        "bn": "উত্তাপম",
+        "en": "Uttapam"
+      },
+      "aliases": [],
+      "subcategory": "bread",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 37,
+      "description": {
+        "bn": "",
+        "en": "A thick rice pancake topped with onion, tomato and green chilli."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/uttapam.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (95-uttapam.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "sambar",
+      "photoNo": 96,
+      "name": {
+        "bn": "সাম্বার",
+        "en": "Sambar"
+      },
+      "aliases": [],
+      "subcategory": "veg",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 36,
+      "description": {
+        "bn": "",
+        "en": "Lentil and vegetable stew with drumstick, tamarind and curry leaves."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/sambar.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (96-sambar.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "butter-chicken",
+      "photoNo": 97,
+      "name": {
+        "bn": "বাটার চিকেন",
+        "en": "Butter Chicken"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 35,
+      "description": {
+        "bn": "",
+        "en": "Chicken pieces in a smooth orange tomato and butter gravy with a swirl of cream."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/butter-chicken.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (97-butter-chicken.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chicken-tikka-masala",
+      "photoNo": 98,
+      "name": {
+        "bn": "চিকেন টিক্কা মাসালা",
+        "en": "Chicken Tikka Masala"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 34,
+      "description": {
+        "bn": "",
+        "en": "Grilled chicken pieces in a thick red-orange spiced gravy."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/chicken-tikka-masala.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (98-chicken-tikka-masala.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "tandoori-chicken",
+      "photoNo": 99,
+      "name": {
+        "bn": "তন্দুরি চিকেন",
+        "en": "Tandoori Chicken"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 33,
+      "description": {
+        "bn": "",
+        "en": "Red charred chicken legs with onion rings and a lemon wedge."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/tandoori-chicken.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (99-tandoori-chicken.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "rogan-josh",
+      "photoNo": 100,
+      "name": {
+        "bn": "রোগান জোশ",
+        "en": "Rogan Josh"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 32,
+      "description": {
+        "bn": "",
+        "en": "Mutton pieces in a deep red Kashmiri gravy."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/rogan-josh.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (100-rogan-josh.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chicken-65",
+      "photoNo": 101,
+      "name": {
+        "bn": "চিকেন ৬৫",
+        "en": "Chicken 65"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 31,
+      "description": {
+        "bn": "",
+        "en": "Deep-fried red spiced chicken bites with curry leaves and green chilli."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/chicken-65.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (101-chicken-65.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "hyderabadi-biryani",
+      "photoNo": 102,
+      "name": {
+        "bn": "হায়দরাবাদি বিরিয়ানি",
+        "en": "Hyderabadi Biryani"
+      },
+      "aliases": [],
+      "subcategory": "rice",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 30,
+      "description": {
+        "bn": "",
+        "en": "Long-grain rice layered with chicken, fried onion and mint, with a boiled egg."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/hyderabadi-biryani.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (102-hyderabadi-biryani.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "rajma-chawal",
+      "photoNo": 103,
+      "name": {
+        "bn": "রাজমা চাওয়াল",
+        "en": "Rajma Chawal"
+      },
+      "aliases": [],
+      "subcategory": "rice",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 29,
+      "description": {
+        "bn": "",
+        "en": "Red kidney bean curry beside plain white rice."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/rajma-chawal.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (103-rajma-chawal.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "palak-paneer",
+      "photoNo": 104,
+      "name": {
+        "bn": "পালক পনির",
+        "en": "Palak Paneer"
+      },
+      "aliases": [],
+      "subcategory": "veg",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 28,
+      "description": {
+        "bn": "",
+        "en": "Paneer cubes in a smooth green spinach gravy."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/palak-paneer.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (104-palak-paneer.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "paneer-tikka",
+      "photoNo": 105,
+      "name": {
+        "bn": "পনির টিক্কা",
+        "en": "Paneer Tikka"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 27,
+      "description": {
+        "bn": "",
+        "en": "Grilled paneer cubes with pepper and onion on skewers."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/paneer-tikka.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (105-paneer-tikka.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "malai-kofta",
+      "photoNo": 106,
+      "name": {
+        "bn": "মালাই কোফতা",
+        "en": "Malai Kofta"
+      },
+      "aliases": [],
+      "subcategory": "veg",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 26,
+      "description": {
+        "bn": "",
+        "en": "Fried paneer and potato balls in a creamy pale orange gravy."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/malai-kofta.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (106-malai-kofta.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "dal-makhani",
+      "photoNo": 107,
+      "name": {
+        "bn": "ডাল মাখানি",
+        "en": "Dal Makhani"
+      },
+      "aliases": [],
+      "subcategory": "veg",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 25,
+      "description": {
+        "bn": "",
+        "en": "Black lentils cooked dark and creamy, with a swirl of cream."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/dal-makhani.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (107-dal-makhani.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chole-bhature",
+      "photoNo": 108,
+      "name": {
+        "bn": "ছোলে ভাটুরে",
+        "en": "Chole Bhature"
+      },
+      "aliases": [],
+      "subcategory": "bread",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 24,
+      "description": {
+        "bn": "",
+        "en": "Two puffed fried breads with a bowl of dark chickpea curry and sliced onion."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/chole-bhature.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (108-chole-bhature.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "aloo-paratha",
+      "photoNo": 109,
+      "name": {
+        "bn": "আলু পরোটা",
+        "en": "Aloo Paratha"
+      },
+      "aliases": [],
+      "subcategory": "bread",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 23,
+      "description": {
+        "bn": "",
+        "en": "Potato-stuffed flatbreads with a knob of butter and a small bowl of yogurt."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/aloo-paratha.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (109-aloo-paratha.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "pav-bhaji",
+      "photoNo": 110,
+      "name": {
+        "bn": "পাও ভাজি",
+        "en": "Pav Bhaji"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 22,
+      "description": {
+        "bn": "",
+        "en": "Orange mashed vegetable curry with butter, two toasted buns, chopped onion and lemon."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/pav-bhaji.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (110-pav-bhaji.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "vada-pav",
+      "photoNo": 111,
+      "name": {
+        "bn": "বড়া পাও",
+        "en": "Vada Pav"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 21,
+      "description": {
+        "bn": "",
+        "en": "A fried potato ball in a soft bun with green chutney and a fried green chilli."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/vada-pav.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (111-vada-pav.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "dhokla",
+      "photoNo": 112,
+      "name": {
+        "bn": "ধোকলা",
+        "en": "Dhokla"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 20,
+      "description": {
+        "bn": "",
+        "en": "Yellow steamed gram-flour squares with mustard seeds and coriander."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/dhokla.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (112-dhokla.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "gulab-jamun",
+      "photoNo": 113,
+      "name": {
+        "bn": "গুলাব জামুন",
+        "en": "Gulab Jamun"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 19,
+      "description": {
+        "bn": "",
+        "en": "Brown fried milk balls in sugar syrup."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/gulab-jamun.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (113-gulab-jamun.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "gajar-halwa",
+      "photoNo": 114,
+      "name": {
+        "bn": "গাজরের হালুয়া",
+        "en": "Gajar Halwa"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 18,
+      "description": {
+        "bn": "",
+        "en": "Orange grated carrot pudding with cashews and pistachios."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/gajar-halwa.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (114-gajar-halwa.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "kulfi",
+      "photoNo": 115,
+      "name": {
+        "bn": "কুলফি",
+        "en": "Kulfi"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 17,
+      "description": {
+        "bn": "",
+        "en": "Cone-shaped milk ice on sticks with crushed pistachio."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/kulfi.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (115-kulfi.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "masala-chai",
+      "photoNo": 116,
+      "name": {
+        "bn": "মাসালা চা",
+        "en": "Masala Chai"
+      },
+      "aliases": [],
+      "subcategory": "drink",
+      "categories": [
+        "indian"
+      ],
+      "occasions": [],
+      "popular": 16,
+      "description": {
+        "bn": "",
+        "en": "Spiced milk tea."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/masala-chai.jpg",
+        "vessel": "cup"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (116-masala-chai.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    }
+  ]
+}

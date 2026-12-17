@@ -1,0 +1,1105 @@
+{
+  "_readme": "Draft Korean dishes. Same rules as bangladeshi.json. 'style' is used in the photo prompts. 'photoNo' is the dish's permanent number in DISH-PHOTO-PROMPTS.md: never change it. A dish with rights.status 'awaiting-photo' stays off the site until its photo is imported, and the whole country stays off until its status in categories.json is 'published'.",
+  "style": "Korean",
+  "dishes": [
+    {
+      "id": "bibimbap",
+      "photoNo": 248,
+      "name": {
+        "bn": "বিবিমবাপ",
+        "en": "Bibimbap"
+      },
+      "aliases": [],
+      "subcategory": "rice",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 40,
+      "description": {
+        "bn": "",
+        "en": "Rice topped with neat sections of seasoned beef, spinach, bean sprouts, carrot, mushroom and cucumber, a fried egg and a dab of red chilli paste."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/bibimbap.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (248-bibimbap.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "kimbap",
+      "photoNo": 249,
+      "name": {
+        "bn": "কিমবাপ",
+        "en": "Kimbap"
+      },
+      "aliases": [],
+      "subcategory": "rice",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 39,
+      "description": {
+        "bn": "",
+        "en": "Slices of seaweed rice rolls filled with beef, egg, pickled radish, carrot and spinach."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/kimbap.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (249-kimbap.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "kimchi",
+      "photoNo": 250,
+      "name": {
+        "bn": "কিমচি",
+        "en": "Kimchi"
+      },
+      "aliases": [],
+      "subcategory": "veg",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 38,
+      "description": {
+        "bn": "",
+        "en": "Red spicy fermented napa cabbage kimchi."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/kimchi.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (250-kimchi.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "bulgogi",
+      "photoNo": 251,
+      "name": {
+        "bn": "বুলগোগি",
+        "en": "Bulgogi"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 37,
+      "description": {
+        "bn": "",
+        "en": "Thin slices of sweet soy-marinated grilled beef with onion, spring onion and sesame seeds."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/bulgogi.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (251-bulgogi.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "korean-fried-chicken",
+      "photoNo": 252,
+      "name": {
+        "bn": "কোরিয়ান ফ্রাইড চিকেন",
+        "en": "Korean Fried Chicken"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 36,
+      "description": {
+        "bn": "",
+        "en": "Crisp fried chicken pieces glazed in a sticky sweet-spicy red sauce and sprinkled with sesame seeds."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/korean-fried-chicken.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (252-korean-fried-chicken.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "tteokbokki",
+      "photoNo": 253,
+      "name": {
+        "bn": "টকবোকি",
+        "en": "Tteokbokki"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 35,
+      "description": {
+        "bn": "",
+        "en": "Chewy cylinder rice cakes and fish cake slices in a thick glossy red spicy sauce with spring onion."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/tteokbokki.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (253-tteokbokki.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "japchae",
+      "photoNo": 254,
+      "name": {
+        "bn": "জাপচে",
+        "en": "Japchae"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 34,
+      "description": {
+        "bn": "",
+        "en": "Glossy sweet-potato glass noodles stir-fried with beef strips, spinach, carrot, onion and mushroom."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/japchae.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (254-japchae.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "ramyeon",
+      "photoNo": 255,
+      "name": {
+        "bn": "রামিয়ন",
+        "en": "Ramyeon"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 33,
+      "description": {
+        "bn": "",
+        "en": "Spicy red Korean noodle soup with a soft egg, spring onion and a slice of cheese."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/ramyeon.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (255-ramyeon.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "naengmyeon",
+      "photoNo": 256,
+      "name": {
+        "bn": "নেংমিয়ন",
+        "en": "Naengmyeon (Cold Noodles)"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 32,
+      "description": {
+        "bn": "",
+        "en": "Thin buckwheat noodles in a cold clear beef broth with beef slices, half a boiled egg, cucumber and pear slices."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/naengmyeon.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (256-naengmyeon.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "jjajangmyeon",
+      "photoNo": 257,
+      "name": {
+        "bn": "জাজাংমিয়ন",
+        "en": "Jjajangmyeon"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 31,
+      "description": {
+        "bn": "",
+        "en": "Thick noodles topped with a glossy black bean sauce with diced beef, onion and zucchini, with cucumber strips."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/jjajangmyeon.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (257-jjajangmyeon.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared",
+          "pork-substituted"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "kimchi-jjigae",
+      "photoNo": 258,
+      "name": {
+        "bn": "কিমচি জিগে",
+        "en": "Kimchi Jjigae"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 30,
+      "description": {
+        "bn": "",
+        "en": "Bubbling red kimchi stew with tuna, tofu and spring onion in a stone pot."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/kimchi-jjigae.jpg",
+        "vessel": "clay"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (258-kimchi-jjigae.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "sundubu-jjigae",
+      "photoNo": 259,
+      "name": {
+        "bn": "সুনডুবু জিগে",
+        "en": "Sundubu Jjigae"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 29,
+      "description": {
+        "bn": "",
+        "en": "Bubbling spicy red stew of silky soft tofu with prawns, clams and a raw egg on top, in a stone pot."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/sundubu-jjigae.jpg",
+        "vessel": "clay"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (259-sundubu-jjigae.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "doenjang-jjigae",
+      "photoNo": 260,
+      "name": {
+        "bn": "দোয়েনজাং জিগে",
+        "en": "Doenjang Jjigae"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 28,
+      "description": {
+        "bn": "",
+        "en": "Brown soybean paste stew with tofu cubes, zucchini, potato, mushroom and green chilli in a stone pot."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/doenjang-jjigae.jpg",
+        "vessel": "clay"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (260-doenjang-jjigae.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "samgyetang",
+      "photoNo": 261,
+      "name": {
+        "bn": "সামগিয়েতাং",
+        "en": "Samgyetang"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 27,
+      "description": {
+        "bn": "",
+        "en": "A whole small chicken stuffed with rice in a pale ginseng broth, with jujube, garlic and spring onion."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/samgyetang.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (261-samgyetang.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "galbi",
+      "photoNo": 262,
+      "name": {
+        "bn": "গালবি",
+        "en": "Galbi (Grilled Beef Short Ribs)"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 26,
+      "description": {
+        "bn": "",
+        "en": "Grilled marinated beef short ribs with caramelised edges, lettuce leaves and sesame seeds."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/galbi.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (262-galbi.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "dakgalbi",
+      "photoNo": 263,
+      "name": {
+        "bn": "দাকগালবি",
+        "en": "Dakgalbi"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 25,
+      "description": {
+        "bn": "",
+        "en": "Spicy red stir-fried chicken with cabbage, sweet potato, rice cakes and perilla leaves."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/dakgalbi.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (263-dakgalbi.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "haemul-pajeon",
+      "photoNo": 264,
+      "name": {
+        "bn": "হেমুল পাজন",
+        "en": "Haemul Pajeon (Seafood Pancake)"
+      },
+      "aliases": [],
+      "subcategory": "bread",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 24,
+      "description": {
+        "bn": "",
+        "en": "A large round crisp pancake with spring onions, squid and prawns, cut into squares, with soy dipping sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/haemul-pajeon.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (264-haemul-pajeon.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "gyeran-jjim",
+      "photoNo": 265,
+      "name": {
+        "bn": "গিয়েরান জিম",
+        "en": "Gyeran Jjim (Steamed Egg)"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 23,
+      "description": {
+        "bn": "",
+        "en": "Fluffy puffed steamed egg rising over the rim of a small stone pot, topped with spring onion."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/gyeran-jjim.jpg",
+        "vessel": "clay"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (265-gyeran-jjim.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "kimchi-fried-rice",
+      "photoNo": 266,
+      "name": {
+        "bn": "কিমচি ফ্রাইড রাইস",
+        "en": "Kimchi Fried Rice"
+      },
+      "aliases": [],
+      "subcategory": "rice",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 22,
+      "description": {
+        "bn": "",
+        "en": "Red kimchi fried rice topped with a sunny fried egg, seaweed strips and sesame seeds."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/kimchi-fried-rice.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (266-kimchi-fried-rice.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "mandu",
+      "photoNo": 267,
+      "name": {
+        "bn": "মান্দু",
+        "en": "Mandu (Korean Dumplings)"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 21,
+      "description": {
+        "bn": "",
+        "en": "Plump Korean dumplings filled with beef, tofu and vegetables, some pan-fried golden, with soy dipping sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/mandu.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (267-mandu.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared",
+          "pork-substituted"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "eomuk-tang",
+      "photoNo": 268,
+      "name": {
+        "bn": "ওমুক তাং (ফিশ কেক স্যুপ)",
+        "en": "Eomuk-tang (Fish Cake Soup)"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 20,
+      "description": {
+        "bn": "",
+        "en": "Folded fish cakes on skewers in a clear hot broth with radish and spring onion."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/eomuk-tang.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (268-eomuk-tang.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "korean-corn-dog",
+      "photoNo": 269,
+      "name": {
+        "bn": "কোরিয়ান কর্ন ডগ",
+        "en": "Korean Corn Dog"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 19,
+      "description": {
+        "bn": "",
+        "en": "Crisp golden battered corn dogs on sticks, made with chicken sausage and mozzarella, dusted with sugar and drizzled with ketchup."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/korean-corn-dog.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (269-korean-corn-dog.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "jjimdak",
+      "photoNo": 270,
+      "name": {
+        "bn": "জিমডাক",
+        "en": "Jjimdak (Braised Chicken)"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 18,
+      "description": {
+        "bn": "",
+        "en": "Soy-braised chicken with glass noodles, potato, carrot and dried red chillies in a dark glossy sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/jjimdak.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (270-jjimdak.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "hotteok",
+      "photoNo": 271,
+      "name": {
+        "bn": "হোটোক",
+        "en": "Hotteok"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 17,
+      "description": {
+        "bn": "",
+        "en": "Round golden pan-fried sweet pancakes, one cut open to show melted brown sugar and chopped nuts."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/hotteok.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (271-hotteok.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "bungeoppang",
+      "photoNo": 272,
+      "name": {
+        "bn": "বুংওপাং",
+        "en": "Bungeoppang"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 16,
+      "description": {
+        "bn": "",
+        "en": "Golden fish-shaped waffle pastries, one broken to show sweet red bean filling."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/bungeoppang.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (272-bungeoppang.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "bingsu",
+      "photoNo": 273,
+      "name": {
+        "bn": "বিংসু",
+        "en": "Bingsu"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 15,
+      "description": {
+        "bn": "",
+        "en": "A tall mound of milky shaved ice with strawberries, red syrup, a scoop of vanilla ice cream and sliced almonds."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/bingsu.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (273-bingsu.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "sikhye",
+      "photoNo": 274,
+      "name": {
+        "bn": "সিখে",
+        "en": "Sikhye (Rice Punch)"
+      },
+      "aliases": [],
+      "subcategory": "drink",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 14,
+      "description": {
+        "bn": "",
+        "en": "A sweet pale rice drink with grains of rice floating on top and a few pine nuts."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/sikhye.jpg",
+        "vessel": "glass"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (274-sikhye.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "yuja-cha",
+      "photoNo": 275,
+      "name": {
+        "bn": "ইউজা চা",
+        "en": "Yuja-cha (Citron Tea)"
+      },
+      "aliases": [],
+      "subcategory": "drink",
+      "categories": [
+        "korean"
+      ],
+      "occasions": [],
+      "popular": 13,
+      "description": {
+        "bn": "",
+        "en": "Hot golden citron tea with thin shreds of yellow citron peel."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/yuja-cha.jpg",
+        "vessel": "cup"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (275-yuja-cha.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    }
+  ]
+}

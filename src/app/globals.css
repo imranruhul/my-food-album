@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+/* Fonts are served from this site (public/fonts), split so a Bangla page never downloads more than it needs. */
+@font-face { font-family: "Noto Serif Bengali"; font-weight: 700; font-style: normal; font-display: swap; src: url("/fonts/noto-serif-bengali-bengali-700-normal.woff2") format("woff2"); unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1; }
+@font-face { font-family: "Noto Serif Bengali"; font-weight: 700; font-style: normal; font-display: swap; src: url("/fonts/noto-serif-bengali-latin-700-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-200B, U+200E-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Noto Sans Bengali"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/noto-sans-bengali-bengali-400-normal.woff2") format("woff2"); unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1; }
+@font-face { font-family: "Noto Sans Bengali"; font-weight: 400; font-style: normal; font-display: swap; src: url("/fonts/noto-sans-bengali-latin-400-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-200B, U+200E-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+@font-face { font-family: "Noto Sans Bengali"; font-weight: 700; font-style: normal; font-display: swap; src: url("/fonts/noto-sans-bengali-bengali-700-normal.woff2") format("woff2"); unicode-range: U+0951-0952, U+0964-0965, U+0980-09FE, U+1CD0, U+1CD2, U+1CD5-1CD6, U+1CD8, U+1CE1, U+1CEA, U+1CED, U+1CF2, U+1CF5-1CF7, U+200C-200D, U+20B9, U+25CC, U+A8F1; }
+@font-face { font-family: "Noto Sans Bengali"; font-weight: 700; font-style: normal; font-display: swap; src: url("/fonts/noto-sans-bengali-latin-700-normal.woff2") format("woff2"); unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-200B, U+200E-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD; }
+
+@theme {
+  --color-cream: #fff7e9;
+  --color-cream-deep: #f7e6c8;
+  --color-green: #173d32;
+  --color-green-soft: #2b5a4b;
+  --color-terracotta: #a83e2a;
+  --color-terracotta-deep: #8f3322;
+  --color-brass: #c69c5d;
+  --color-brass-light: #e2c285;
+  /* brass is too pale for text on cream; this darker tint passes contrast */
+  --color-brass-ink: #7a5518;
+  --font-display: "Noto Serif Bengali", "Noto Sans Bengali", serif;
+  --font-sans: "Noto Sans Bengali", system-ui, sans-serif;
+}
+
+html { background: var(--color-cream); }
+body {
+  background: var(--color-cream);
+  color: var(--color-green);
+  font-family: var(--font-sans);
+  line-height: 1.6;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Visible keyboard focus everywhere */
+:focus-visible {
+  outline: 3px solid var(--color-terracotta);
+  outline-offset: 2px;
+  border-radius: 6px;
+}
+.on-dark :focus-visible, .on-dark:focus-visible { outline-color: var(--color-brass-light); }
+
+/* Jamdani-inspired divider: a quiet row of diamonds */
+.jamdani {
+  height: 14px;
+  background-image:
+    linear-gradient(45deg, transparent 43%, currentColor 43%, currentColor 57%, transparent 57%),
+    linear-gradient(-45deg, transparent 43%, currentColor 43%, currentColor 57%, transparent 57%);
+  background-size: 14px 14px;
+  opacity: 0.45;
+}
+
+dialog { color: inherit; max-width: none; max-height: none; }
+dialog::backdrop { background: rgb(23 61 50 / 0.55); }
+dialog.sheet { margin: auto auto 0; width: 100%; border-radius: 20px 20px 0 0; max-height: 88dvh; }
+dialog.sheet[open] { animation: sheet-up 0.22s ease-out; }
+dialog.modal { margin: auto; width: min(100% - 24px, 560px); border-radius: 20px; max-height: 92dvh; }
+@media (min-width: 640px) {
+  dialog.sheet { margin: auto; width: min(100% - 24px, 560px); border-radius: 20px; }
+}
+@keyframes sheet-up { from { transform: translateY(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; scroll-behavior: auto !important; }
+}
+
+input[type="search"]::-webkit-search-cancel-button { display: none; }
+.plate-svg svg { display: block; width: 100%; height: auto; }
+.no-scrollbar { scrollbar-width: none; }
+.no-scrollbar::-webkit-scrollbar { display: none; }

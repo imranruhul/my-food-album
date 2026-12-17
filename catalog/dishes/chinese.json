@@ -1,0 +1,1128 @@
+{
+  "_readme": "Draft Chinese dishes. Same rules as bangladeshi.json. 'style' is used in the photo prompts. 'photoNo' is the dish's permanent number in DISH-PHOTO-PROMPTS.md: never change it. A dish with rights.status 'awaiting-photo' stays off the site until its photo is imported, and the whole country stays off until its status in categories.json is 'published'.",
+  "style": "Chinese",
+  "dishes": [
+    {
+      "id": "peking-duck",
+      "photoNo": 220,
+      "name": {
+        "bn": "পিকিং ডাক",
+        "en": "Peking Duck"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 40,
+      "description": {
+        "bn": "",
+        "en": "Slices of roast duck with shiny crisp skin, thin pancakes, cucumber and spring onion strips and a small bowl of hoisin sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/peking-duck.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (220-peking-duck.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "xiaolongbao",
+      "photoNo": 221,
+      "name": {
+        "bn": "শিয়াওলংবাও",
+        "en": "Xiaolongbao (Soup Dumplings)"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 39,
+      "description": {
+        "bn": "",
+        "en": "Pleated round soup dumplings with a chicken filling, with a small dish of black vinegar and ginger shreds."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/xiaolongbao.jpg",
+        "vessel": "steamer"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (221-xiaolongbao.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "jiaozi",
+      "photoNo": 222,
+      "name": {
+        "bn": "জিয়াওজি (চাইনিজ ডাম্পলিং)",
+        "en": "Jiaozi (Chinese Dumplings)"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 38,
+      "description": {
+        "bn": "",
+        "en": "Half-moon dumplings filled with chicken and cabbage, some pan-fried golden, with a small bowl of soy-chilli dipping sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/jiaozi.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (222-jiaozi.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "siu-mai",
+      "photoNo": 223,
+      "name": {
+        "bn": "শুমাই",
+        "en": "Siu Mai"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 37,
+      "description": {
+        "bn": "",
+        "en": "Open-topped dim sum dumplings filled with chicken and prawn, each topped with a dot of orange roe."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/siu-mai.jpg",
+        "vessel": "steamer"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (223-siu-mai.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "har-gow",
+      "photoNo": 224,
+      "name": {
+        "bn": "হা গাও",
+        "en": "Har Gow (Prawn Dumplings)"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 36,
+      "description": {
+        "bn": "",
+        "en": "Translucent pleated dim sum dumplings with pink prawn filling showing through the wrapper."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/har-gow.jpg",
+        "vessel": "steamer"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (224-har-gow.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chicken-bao",
+      "photoNo": 225,
+      "name": {
+        "bn": "চিকেন চার সিউ বাও",
+        "en": "Chicken Char Siu Bao"
+      },
+      "aliases": [],
+      "subcategory": "bread",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 35,
+      "description": {
+        "bn": "",
+        "en": "Fluffy white steamed buns split open at the top, filled with sweet barbecued chicken."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/chicken-bao.jpg",
+        "vessel": "steamer"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (225-chicken-bao.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chinese-spring-roll",
+      "photoNo": 226,
+      "name": {
+        "bn": "চাইনিজ স্প্রিং রোল",
+        "en": "Chinese Spring Rolls"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 34,
+      "description": {
+        "bn": "",
+        "en": "Crisp golden fried spring rolls filled with vegetables and chicken, with sweet chilli sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/chinese-spring-roll.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (226-chinese-spring-roll.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "mapo-tofu",
+      "photoNo": 227,
+      "name": {
+        "bn": "মাপো টোফু",
+        "en": "Mapo Tofu"
+      },
+      "aliases": [],
+      "subcategory": "veg",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 33,
+      "description": {
+        "bn": "",
+        "en": "Soft tofu cubes in a glossy red spicy chilli bean sauce with minced beef and chopped spring onion."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/mapo-tofu.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (227-mapo-tofu.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "kung-pao-chicken",
+      "photoNo": 228,
+      "name": {
+        "bn": "কুং পাও চিকেন",
+        "en": "Kung Pao Chicken"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 32,
+      "description": {
+        "bn": "",
+        "en": "Stir-fried diced chicken with roasted peanuts, dried red chillies and spring onion in a glossy sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/kung-pao-chicken.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (228-kung-pao-chicken.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "sweet-and-sour-chicken",
+      "photoNo": 229,
+      "name": {
+        "bn": "সুইট অ্যান্ড সাওয়ার চিকেন",
+        "en": "Sweet and Sour Chicken"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 31,
+      "description": {
+        "bn": "",
+        "en": "Crisp chicken pieces with pineapple, red and green pepper and onion in a shiny orange-red sweet and sour sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/sweet-and-sour-chicken.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (229-sweet-and-sour-chicken.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chow-mein",
+      "photoNo": 230,
+      "name": {
+        "bn": "চাউমিন",
+        "en": "Chow Mein"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 30,
+      "description": {
+        "bn": "",
+        "en": "Stir-fried egg noodles with chicken strips, cabbage, carrot and spring onion."
+      },
+      "culturalAssociations": [
+        "bangladeshi-chinese-restaurant"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/chow-mein.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (230-chow-mein.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. A Bangladeshi-Chinese restaurant favourite rather than a dish from China. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "dan-dan-noodles",
+      "photoNo": 231,
+      "name": {
+        "bn": "ড্যান ড্যান নুডলস",
+        "en": "Dan Dan Noodles"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 29,
+      "description": {
+        "bn": "",
+        "en": "Noodles in a red chilli-sesame sauce topped with crispy minced beef, peanuts and greens."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/dan-dan-noodles.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (231-dan-dan-noodles.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "lanzhou-beef-noodles",
+      "photoNo": 232,
+      "name": {
+        "bn": "লানঝৌ বিফ নুডল স্যুপ",
+        "en": "Lanzhou Beef Noodle Soup"
+      },
+      "aliases": [],
+      "subcategory": "noodle",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 28,
+      "description": {
+        "bn": "",
+        "en": "Hand-pulled noodles in a clear beef broth with thin beef slices, white radish, red chilli oil and coriander."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/lanzhou-beef-noodles.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (232-lanzhou-beef-noodles.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "hot-and-sour-soup",
+      "photoNo": 233,
+      "name": {
+        "bn": "হট অ্যান্ড সাওয়ার স্যুপ",
+        "en": "Hot and Sour Soup"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 27,
+      "description": {
+        "bn": "",
+        "en": "Thick dark brown soup with tofu strips, mushroom, bamboo shoots, chicken shreds and ribbons of egg."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/hot-and-sour-soup.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (233-hot-and-sour-soup.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "wonton-soup",
+      "photoNo": 234,
+      "name": {
+        "bn": "ওয়ান্টন স্যুপ",
+        "en": "Wonton Soup"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 26,
+      "description": {
+        "bn": "",
+        "en": "Clear broth with silky chicken and prawn wontons, green leafy vegetables and spring onion."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/wonton-soup.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (234-wonton-soup.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "pork-substituted"
+        ],
+        "note": "Often made with pork; drafted with chicken, beef or seafood instead. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "egg-fried-rice",
+      "photoNo": 235,
+      "name": {
+        "bn": "এগ ফ্রাইড রাইস",
+        "en": "Egg Fried Rice"
+      },
+      "aliases": [],
+      "subcategory": "rice",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 25,
+      "description": {
+        "bn": "",
+        "en": "Fluffy fried rice with scrambled egg, peas, carrot and spring onion."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/egg-fried-rice.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (235-egg-fried-rice.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "cantonese-steamed-fish",
+      "photoNo": 236,
+      "name": {
+        "bn": "ক্যান্টোনিজ স্টিমড ফিশ",
+        "en": "Cantonese Steamed Fish"
+      },
+      "aliases": [],
+      "subcategory": "fish",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 24,
+      "description": {
+        "bn": "",
+        "en": "A whole steamed white fish topped with ginger and spring onion shreds in light soy sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/cantonese-steamed-fish.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (236-cantonese-steamed-fish.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chicken-corn-soup",
+      "photoNo": 237,
+      "name": {
+        "bn": "চিকেন কর্ন স্যুপ",
+        "en": "Chicken Corn Soup"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 23,
+      "description": {
+        "bn": "",
+        "en": "Thick pale golden soup with sweetcorn, shredded chicken and ribbons of egg."
+      },
+      "culturalAssociations": [
+        "bangladeshi-chinese-restaurant"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/chicken-corn-soup.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (237-chicken-corn-soup.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. A Bangladeshi-Chinese restaurant favourite rather than a dish from China. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chili-chicken",
+      "photoNo": 238,
+      "name": {
+        "bn": "চিলি চিকেন",
+        "en": "Chili Chicken"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 22,
+      "description": {
+        "bn": "",
+        "en": "Fried chicken pieces tossed with green chillies, capsicum and onion in a dark glossy soy-chilli sauce."
+      },
+      "culturalAssociations": [
+        "bangladeshi-chinese-restaurant"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/chili-chicken.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (238-chili-chicken.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. A Bangladeshi-Chinese restaurant favourite rather than a dish from China. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "cashew-nut-salad",
+      "photoNo": 239,
+      "name": {
+        "bn": "কাজুবাদাম সালাদ",
+        "en": "Cashew Nut Salad"
+      },
+      "aliases": [],
+      "subcategory": "soup",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 21,
+      "description": {
+        "bn": "",
+        "en": "A colourful salad of fried cashew nuts, chicken strips, cucumber, carrot, onion and coriander in a tangy dressing."
+      },
+      "culturalAssociations": [
+        "bangladeshi-chinese-restaurant"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/cashew-nut-salad.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (239-cashew-nut-salad.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. A Bangladeshi-Chinese restaurant favourite rather than a dish from China. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "beef-chili-onion",
+      "photoNo": 240,
+      "name": {
+        "bn": "বিফ চিলি অনিয়ন",
+        "en": "Beef Chili Onion"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 20,
+      "description": {
+        "bn": "",
+        "en": "Thin strips of beef stir-fried with sliced onion, green chillies and capsicum in a dark savoury sauce."
+      },
+      "culturalAssociations": [
+        "bangladeshi-chinese-restaurant"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/beef-chili-onion.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (240-beef-chili-onion.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. A Bangladeshi-Chinese restaurant favourite rather than a dish from China. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chicken-vegetable",
+      "photoNo": 241,
+      "name": {
+        "bn": "চিকেন ভেজিটেবল",
+        "en": "Chicken Vegetable"
+      },
+      "aliases": [],
+      "subcategory": "veg",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 19,
+      "description": {
+        "bn": "",
+        "en": "Chicken strips stir-fried with broccoli, carrot, baby corn, mushroom and green beans in a light glossy sauce."
+      },
+      "culturalAssociations": [
+        "bangladeshi-chinese-restaurant"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/chicken-vegetable.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (241-chicken-vegetable.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. A Bangladeshi-Chinese restaurant favourite rather than a dish from China. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "scallion-pancake",
+      "photoNo": 242,
+      "name": {
+        "bn": "স্ক্যালিয়ন প্যানকেক",
+        "en": "Scallion Pancake"
+      },
+      "aliases": [],
+      "subcategory": "bread",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 18,
+      "description": {
+        "bn": "",
+        "en": "A round golden flaky flatbread full of chopped spring onion, cut into wedges, with a small bowl of dipping sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/scallion-pancake.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (242-scallion-pancake.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "garlic-bok-choy",
+      "photoNo": 243,
+      "name": {
+        "bn": "গার্লিক বক চয়",
+        "en": "Garlic Bok Choy"
+      },
+      "aliases": [],
+      "subcategory": "veg",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 17,
+      "description": {
+        "bn": "",
+        "en": "Bright green bok choy stir-fried with golden garlic slices in a light sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/garlic-bok-choy.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (243-garlic-bok-choy.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "egg-tart",
+      "photoNo": 244,
+      "name": {
+        "bn": "এগ টার্ট",
+        "en": "Egg Tarts"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 16,
+      "description": {
+        "bn": "",
+        "en": "Small round flaky pastry tarts filled with smooth glossy yellow egg custard."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/egg-tart.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (244-egg-tart.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also claimed by or common in other cuisines: listing it here is a catalog choice, not an origin claim. Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "mooncake",
+      "photoNo": 245,
+      "name": {
+        "bn": "মুনকেক",
+        "en": "Mooncake"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 15,
+      "description": {
+        "bn": "",
+        "en": "Round golden-brown mooncakes with a pressed pattern on top, one cut open to show the sweet filling."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/mooncake.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (245-mooncake.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "sesame-balls",
+      "photoNo": 246,
+      "name": {
+        "bn": "তিলের বল (জিয়ান দুই)",
+        "en": "Sesame Balls (Jian Dui)"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 14,
+      "description": {
+        "bn": "",
+        "en": "Golden fried hollow rice-flour balls coated in white sesame seeds, one broken to show sweet red bean paste."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/sesame-balls.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (246-sesame-balls.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chinese-green-tea",
+      "photoNo": 247,
+      "name": {
+        "bn": "চাইনিজ গ্রিন টি",
+        "en": "Chinese Green Tea"
+      },
+      "aliases": [],
+      "subcategory": "drink",
+      "categories": [
+        "chinese"
+      ],
+      "occasions": [],
+      "popular": 13,
+      "description": {
+        "bn": "",
+        "en": "Pale golden-green tea in a small round cup, with a few loose tea leaves."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/chinese-green-tea.jpg",
+        "vessel": "cup"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (247-chinese-green-tea.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-21 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling and description drafted by Claude; needs Imran's review."
+      }
+    }
+  ]
+}

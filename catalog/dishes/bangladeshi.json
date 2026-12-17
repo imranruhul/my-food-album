@@ -1,0 +1,7368 @@
+{
+  "_readme": "One record per dish. 'categories' lists every category the dish belongs to. Set review.status to 'reviewed' once you have checked a dish; only reviewed dishes are shown on the live site.",
+  "dishes": [
+    {
+      "id": "kacchi-biryani",
+      "photoNo": 1,
+      "name": {
+        "bn": "কাচ্চি বিরিয়ানি",
+        "en": "Kacchi Biryani"
+      },
+      "aliases": [
+        "kacchi",
+        "kachchi",
+        "kachi",
+        "kacchi biriyani",
+        "কাচ্চি"
+      ],
+      "subcategory": "rice",
+      "categories": [
+        "bangladeshi",
+        "local",
+        "biyebari"
+      ],
+      "district": "puran-dhaka",
+      "occasions": [
+        "party"
+      ],
+      "popular": 100,
+      "description": {
+        "bn": "খাসির মাংস, আলু আর সুগন্ধি চালের দমে রান্না বিরিয়ানি।",
+        "en": "Mutton, potato and fragrant rice slow-cooked together on dum."
+      },
+      "culturalAssociations": [
+        "বিয়েবাড়ি",
+        "পুরান ঢাকা"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/kacchi-biryani.jpg",
+        "placeholderRecipe": [
+          "plate",
+          [
+            "g",
+            "#E9C56A",
+            "#FFF6DC",
+            "#F2D27A",
+            "#E08E2B",
+            "#F7E7B0"
+          ],
+          [
+            "chunk",
+            3,
+            "#6E3418"
+          ],
+          [
+            "potato",
+            2,
+            "#E2B24F"
+          ],
+          [
+            "eggWhole",
+            1,
+            "#E8C98A",
+            0.9
+          ],
+          [
+            "dots",
+            6,
+            "#5B3A1E",
+            0.5
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (kacchi-biryani.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Shared South Asian dish: no origin claim is made. Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "morog-polao",
+      "photoNo": 2,
+      "name": {
+        "bn": "মোরগ পোলাও",
+        "en": "Morog Polao"
+      },
+      "aliases": [
+        "murog polao",
+        "morog pulao",
+        "chicken polao"
+      ],
+      "subcategory": "rice",
+      "categories": [
+        "everyday",
+        "biyebari"
+      ],
+      "occasions": [
+        "party"
+      ],
+      "popular": 92,
+      "description": {
+        "bn": "ঘিয়ে ভাজা পোলাওয়ের সঙ্গে মুরগির বড় টুকরা।",
+        "en": "Ghee-rich polao cooked with large pieces of chicken."
+      },
+      "culturalAssociations": [
+        "বিয়েবাড়ি",
+        "ঈদ"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/morog-polao.jpg",
+        "placeholderRecipe": [
+          "plate",
+          [
+            "g",
+            "#EFD88F",
+            "#FBEFC0",
+            "#F6E3A0",
+            "#E9C96B"
+          ],
+          [
+            "drum",
+            2,
+            "#B5642A",
+            1.1
+          ],
+          [
+            "dots",
+            7,
+            "#6B4526",
+            0.45
+          ],
+          [
+            "herb",
+            6,
+            "#3E8E2F"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (morog-polao.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chicken-biryani",
+      "photoNo": 3,
+      "name": {
+        "bn": "চিকেন বিরিয়ানি",
+        "en": "Chicken Biryani"
+      },
+      "aliases": [
+        "chicken biriyani",
+        "murgir biryani"
+      ],
+      "subcategory": "rice",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "party",
+        "special"
+      ],
+      "popular": 86,
+      "description": {
+        "bn": "মুরগি আর মসলাদার চালের বিরিয়ানি।",
+        "en": "Spiced rice layered with chicken."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/chicken-biryani.jpg",
+        "placeholderRecipe": [
+          "plate",
+          [
+            "g",
+            "#E9C56A",
+            "#FFF6DC",
+            "#F2D27A",
+            "#E08E2B",
+            "#F7E7B0"
+          ],
+          [
+            "drum",
+            2,
+            "#A9541F"
+          ],
+          [
+            "potato",
+            1,
+            "#E2B24F",
+            0.8
+          ],
+          [
+            "herb",
+            8,
+            "#3E8E2F"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (chicken-biryani.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Shared South Asian dish: no origin claim is made. Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "tehari",
+      "photoNo": 4,
+      "name": {
+        "bn": "তেহারি",
+        "en": "Tehari"
+      },
+      "aliases": [
+        "tehri",
+        "teheri"
+      ],
+      "subcategory": "rice",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "puran-dhaka",
+      "occasions": [
+        "special"
+      ],
+      "popular": 88,
+      "description": {
+        "bn": "সরিষার তেলে ছোট টুকরা গরুর মাংস দিয়ে রান্না চাল।",
+        "en": "Rice cooked in mustard oil with small pieces of beef."
+      },
+      "culturalAssociations": [
+        "পুরান ঢাকা"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/tehari.jpg",
+        "placeholderRecipe": [
+          "plate",
+          [
+            "g",
+            "#D8B24A",
+            "#EFD27A",
+            "#E6C25E",
+            "#C99A2E"
+          ],
+          [
+            "chunk",
+            7,
+            "#6E3418",
+            0.55
+          ],
+          [
+            "chilli",
+            3,
+            "#3E8E2F"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (tehari.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "bhuna-khichuri",
+      "photoNo": 5,
+      "name": {
+        "bn": "ভুনা খিচুড়ি",
+        "en": "Bhuna Khichuri"
+      },
+      "aliases": [
+        "khichuri",
+        "khichdi",
+        "khichuri bhuna"
+      ],
+      "subcategory": "rice",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 90,
+      "description": {
+        "bn": "চাল-ডালের ঝরঝরে খিচুড়ি, বৃষ্টির দিনের প্রিয় খাবার।",
+        "en": "A dry, fragrant rice-and-lentil khichuri, loved on rainy days."
+      },
+      "culturalAssociations": [
+        "বৃষ্টির দিন"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/bhuna-khichuri.jpg",
+        "placeholderRecipe": [
+          "plate",
+          [
+            "g",
+            "#D9A62E",
+            "#EBC251",
+            "#E2B23C",
+            "#C98F1E"
+          ],
+          [
+            "dots",
+            10,
+            "#5E8C31",
+            0.5
+          ],
+          [
+            "dots",
+            6,
+            "#B5642A",
+            0.6
+          ],
+          [
+            "chilli",
+            2,
+            "#3E8E2F"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (bhuna-khichuri.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "plain-rice",
+      "photoNo": 6,
+      "name": {
+        "bn": "সাদা ভাত",
+        "en": "Plain Rice"
+      },
+      "aliases": [
+        "bhat",
+        "vat",
+        "shada bhat",
+        "ভাত"
+      ],
+      "subcategory": "rice",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 95,
+      "description": {
+        "bn": "গরম ধোঁয়া ওঠা সাদা ভাত।",
+        "en": "Steaming plain white rice."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/plain-rice.jpg",
+        "placeholderRecipe": [
+          "plate",
+          [
+            "g",
+            "#F4F0E4",
+            "#FFFFFF",
+            "#FBF8EE",
+            "#EDE7D6"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (plain-rice.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "panta-ilish",
+      "photoNo": 7,
+      "name": {
+        "bn": "পান্তা ইলিশ",
+        "en": "Panta Ilish"
+      },
+      "aliases": [
+        "panta bhat",
+        "panta"
+      ],
+      "subcategory": "rice",
+      "categories": [
+        "bangladeshi"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 85,
+      "description": {
+        "bn": "পানিতে ভেজানো ভাত, সঙ্গে ইলিশ ভাজা, পেঁয়াজ আর কাঁচা মরিচ।",
+        "en": "Water-soaked rice with fried hilsa, onion and green chilli."
+      },
+      "culturalAssociations": [
+        "পহেলা বৈশাখ"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/panta-ilish.jpg",
+        "placeholderRecipe": [
+          "clay",
+          [
+            "l",
+            "#E9EEE6"
+          ],
+          [
+            "dots",
+            40,
+            "#FFFFFF",
+            0.5
+          ],
+          [
+            "fishSteak",
+            1,
+            "#C98A3A",
+            1
+          ],
+          [
+            "onion",
+            2,
+            "#B565A7",
+            0.55
+          ],
+          [
+            "chilli",
+            2,
+            "#3E8E2F",
+            0.9
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (panta-ilish.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "plain-polao",
+      "photoNo": 8,
+      "name": {
+        "bn": "সাদা পোলাও",
+        "en": "Plain Polao"
+      },
+      "aliases": [
+        "pulao",
+        "polao",
+        "pilaf",
+        "পোলাও"
+      ],
+      "subcategory": "rice",
+      "categories": [
+        "everyday",
+        "biyebari"
+      ],
+      "occasions": [
+        "party"
+      ],
+      "popular": 80,
+      "description": {
+        "bn": "ঘি আর গরম মসলার সুগন্ধি পোলাও।",
+        "en": "Fragrant rice cooked with ghee and whole spices."
+      },
+      "culturalAssociations": [
+        "বিয়েবাড়ি",
+        "ঈদ"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/plain-polao.jpg",
+        "placeholderRecipe": [
+          "plate",
+          [
+            "g",
+            "#EFD88F",
+            "#FBEFC0",
+            "#F6E3A0",
+            "#E9C96B"
+          ],
+          [
+            "dots",
+            8,
+            "#6B4526",
+            0.45
+          ],
+          [
+            "dots",
+            6,
+            "#D6A64A",
+            0.5
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (plain-polao.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "ilish-bhaja",
+      "photoNo": 9,
+      "name": {
+        "bn": "ইলিশ ভাজা",
+        "en": "Fried Hilsa"
+      },
+      "aliases": [
+        "ilish vaja",
+        "ilish bhaji",
+        "hilsa fry",
+        "ইলিশ"
+      ],
+      "subcategory": "fish",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 98,
+      "description": {
+        "bn": "সরিষার তেলে মচমচে করে ভাজা ইলিশের টুকরা।",
+        "en": "Hilsa steaks fried crisp in mustard oil."
+      },
+      "culturalAssociations": [
+        "বর্ষাকাল",
+        "পহেলা বৈশাখ"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/ilish-bhaja.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "fishSteak",
+            3,
+            "#C98A3A",
+            1.25
+          ],
+          [
+            "chilli",
+            2,
+            "#3E8E2F"
+          ],
+          [
+            "onion",
+            2,
+            "#B565A7",
+            0.5
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (ilish-bhaja.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "shorshe-ilish",
+      "photoNo": 10,
+      "name": {
+        "bn": "সরষে ইলিশ",
+        "en": "Mustard Hilsa"
+      },
+      "aliases": [
+        "sorshe ilish",
+        "shorshe",
+        "ilish bhapa"
+      ],
+      "subcategory": "fish",
+      "categories": [
+        "bangladeshi"
+      ],
+      "occasions": [
+        "special",
+        "party"
+      ],
+      "popular": 94,
+      "description": {
+        "bn": "সরষে বাটার ঝাঁঝালো ঝোলে ইলিশ।",
+        "en": "Hilsa in a sharp mustard gravy."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/shorshe-ilish.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#D8B02C",
+            "#E9C955"
+          ],
+          [
+            "fishSteak",
+            2,
+            "#C9CCC2",
+            1.3
+          ],
+          [
+            "chilli",
+            3,
+            "#3E8E2F"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (shorshe-ilish.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "rui-jhol",
+      "photoNo": 11,
+      "name": {
+        "bn": "রুই মাছের ঝোল",
+        "en": "Rui Fish Curry"
+      },
+      "aliases": [
+        "rui macher jhol",
+        "rohu curry",
+        "macher jhol"
+      ],
+      "subcategory": "fish",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 84,
+      "description": {
+        "bn": "আলু-টমেটো দিয়ে রুই মাছের পাতলা ঝোল।",
+        "en": "A light curry of rui fish with potato and tomato."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/rui-jhol.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#C4621F",
+            "#E08A3A"
+          ],
+          [
+            "fishSteak",
+            2,
+            "#B8742A",
+            1.2
+          ],
+          [
+            "potato",
+            2,
+            "#E2B24F",
+            0.75
+          ],
+          [
+            "herb",
+            8,
+            "#3E8E2F"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (rui-jhol.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "mach-bhaja",
+      "photoNo": 12,
+      "name": {
+        "bn": "মাছ ভাজা",
+        "en": "Fried Fish"
+      },
+      "aliases": [
+        "mach vaja",
+        "fish fry",
+        "mach bhaji"
+      ],
+      "subcategory": "fish",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 80,
+      "description": {
+        "bn": "হলুদ-লবণ মাখিয়ে ভাজা মাছ।",
+        "en": "Fish rubbed with turmeric and salt, then fried."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/mach-bhaja.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "fishWhole",
+            2,
+            "#B8742A",
+            1.1
+          ],
+          [
+            "lemon",
+            1,
+            "",
+            0.6
+          ],
+          [
+            "onion",
+            2,
+            "#B565A7",
+            0.5
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (mach-bhaja.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chingri-malaikari",
+      "photoNo": 13,
+      "name": {
+        "bn": "চিংড়ি মালাইকারি",
+        "en": "Prawn Malai Curry"
+      },
+      "aliases": [
+        "chingri malai curry",
+        "chingri",
+        "prawn curry"
+      ],
+      "subcategory": "fish",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "bagerhat",
+      "occasions": [
+        "party"
+      ],
+      "popular": 82,
+      "description": {
+        "bn": "নারকেলের দুধে রান্না বড় চিংড়ি।",
+        "en": "Large prawns cooked in coconut milk."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/chingri-malaikari.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#E6A24A",
+            "#F3C77E"
+          ],
+          [
+            "shrimp",
+            4,
+            "#EE7A4E",
+            1.15
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (chingri-malaikari.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "shutki-bhuna",
+      "photoNo": 14,
+      "name": {
+        "bn": "শুঁটকি ভুনা",
+        "en": "Shutki Bhuna"
+      },
+      "aliases": [
+        "shutki",
+        "sutki",
+        "dried fish"
+      ],
+      "subcategory": "fish",
+      "categories": [
+        "bangladeshi"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 78,
+      "description": {
+        "bn": "পেঁয়াজ-রসুনে কষানো ঝাল শুঁটকি।",
+        "en": "Dried fish cooked down with plenty of onion, garlic and chilli."
+      },
+      "culturalAssociations": [
+        "চট্টগ্রাম",
+        "সিলেট"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/shutki-bhuna.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#8E2F17",
+            "#B5492A"
+          ],
+          [
+            "fishWhole",
+            5,
+            "#6E3A1E",
+            0.55
+          ],
+          [
+            "chilli",
+            3,
+            "#C8321E",
+            0.8
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (shutki-bhuna.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "pabda-jhol",
+      "photoNo": 15,
+      "name": {
+        "bn": "পাবদা মাছের ঝোল",
+        "en": "Pabda Curry"
+      },
+      "aliases": [
+        "pabda",
+        "pabda macher jhol"
+      ],
+      "subcategory": "fish",
+      "categories": [
+        "bangladeshi"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 60,
+      "description": {
+        "bn": "হালকা মসলায় পাবদা মাছের ঝোল।",
+        "en": "Pabda fish in a lightly spiced curry."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/pabda-jhol.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#D49A2A",
+            "#E8BC55"
+          ],
+          [
+            "fishWhole",
+            3,
+            "#B9B6A6",
+            0.85
+          ],
+          [
+            "chilli",
+            2,
+            "#3E8E2F"
+          ],
+          [
+            "herb",
+            6,
+            "#3E8E2F"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (pabda-jhol.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "rupchanda-fry",
+      "photoNo": 16,
+      "name": {
+        "bn": "রূপচাঁদা ফ্রাই",
+        "en": "Fried Pomfret"
+      },
+      "aliases": [
+        "rupchanda",
+        "rupchada",
+        "pomfret"
+      ],
+      "subcategory": "fish",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "coxs-bazar",
+      "occasions": [
+        "treat",
+        "party"
+      ],
+      "popular": 62,
+      "description": {
+        "bn": "মচমচে ভাজা আস্ত রূপচাঁদা।",
+        "en": "A whole pomfret fried crisp."
+      },
+      "culturalAssociations": [
+        "কক্সবাজার"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/rupchanda-fry.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "fishWhole",
+            1,
+            "#C4832F",
+            1.25
+          ],
+          [
+            "lemon",
+            2,
+            "",
+            0.45
+          ],
+          [
+            "slice",
+            3,
+            "#7DB55B",
+            0.35
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (rupchanda-fry.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "loitta-fry",
+      "photoNo": 17,
+      "name": {
+        "bn": "লইট্টা ফ্রাই",
+        "en": "Loitta Fry"
+      },
+      "aliases": [
+        "loitta",
+        "loitya",
+        "bombay duck"
+      ],
+      "subcategory": "fish",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "chattogram",
+      "occasions": [
+        "treat"
+      ],
+      "popular": 48,
+      "description": {
+        "bn": "বেসনে ডুবিয়ে মচমচে ভাজা লইট্টা মাছ।",
+        "en": "Loitta fish dipped in batter and fried crisp."
+      },
+      "culturalAssociations": [
+        "চট্টগ্রাম"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/loitta-fry.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "roll",
+            5,
+            "#D09A3E",
+            0.8
+          ],
+          [
+            "lemon",
+            1,
+            "",
+            0.5
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (loitta-fry.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chitol-kofta",
+      "photoNo": 18,
+      "name": {
+        "bn": "চিতল মাছের কোফতা",
+        "en": "Chitol Fish Kofta"
+      },
+      "aliases": [
+        "chitol kopta",
+        "chitol",
+        "fish kofta"
+      ],
+      "subcategory": "fish",
+      "categories": [
+        "bangladeshi"
+      ],
+      "occasions": [
+        "party"
+      ],
+      "popular": 50,
+      "description": {
+        "bn": "চিতল মাছের কোফতা, ঘন ঝোলে।",
+        "en": "Chitol fish dumplings in a thick gravy."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/chitol-kofta.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#A84A1E",
+            "#C96A30"
+          ],
+          [
+            "ball",
+            5,
+            "#C98A4A",
+            0.95
+          ],
+          [
+            "herb",
+            6,
+            "#3E8E2F"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (chitol-kofta.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chicken-roast",
+      "photoNo": 19,
+      "name": {
+        "bn": "মুরগির রোস্ট",
+        "en": "Chicken Roast"
+      },
+      "aliases": [
+        "murgir roast",
+        "biye barir roast",
+        "roast"
+      ],
+      "subcategory": "meat",
+      "categories": [
+        "everyday",
+        "biyebari"
+      ],
+      "occasions": [
+        "party"
+      ],
+      "popular": 96,
+      "description": {
+        "bn": "ঘি-বাদাম-কিশমিশের মিষ্টি-ঝাল ঘন ঝোলে মুরগি।",
+        "en": "Chicken in a rich, mildly sweet gravy with ghee, nuts and raisins."
+      },
+      "culturalAssociations": [
+        "বিয়েবাড়ি",
+        "ঈদ"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/chicken-roast.jpg",
+        "placeholderRecipe": [
+          "plate",
+          [
+            "l",
+            "#8A4A1C",
+            "#B36A2C"
+          ],
+          [
+            "drum",
+            2,
+            "#9A4E1C",
+            1.2
+          ],
+          [
+            "dots",
+            6,
+            "#3B2412",
+            0.45
+          ],
+          [
+            "dots",
+            5,
+            "#E9D9A8",
+            0.4
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (chicken-roast.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "beef-bhuna",
+      "photoNo": 20,
+      "name": {
+        "bn": "গরুর মাংস ভুনা",
+        "en": "Beef Bhuna"
+      },
+      "aliases": [
+        "gorur mangsho",
+        "beef curry",
+        "beef vuna",
+        "গরুর মাংস"
+      ],
+      "subcategory": "meat",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special",
+        "party"
+      ],
+      "popular": 95,
+      "description": {
+        "bn": "কষানো মসলায় গরুর মাংস।",
+        "en": "Beef cooked down in well-browned spices."
+      },
+      "culturalAssociations": [
+        "কোরবানির ঈদ"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/beef-bhuna.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#6A2A12",
+            "#8E3F1C"
+          ],
+          [
+            "chunk",
+            6,
+            "#5A2A14",
+            0.9
+          ],
+          [
+            "chilli",
+            2,
+            "#3E8E2F",
+            0.8
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (beef-bhuna.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "kala-bhuna",
+      "photoNo": 21,
+      "name": {
+        "bn": "কালা ভুনা",
+        "en": "Kala Bhuna"
+      },
+      "aliases": [
+        "kalabhuna",
+        "kala vuna"
+      ],
+      "subcategory": "meat",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "chattogram",
+      "occasions": [
+        "party"
+      ],
+      "popular": 90,
+      "description": {
+        "bn": "দীর্ঘ সময় কষিয়ে কালচে করা গরুর মাংস।",
+        "en": "Beef cooked long and slow until almost black."
+      },
+      "culturalAssociations": [
+        "চট্টগ্রাম"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/kala-bhuna.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#2E170D"
+          ],
+          [
+            "chunk",
+            6,
+            "#24120A",
+            0.9
+          ],
+          [
+            "onion",
+            2,
+            "#B565A7",
+            0.4
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (kala-bhuna.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "mezbani-beef",
+      "photoNo": 22,
+      "name": {
+        "bn": "মেজবানি মাংস",
+        "en": "Mezbani Beef"
+      },
+      "aliases": [
+        "mezban",
+        "mejbani",
+        "mezbani gosht"
+      ],
+      "subcategory": "meat",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "chattogram",
+      "occasions": [
+        "party"
+      ],
+      "popular": 76,
+      "description": {
+        "bn": "চট্টগ্রামের মেজবানের ঝাল গরুর মাংস।",
+        "en": "The fiery beef of a Chattogram mezban feast."
+      },
+      "culturalAssociations": [
+        "চট্টগ্রাম"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/mezbani-beef.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#8E2A14",
+            "#B8431F"
+          ],
+          [
+            "chunk",
+            5,
+            "#5E2612",
+            0.95
+          ],
+          [
+            "dots",
+            5,
+            "#F0E2C0",
+            0.4
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (mezbani-beef.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "beef-rezala",
+      "photoNo": 23,
+      "name": {
+        "bn": "গরুর রেজালা",
+        "en": "Beef Rezala"
+      },
+      "aliases": [
+        "rejala",
+        "rezala"
+      ],
+      "subcategory": "meat",
+      "categories": [
+        "bangladeshi",
+        "biyebari"
+      ],
+      "occasions": [
+        "party"
+      ],
+      "popular": 74,
+      "description": {
+        "bn": "দই-মসলার ঘন ঝোলে নরম মাংস।",
+        "en": "Tender beef in a thick yoghurt-based gravy."
+      },
+      "culturalAssociations": [
+        "বিয়েবাড়ি"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/beef-rezala.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#C99A5A",
+            "#E3BE84"
+          ],
+          [
+            "chunk",
+            5,
+            "#7A4322",
+            0.9
+          ],
+          [
+            "chilli",
+            3,
+            "#3E8E2F",
+            0.8
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (beef-rezala.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "mutton-curry",
+      "photoNo": 24,
+      "name": {
+        "bn": "খাসির মাংস",
+        "en": "Mutton Curry"
+      },
+      "aliases": [
+        "khashir mangsho",
+        "khasir mangsho",
+        "mutton"
+      ],
+      "subcategory": "meat",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "party"
+      ],
+      "popular": 82,
+      "description": {
+        "bn": "আলু দিয়ে খাসির মাংসের ঝোল।",
+        "en": "Mutton curry with potato."
+      },
+      "culturalAssociations": [
+        "ঈদ"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/mutton-curry.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#9C3D1E",
+            "#C25A2A"
+          ],
+          [
+            "chunk",
+            4,
+            "#6E3418"
+          ],
+          [
+            "potato",
+            2,
+            "#E2B24F",
+            0.8
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (mutton-curry.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chicken-curry",
+      "photoNo": 25,
+      "name": {
+        "bn": "মুরগির ঝোল",
+        "en": "Chicken Curry"
+      },
+      "aliases": [
+        "murgir jhol",
+        "murgi",
+        "chicken jhol",
+        "মুরগির মাংস"
+      ],
+      "subcategory": "meat",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 90,
+      "description": {
+        "bn": "আলু দিয়ে ঘরোয়া মুরগির ঝোল।",
+        "en": "Everyday home-style chicken curry with potato."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/chicken-curry.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#B8521F",
+            "#D9772F"
+          ],
+          [
+            "drum",
+            2,
+            "#A9541F"
+          ],
+          [
+            "potato",
+            2,
+            "#E2B24F",
+            0.75
+          ],
+          [
+            "herb",
+            6,
+            "#3E8E2F"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (chicken-curry.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chicken-korma",
+      "photoNo": 26,
+      "name": {
+        "bn": "মুরগির কোরমা",
+        "en": "Chicken Korma"
+      },
+      "aliases": [
+        "korma",
+        "qorma",
+        "murgir korma"
+      ],
+      "subcategory": "meat",
+      "categories": [
+        "everyday",
+        "biyebari"
+      ],
+      "occasions": [
+        "party"
+      ],
+      "popular": 78,
+      "description": {
+        "bn": "দই-ঘি-বাদামের হালকা মিষ্টি ঝোলে মুরগি।",
+        "en": "Chicken in a mild, slightly sweet gravy of yoghurt, ghee and nuts."
+      },
+      "culturalAssociations": [
+        "বিয়েবাড়ি"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/chicken-korma.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#E7D3A4",
+            "#F3E6C4"
+          ],
+          [
+            "drum",
+            2,
+            "#D9B98A"
+          ],
+          [
+            "chilli",
+            2,
+            "#3E8E2F",
+            0.8
+          ],
+          [
+            "dots",
+            5,
+            "#B5642A",
+            0.4
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (chicken-korma.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "dim-bhuna",
+      "photoNo": 27,
+      "name": {
+        "bn": "ডিম ভুনা",
+        "en": "Egg Curry"
+      },
+      "aliases": [
+        "dim vuna",
+        "egg bhuna",
+        "dimer jhol",
+        "egg curry",
+        "ডিমের তরকারি"
+      ],
+      "subcategory": "meat",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 85,
+      "description": {
+        "bn": "ভাজা ডিম, পেঁয়াজ-টমেটোর ঘন মসলায়।",
+        "en": "Fried eggs in a thick onion and tomato masala."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/dim-bhuna.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#A8451C",
+            "#C9642B"
+          ],
+          [
+            "eggWhole",
+            3,
+            "#E2A94F",
+            1.05
+          ],
+          [
+            "herb",
+            8,
+            "#3E8E2F"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (dim-bhuna.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "hasher-mangsho",
+      "photoNo": 28,
+      "name": {
+        "bn": "হাঁসের মাংস ভুনা",
+        "en": "Duck Bhuna"
+      },
+      "aliases": [
+        "hash",
+        "hasher mangsho",
+        "duck curry"
+      ],
+      "subcategory": "meat",
+      "categories": [
+        "bangladeshi"
+      ],
+      "occasions": [
+        "party"
+      ],
+      "popular": 70,
+      "description": {
+        "bn": "শীতের রাতে ঝাল হাঁসের মাংস ভুনা।",
+        "en": "Spicy duck bhuna, a winter-night favourite."
+      },
+      "culturalAssociations": [
+        "শীতকাল"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/hasher-mangsho.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#5E2410",
+            "#7E3718"
+          ],
+          [
+            "chunk",
+            5,
+            "#4A2010",
+            0.9
+          ],
+          [
+            "chilli",
+            2,
+            "#C8321E",
+            0.8
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (hasher-mangsho.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "beef-satkora",
+      "photoNo": 29,
+      "name": {
+        "bn": "সাতকরা দিয়ে গরুর মাংস",
+        "en": "Beef with Satkora"
+      },
+      "aliases": [
+        "satkora",
+        "shatkora",
+        "hatkora"
+      ],
+      "subcategory": "meat",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "sylhet",
+      "occasions": [
+        "party"
+      ],
+      "popular": 58,
+      "description": {
+        "bn": "সিলেটের টক-সুগন্ধি সাতকরা দিয়ে গরুর মাংস।",
+        "en": "Beef cooked with satkora, Sylhet's fragrant citrus."
+      },
+      "culturalAssociations": [
+        "সিলেট"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/beef-satkora.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#7E3516",
+            "#A04C20"
+          ],
+          [
+            "chunk",
+            4,
+            "#5A2A14",
+            0.95
+          ],
+          [
+            "slice",
+            3,
+            "#9DB640",
+            0.6
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (beef-satkora.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chui-jhal",
+      "photoNo": 30,
+      "name": {
+        "bn": "চুইঝালের মাংস",
+        "en": "Chui Jhal Beef"
+      },
+      "aliases": [
+        "chuijhal",
+        "chui jhal"
+      ],
+      "subcategory": "meat",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "khulna",
+      "occasions": [
+        "party"
+      ],
+      "popular": 64,
+      "description": {
+        "bn": "চুইঝালের ঝাঁঝে রান্না গরু বা খাসির মাংস।",
+        "en": "Beef or mutton cooked with pungent chui jhal stems."
+      },
+      "culturalAssociations": [
+        "খুলনা"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/chui-jhal.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#7A2E14",
+            "#9C4520"
+          ],
+          [
+            "chunk",
+            4,
+            "#5A2A14",
+            0.95
+          ],
+          [
+            "roll",
+            3,
+            "#B9A27A",
+            0.4
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (chui-jhal.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "nihari",
+      "photoNo": 31,
+      "name": {
+        "bn": "নিহারি",
+        "en": "Nihari"
+      },
+      "aliases": [
+        "nehari",
+        "nalli nihari"
+      ],
+      "subcategory": "meat",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "puran-dhaka",
+      "occasions": [
+        "special",
+        "treat"
+      ],
+      "popular": 72,
+      "description": {
+        "bn": "সারা রাত জ্বাল দেওয়া পায়ার ঘন ঝোল, সকালের নাস্তায়।",
+        "en": "A thick shank stew simmered overnight, eaten at breakfast."
+      },
+      "culturalAssociations": [
+        "পুরান ঢাকা"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/nihari.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#9A5A1E",
+            "#C98A3A"
+          ],
+          [
+            "chunk",
+            2,
+            "#6E3418",
+            1.1
+          ],
+          [
+            "roll",
+            1,
+            "#F0E4C8",
+            0.7
+          ],
+          [
+            "herb",
+            8,
+            "#3E8E2F"
+          ],
+          [
+            "lemon",
+            1,
+            "",
+            0.45
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (nihari.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Shared South Asian dish: no origin claim is made. Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "haleem",
+      "photoNo": 32,
+      "name": {
+        "bn": "হালিম",
+        "en": "Haleem"
+      },
+      "aliases": [
+        "halim"
+      ],
+      "subcategory": "meat",
+      "categories": [
+        "bangladeshi",
+        "street-food"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 86,
+      "description": {
+        "bn": "ডাল-গম-মাংসের ঘন হালিম, ওপরে বেরেস্তা আর লেবু।",
+        "en": "A thick stew of lentils, wheat and meat, topped with fried onion and lemon."
+      },
+      "culturalAssociations": [
+        "রমজান"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/haleem.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#B07A2E",
+            "#D09A4A"
+          ],
+          [
+            "chunk",
+            3,
+            "#6E3418",
+            0.6
+          ],
+          [
+            "strands",
+            8,
+            "#6B3A16"
+          ],
+          [
+            "herb",
+            10,
+            "#3E8E2F"
+          ],
+          [
+            "lemon",
+            1,
+            "",
+            0.5
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (haleem.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Shared South Asian dish: no origin claim is made. Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "sheek-kebab",
+      "photoNo": 33,
+      "name": {
+        "bn": "শিক কাবাব",
+        "en": "Sheek Kebab"
+      },
+      "aliases": [
+        "seekh kabab",
+        "shik kabab",
+        "sheek kabab"
+      ],
+      "subcategory": "meat",
+      "categories": [
+        "bangladeshi",
+        "street-food"
+      ],
+      "occasions": [
+        "treat",
+        "party"
+      ],
+      "popular": 80,
+      "description": {
+        "bn": "কয়লার আগুনে শিকে পোড়ানো মাংসের কাবাব।",
+        "en": "Minced-meat kebabs grilled on skewers over charcoal."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/sheek-kebab.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "stick",
+            3,
+            "#6E3A1C",
+            1
+          ],
+          [
+            "onion",
+            3,
+            "#B565A7",
+            0.4
+          ],
+          [
+            "lemon",
+            1,
+            "",
+            0.5
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (sheek-kebab.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Shared South Asian dish: no origin claim is made. Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "jali-kebab",
+      "photoNo": 34,
+      "name": {
+        "bn": "জালি কাবাব",
+        "en": "Jali Kebab"
+      },
+      "aliases": [
+        "jali kabab",
+        "jaali kebab"
+      ],
+      "subcategory": "meat",
+      "categories": [
+        "bangladeshi",
+        "biyebari"
+      ],
+      "occasions": [
+        "party"
+      ],
+      "popular": 60,
+      "description": {
+        "bn": "ডিমের জালি মোড়ানো কিমার কাবাব।",
+        "en": "Minced-meat patties fried in a lacy egg coating."
+      },
+      "culturalAssociations": [
+        "বিয়েবাড়ি"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/jali-kebab.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "disc",
+            4,
+            "#8A4A1E",
+            1
+          ],
+          [
+            "slice",
+            3,
+            "#7DB55B",
+            0.35
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (jali-kebab.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chap",
+      "photoNo": 35,
+      "name": {
+        "bn": "চাপ",
+        "en": "Chap"
+      },
+      "aliases": [
+        "beef chap",
+        "chaap",
+        "chicken chap"
+      ],
+      "subcategory": "meat",
+      "categories": [
+        "bangladeshi",
+        "local",
+        "street-food"
+      ],
+      "district": "puran-dhaka",
+      "occasions": [
+        "treat"
+      ],
+      "popular": 68,
+      "description": {
+        "bn": "তাওয়ায় ভাজা মসলাদার মাংসের চাপ, লুচির সঙ্গে।",
+        "en": "Flattened spiced meat fried on a griddle, eaten with luchi."
+      },
+      "culturalAssociations": [
+        "পুরান ঢাকা"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/chap.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "chunk",
+            3,
+            "#6A3014",
+            1.3
+          ],
+          [
+            "disc",
+            2,
+            "#F1DDA6",
+            0.7
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (chap.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "aloo-bhorta",
+      "photoNo": 36,
+      "name": {
+        "bn": "আলু ভর্তা",
+        "en": "Aloo Bhorta"
+      },
+      "aliases": [
+        "alu vorta",
+        "alu bhorta",
+        "aloo vorta",
+        "mashed potato"
+      ],
+      "subcategory": "bhorta",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 93,
+      "description": {
+        "bn": "সরিষার তেল, পেঁয়াজ আর শুকনা মরিচে মাখা আলু।",
+        "en": "Potato mashed with mustard oil, onion and dried chilli."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/aloo-bhorta.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "mound",
+            1,
+            "#EBCB6A",
+            1.45
+          ],
+          [
+            "chilli",
+            2,
+            "#C8321E",
+            0.8
+          ],
+          [
+            "onion",
+            2,
+            "#B565A7",
+            0.4
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (aloo-bhorta.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "begun-bhorta",
+      "photoNo": 37,
+      "name": {
+        "bn": "বেগুন ভর্তা",
+        "en": "Begun Bhorta"
+      },
+      "aliases": [
+        "begun vorta",
+        "baingan bharta",
+        "eggplant mash"
+      ],
+      "subcategory": "bhorta",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 80,
+      "description": {
+        "bn": "পোড়া বেগুনের ভর্তা।",
+        "en": "Mashed fire-roasted eggplant."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/begun-bhorta.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "mound",
+            1,
+            "#8E7A4E",
+            1.45
+          ],
+          [
+            "chilli",
+            2,
+            "#3E8E2F",
+            0.8
+          ],
+          [
+            "herb",
+            8,
+            "#3E8E2F"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (begun-bhorta.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "shutki-bhorta",
+      "photoNo": 38,
+      "name": {
+        "bn": "শুঁটকি ভর্তা",
+        "en": "Shutki Bhorta"
+      },
+      "aliases": [
+        "shutki vorta",
+        "sutki bhorta"
+      ],
+      "subcategory": "bhorta",
+      "categories": [
+        "bangladeshi"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 66,
+      "description": {
+        "bn": "ঝাল ঝাল শুঁটকি ভর্তা।",
+        "en": "A fiery mash of dried fish."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/shutki-bhorta.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "mound",
+            1,
+            "#9A4A22",
+            1.4
+          ],
+          [
+            "chilli",
+            3,
+            "#C8321E",
+            0.8
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (shutki-bhorta.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "tomato-bhorta",
+      "photoNo": 39,
+      "name": {
+        "bn": "টমেটো ভর্তা",
+        "en": "Tomato Bhorta"
+      },
+      "aliases": [
+        "tomato vorta",
+        "tometo bhorta"
+      ],
+      "subcategory": "bhorta",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 55,
+      "description": {
+        "bn": "পোড়া টমেটো, ধনেপাতা আর কাঁচা মরিচের ভর্তা।",
+        "en": "Roasted tomato mashed with coriander and green chilli."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/tomato-bhorta.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "mound",
+            1,
+            "#D4482A",
+            1.4
+          ],
+          [
+            "herb",
+            12,
+            "#3E8E2F"
+          ],
+          [
+            "chilli",
+            1,
+            "#3E8E2F",
+            0.8
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (tomato-bhorta.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "begun-bhaja",
+      "photoNo": 40,
+      "name": {
+        "bn": "বেগুন ভাজা",
+        "en": "Fried Eggplant"
+      },
+      "aliases": [
+        "begun vaja",
+        "begun bhaji"
+      ],
+      "subcategory": "bhorta",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 78,
+      "description": {
+        "bn": "হলুদ-লবণ মাখিয়ে ভাজা বেগুনের চাক।",
+        "en": "Rounds of eggplant fried with turmeric and salt."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/begun-bhaja.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "disc",
+            4,
+            "#7A4A2A",
+            1.05
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (begun-bhaja.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "aloo-bhaji",
+      "photoNo": 41,
+      "name": {
+        "bn": "আলু ভাজি",
+        "en": "Aloo Bhaji"
+      },
+      "aliases": [
+        "alu vaji",
+        "alu bhaji",
+        "potato fry"
+      ],
+      "subcategory": "bhorta",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 82,
+      "description": {
+        "bn": "ঝিরিঝিরি কাটা আলু ভাজি।",
+        "en": "Finely shredded potato, stir-fried."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/aloo-bhaji.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "mound",
+            1,
+            "#E9C24A",
+            1.1
+          ],
+          [
+            "strands",
+            26,
+            "#F0D066"
+          ],
+          [
+            "chilli",
+            2,
+            "#3E8E2F",
+            0.8
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (aloo-bhaji.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "dim-bhaji",
+      "photoNo": 42,
+      "name": {
+        "bn": "ডিম ভাজি",
+        "en": "Omelette"
+      },
+      "aliases": [
+        "dim vaji",
+        "dim bhaja",
+        "mamlet",
+        "omelet"
+      ],
+      "subcategory": "bhorta",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 88,
+      "description": {
+        "bn": "পেঁয়াজ-মরিচ দিয়ে ডিম ভাজি।",
+        "en": "An omelette with onion and green chilli."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/dim-bhaji.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "disc",
+            1,
+            "#F0C24A",
+            1.9
+          ],
+          [
+            "herb",
+            10,
+            "#3E8E2F"
+          ],
+          [
+            "dots",
+            6,
+            "#C8321E",
+            0.35
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (dim-bhaji.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "korola-bhaji",
+      "photoNo": 43,
+      "name": {
+        "bn": "করলা ভাজি",
+        "en": "Bitter Gourd Fry"
+      },
+      "aliases": [
+        "korola vaji",
+        "karela"
+      ],
+      "subcategory": "bhorta",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 50,
+      "description": {
+        "bn": "আলু দিয়ে করলা ভাজি।",
+        "en": "Bitter gourd fried with potato."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/korola-bhaji.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "slice",
+            9,
+            "#5E8C31",
+            0.75
+          ],
+          [
+            "potato",
+            3,
+            "#E2B24F",
+            0.5
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (korola-bhaji.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "dal",
+      "photoNo": 44,
+      "name": {
+        "bn": "ডাল",
+        "en": "Dal"
+      },
+      "aliases": [
+        "daal",
+        "masoor dal",
+        "patla dal",
+        "mosur dal"
+      ],
+      "subcategory": "veg",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 96,
+      "description": {
+        "bn": "রসুন-পেঁয়াজের বাগাড় দেওয়া পাতলা মসুর ডাল।",
+        "en": "Thin red-lentil dal tempered with garlic and onion."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/dal.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#E3B23C",
+            "#F0CB5E"
+          ],
+          [
+            "herb",
+            10,
+            "#3E8E2F"
+          ],
+          [
+            "chilli",
+            1,
+            "#C8321E",
+            0.8
+          ],
+          [
+            "dots",
+            5,
+            "#8A5A1E",
+            0.35
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (dal.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "shak-bhaji",
+      "photoNo": 45,
+      "name": {
+        "bn": "শাক ভাজি",
+        "en": "Stir-fried Greens"
+      },
+      "aliases": [
+        "shak",
+        "shaak",
+        "lal shak",
+        "shak vaji"
+      ],
+      "subcategory": "veg",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 75,
+      "description": {
+        "bn": "রসুন-শুকনা মরিচে ভাজা শাক।",
+        "en": "Leafy greens stir-fried with garlic and dried chilli."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/shak-bhaji.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "mound",
+            1,
+            "#3F7D3A",
+            1.5
+          ],
+          [
+            "strands",
+            14,
+            "#2F6630"
+          ],
+          [
+            "chilli",
+            2,
+            "#C8321E",
+            0.7
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (shak-bhaji.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "mixed-shobji",
+      "photoNo": 46,
+      "name": {
+        "bn": "মিক্সড সবজি",
+        "en": "Mixed Vegetables"
+      },
+      "aliases": [
+        "labra",
+        "shobji",
+        "sobji",
+        "vegetable"
+      ],
+      "subcategory": "veg",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 72,
+      "description": {
+        "bn": "নানা রকম সবজির হালকা তরকারি।",
+        "en": "A light curry of mixed seasonal vegetables."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/mixed-shobji.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#D9A93A"
+          ],
+          [
+            "potato",
+            3,
+            "#E2B24F",
+            0.7
+          ],
+          [
+            "slice",
+            4,
+            "#5E8C31",
+            0.6
+          ],
+          [
+            "dots",
+            6,
+            "#E0752A",
+            0.9
+          ],
+          [
+            "dots",
+            6,
+            "#F2EEDD",
+            0.9
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (mixed-shobji.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "lau-chingri",
+      "photoNo": 47,
+      "name": {
+        "bn": "লাউ চিংড়ি",
+        "en": "Bottle Gourd with Prawn"
+      },
+      "aliases": [
+        "lau chingri",
+        "lao chingri"
+      ],
+      "subcategory": "veg",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 58,
+      "description": {
+        "bn": "ছোট চিংড়ি দিয়ে লাউয়ের তরকারি।",
+        "en": "Bottle gourd cooked with small prawns."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/lau-chingri.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#DCE3B0"
+          ],
+          [
+            "square",
+            6,
+            "#C9DDA0",
+            0.6
+          ],
+          [
+            "shrimp",
+            4,
+            "#EE7A4E",
+            0.6
+          ],
+          [
+            "herb",
+            6,
+            "#3E8E2F"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (lau-chingri.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "aloor-dom",
+      "photoNo": 48,
+      "name": {
+        "bn": "আলুর দম",
+        "en": "Aloor Dom"
+      },
+      "aliases": [
+        "alur dom",
+        "dum aloo"
+      ],
+      "subcategory": "veg",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 60,
+      "description": {
+        "bn": "ছোট আলুর ঘন মসলাদার তরকারি।",
+        "en": "Small potatoes in a thick spiced gravy."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/aloor-dom.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#B5521F",
+            "#D07530"
+          ],
+          [
+            "potato",
+            6,
+            "#D9A03A",
+            0.85
+          ],
+          [
+            "herb",
+            8,
+            "#3E8E2F"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (aloor-dom.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "paratha",
+      "photoNo": 49,
+      "name": {
+        "bn": "পরোটা",
+        "en": "Paratha"
+      },
+      "aliases": [
+        "porota",
+        "parata",
+        "porotha"
+      ],
+      "subcategory": "bread",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special",
+        "treat"
+      ],
+      "popular": 90,
+      "description": {
+        "bn": "তেলে ভাজা পরতে পরতে খাস্তা পরোটা।",
+        "en": "Flaky, layered flatbread fried in oil."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/paratha.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "layers",
+            2,
+            "#E2B466",
+            1.25
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (paratha.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "ruti",
+      "photoNo": 50,
+      "name": {
+        "bn": "রুটি",
+        "en": "Ruti"
+      },
+      "aliases": [
+        "roti",
+        "chapati",
+        "atta ruti",
+        "ruti"
+      ],
+      "subcategory": "bread",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "special"
+      ],
+      "popular": 80,
+      "description": {
+        "bn": "তাওয়ায় সেঁকা আটার রুটি।",
+        "en": "Wholewheat flatbread cooked on a griddle."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/ruti.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "disc",
+            2,
+            "#EAD3A2",
+            1.3
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (ruti.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "naan",
+      "photoNo": 51,
+      "name": {
+        "bn": "নান রুটি",
+        "en": "Naan"
+      },
+      "aliases": [
+        "nan",
+        "nan ruti",
+        "tandoori ruti"
+      ],
+      "subcategory": "bread",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "treat",
+        "party"
+      ],
+      "popular": 70,
+      "description": {
+        "bn": "তন্দুরে সেঁকা নরম নান।",
+        "en": "Soft bread baked in a tandoor."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/naan.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "naan",
+            2,
+            "#EBCB8B",
+            1
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (naan.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Shared South Asian dish: no origin claim is made. Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "luchi",
+      "photoNo": 52,
+      "name": {
+        "bn": "লুচি",
+        "en": "Luchi"
+      },
+      "aliases": [
+        "luchi",
+        "puri"
+      ],
+      "subcategory": "bread",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "treat",
+        "special"
+      ],
+      "popular": 55,
+      "description": {
+        "bn": "ফুলকো সাদা লুচি।",
+        "en": "Puffed, pale deep-fried bread."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/luchi.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "disc",
+            4,
+            "#F4E3B4",
+            1.05
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (luchi.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "bakarkhani",
+      "photoNo": 53,
+      "name": {
+        "bn": "বাকরখানি",
+        "en": "Bakarkhani"
+      },
+      "aliases": [
+        "bakorkhani",
+        "bakharkhani"
+      ],
+      "subcategory": "bread",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "puran-dhaka",
+      "occasions": [
+        "treat"
+      ],
+      "popular": 62,
+      "description": {
+        "bn": "চায়ের সঙ্গে খাস্তা বাকরখানি।",
+        "en": "Crisp, layered bakarkhani, eaten with tea."
+      },
+      "culturalAssociations": [
+        "পুরান ঢাকা"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/bakarkhani.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "layers",
+            4,
+            "#D9A24E",
+            0.95
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (bakarkhani.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "mughlai-paratha",
+      "photoNo": 54,
+      "name": {
+        "bn": "মোগলাই পরোটা",
+        "en": "Mughlai Paratha"
+      },
+      "aliases": [
+        "moglai",
+        "moglai porota",
+        "mughlai"
+      ],
+      "subcategory": "bread",
+      "categories": [
+        "bangladeshi",
+        "street-food"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 76,
+      "description": {
+        "bn": "ডিম-কিমার পুর ভরা ভাজা পরোটা।",
+        "en": "Fried paratha stuffed with egg and minced meat."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/mughlai-paratha.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "square",
+            4,
+            "#D9A24E",
+            1.1
+          ],
+          [
+            "slice",
+            3,
+            "#7DB55B",
+            0.3
+          ],
+          [
+            "onion",
+            2,
+            "#B565A7",
+            0.3
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (mughlai-paratha.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "fuchka",
+      "photoNo": 55,
+      "name": {
+        "bn": "ফুচকা",
+        "en": "Fuchka"
+      },
+      "aliases": [
+        "phuchka",
+        "fuska",
+        "puchka",
+        "fuchka"
+      ],
+      "subcategory": "snack",
+      "categories": [
+        "everyday",
+        "street-food"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 99,
+      "description": {
+        "bn": "মচমচে খোলে ডাবলির পুর, সঙ্গে তেঁতুলের টক।",
+        "en": "Crisp shells filled with spiced peas, served with tamarind water."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/fuchka.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "shell",
+            7,
+            "#E0A84E",
+            1.05
+          ],
+          [
+            "herb",
+            8,
+            "#3E8E2F"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (fuchka.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Shared South Asian dish: no origin claim is made. Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chotpoti",
+      "photoNo": 56,
+      "name": {
+        "bn": "চটপটি",
+        "en": "Chotpoti"
+      },
+      "aliases": [
+        "chatpati",
+        "chotpoti",
+        "chatpoti"
+      ],
+      "subcategory": "snack",
+      "categories": [
+        "everyday",
+        "street-food"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 94,
+      "description": {
+        "bn": "ডাবলি, আলু, ডিম আর তেঁতুলের টকে ঝাল চটপটি।",
+        "en": "Spicy peas and potato with egg and tamarind."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/chotpoti.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#C9A04A"
+          ],
+          [
+            "dots",
+            34,
+            "#E3C36A",
+            1
+          ],
+          [
+            "egg",
+            2,
+            "",
+            0.75
+          ],
+          [
+            "herb",
+            12,
+            "#3E8E2F"
+          ],
+          [
+            "dots",
+            8,
+            "#C8321E",
+            0.4
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (chotpoti.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "singara",
+      "photoNo": 57,
+      "name": {
+        "bn": "সিঙ্গারা",
+        "en": "Singara"
+      },
+      "aliases": [
+        "shingara",
+        "singara",
+        "samosa"
+      ],
+      "subcategory": "snack",
+      "categories": [
+        "everyday",
+        "street-food"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 92,
+      "description": {
+        "bn": "আলুর পুর ভরা তিনকোনা সিঙ্গারা।",
+        "en": "Pyramid-shaped pastry stuffed with spiced potato."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/singara.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "tri",
+            3,
+            "#C9853A",
+            1.15
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (singara.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "samosa",
+      "photoNo": 58,
+      "name": {
+        "bn": "সমুচা",
+        "en": "Samosa"
+      },
+      "aliases": [
+        "somucha",
+        "shomucha",
+        "samucha"
+      ],
+      "subcategory": "snack",
+      "categories": [
+        "everyday",
+        "street-food"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 85,
+      "description": {
+        "bn": "পাতলা খোলে কিমা বা সবজির পুর ভরা সমুচা।",
+        "en": "Thin, flat triangles filled with mince or vegetables."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/samosa.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "tri",
+            4,
+            "#D9A04A",
+            0.95
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (samosa.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "jhalmuri",
+      "photoNo": 59,
+      "name": {
+        "bn": "ঝালমুড়ি",
+        "en": "Jhalmuri"
+      },
+      "aliases": [
+        "jhal muri",
+        "jhalmuri",
+        "muri makha"
+      ],
+      "subcategory": "snack",
+      "categories": [
+        "everyday",
+        "street-food"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 90,
+      "description": {
+        "bn": "সরিষার তেল, চানাচুর, পেঁয়াজ-মরিচে মাখা মুড়ি।",
+        "en": "Puffed rice tossed with mustard oil, chanachur, onion and chilli."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/jhalmuri.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          "none",
+          [
+            "dots",
+            70,
+            "#FBF6E6",
+            1
+          ],
+          [
+            "dots",
+            12,
+            "#D9A03A",
+            0.6
+          ],
+          [
+            "dots",
+            8,
+            "#C8321E",
+            0.4
+          ],
+          [
+            "herb",
+            12,
+            "#3E8E2F"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (jhalmuri.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "piyaju",
+      "photoNo": 60,
+      "name": {
+        "bn": "পিঁয়াজু",
+        "en": "Piyaju"
+      },
+      "aliases": [
+        "peyaju",
+        "piaju",
+        "piyaju",
+        "peaju"
+      ],
+      "subcategory": "snack",
+      "categories": [
+        "everyday",
+        "street-food"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 86,
+      "description": {
+        "bn": "ডাল-পেঁয়াজের মচমচে বড়া।",
+        "en": "Crisp fritters of lentil and onion."
+      },
+      "culturalAssociations": [
+        "ইফতার"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/piyaju.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "chunk",
+            6,
+            "#C4832F",
+            0.95
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (piyaju.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "beguni",
+      "photoNo": 61,
+      "name": {
+        "bn": "বেগুনি",
+        "en": "Beguni"
+      },
+      "aliases": [
+        "beguni",
+        "baguni"
+      ],
+      "subcategory": "snack",
+      "categories": [
+        "everyday",
+        "street-food"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 82,
+      "description": {
+        "bn": "বেসনে ডুবিয়ে ভাজা বেগুনের ফালি।",
+        "en": "Slices of eggplant fried in gram-flour batter."
+      },
+      "culturalAssociations": [
+        "ইফতার"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/beguni.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "oval",
+            4,
+            "#D9A03A",
+            1
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (beguni.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "aloor-chop",
+      "photoNo": 62,
+      "name": {
+        "bn": "আলুর চপ",
+        "en": "Aloor Chop"
+      },
+      "aliases": [
+        "alur chop",
+        "aloo chop"
+      ],
+      "subcategory": "snack",
+      "categories": [
+        "everyday",
+        "street-food"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 80,
+      "description": {
+        "bn": "মসলা মাখা আলুর ভাজা চপ।",
+        "en": "Fried croquettes of spiced mashed potato."
+      },
+      "culturalAssociations": [
+        "ইফতার"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/aloor-chop.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "potato",
+            4,
+            "#B8742A",
+            1.15
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (aloor-chop.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chola-bhuna",
+      "photoNo": 63,
+      "name": {
+        "bn": "ছোলা ভুনা",
+        "en": "Chola Bhuna"
+      },
+      "aliases": [
+        "chhola",
+        "chola",
+        "chana",
+        "chickpea"
+      ],
+      "subcategory": "snack",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 78,
+      "description": {
+        "bn": "পেঁয়াজ-মসলায় ভুনা ছোলা।",
+        "en": "Chickpeas cooked dry with onion and spices."
+      },
+      "culturalAssociations": [
+        "ইফতার"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/chola-bhuna.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#8A4A1C"
+          ],
+          [
+            "dots",
+            46,
+            "#B5772E",
+            1.05
+          ],
+          [
+            "herb",
+            8,
+            "#3E8E2F"
+          ],
+          [
+            "chilli",
+            2,
+            "#3E8E2F",
+            0.7
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (chola-bhuna.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "dal-puri",
+      "photoNo": 64,
+      "name": {
+        "bn": "ডালপুরি",
+        "en": "Dal Puri"
+      },
+      "aliases": [
+        "dalpuri",
+        "dal puri"
+      ],
+      "subcategory": "snack",
+      "categories": [
+        "everyday",
+        "street-food"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 74,
+      "description": {
+        "bn": "ডালের পুর ভরা ভাজা পুরি।",
+        "en": "Fried bread stuffed with spiced lentils."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/dal-puri.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "disc",
+            3,
+            "#D9A85A",
+            1.15
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (dal-puri.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "velpuri",
+      "photoNo": 65,
+      "name": {
+        "bn": "ভেলপুরি",
+        "en": "Velpuri"
+      },
+      "aliases": [
+        "bhelpuri",
+        "velpuri",
+        "bhel puri"
+      ],
+      "subcategory": "snack",
+      "categories": [
+        "everyday",
+        "street-food"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 60,
+      "description": {
+        "bn": "ছোট পুরির ওপর ঘুগনি, পেঁয়াজ আর টক।",
+        "en": "Small crisp puris topped with peas, onion and tangy sauce."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/velpuri.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "disc",
+            5,
+            "#E0B25A",
+            0.8
+          ],
+          [
+            "dots",
+            14,
+            "#C9A04A",
+            0.5
+          ],
+          [
+            "herb",
+            10,
+            "#3E8E2F"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (velpuri.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Shared South Asian dish: no origin claim is made. Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "bhapa-pitha",
+      "photoNo": 66,
+      "name": {
+        "bn": "ভাপা পিঠা",
+        "en": "Bhapa Pitha"
+      },
+      "aliases": [
+        "vapa pitha",
+        "bhapa pitha"
+      ],
+      "subcategory": "pitha",
+      "categories": [
+        "everyday",
+        "street-food",
+        "mishti-pitha"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 90,
+      "description": {
+        "bn": "চালের গুঁড়ায় গুড়-নারকেল দিয়ে ভাপানো পিঠা।",
+        "en": "Steamed rice-flour cakes filled with jaggery and coconut."
+      },
+      "culturalAssociations": [
+        "শীতকাল"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/bhapa-pitha.jpg",
+        "placeholderRecipe": [
+          "leaf",
+          "none",
+          [
+            "dome",
+            3,
+            "#FBF7EC",
+            1.2
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (bhapa-pitha.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chitoi-pitha",
+      "photoNo": 67,
+      "name": {
+        "bn": "চিতই পিঠা",
+        "en": "Chitoi Pitha"
+      },
+      "aliases": [
+        "chitoi",
+        "chitui pitha"
+      ],
+      "subcategory": "pitha",
+      "categories": [
+        "everyday",
+        "street-food",
+        "mishti-pitha"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 84,
+      "description": {
+        "bn": "মাটির খোলায় সেঁকা চিতই, ভর্তা বা গুড়ের সঙ্গে।",
+        "en": "Rice cakes cooked in a clay mould, eaten with bhorta or jaggery."
+      },
+      "culturalAssociations": [
+        "শীতকাল"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/chitoi-pitha.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "disc",
+            3,
+            "#F6EFDC",
+            1.15
+          ],
+          [
+            "mound",
+            1,
+            "#9A4A22",
+            0.45
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (chitoi-pitha.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "patishapta",
+      "photoNo": 68,
+      "name": {
+        "bn": "পাটিসাপটা",
+        "en": "Patishapta"
+      },
+      "aliases": [
+        "patisapta",
+        "patishapta"
+      ],
+      "subcategory": "pitha",
+      "categories": [
+        "bangladeshi",
+        "mishti-pitha"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 80,
+      "description": {
+        "bn": "ক্ষীর বা নারকেলের পুর ভরা পাতলা রোল পিঠা।",
+        "en": "Thin crepes rolled around a filling of kheer or coconut."
+      },
+      "culturalAssociations": [
+        "শীতকাল"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/patishapta.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "roll",
+            4,
+            "#F1DDA6",
+            1.05
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (patishapta.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "puli-pitha",
+      "photoNo": 69,
+      "name": {
+        "bn": "পুলি পিঠা",
+        "en": "Puli Pitha"
+      },
+      "aliases": [
+        "puli",
+        "puli pitha"
+      ],
+      "subcategory": "pitha",
+      "categories": [
+        "bangladeshi",
+        "mishti-pitha"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 66,
+      "description": {
+        "bn": "নারকেল-গুড়ের পুর ভরা অর্ধচন্দ্র পিঠা।",
+        "en": "Half-moon dumplings filled with coconut and jaggery."
+      },
+      "culturalAssociations": [
+        "শীতকাল"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/puli-pitha.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "crescent",
+            4,
+            "#F4E8CC",
+            1.05
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (puli-pitha.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "teler-pitha",
+      "photoNo": 70,
+      "name": {
+        "bn": "তেলের পিঠা",
+        "en": "Teler Pitha"
+      },
+      "aliases": [
+        "pakan pitha",
+        "poa pitha",
+        "tel pitha"
+      ],
+      "subcategory": "pitha",
+      "categories": [
+        "bangladeshi",
+        "mishti-pitha"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 64,
+      "description": {
+        "bn": "গুড়ের গোলা তেলে ভেজে ফোলানো পিঠা।",
+        "en": "Jaggery batter fried until puffed."
+      },
+      "culturalAssociations": [
+        "শীতকাল"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/teler-pitha.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "disc",
+            4,
+            "#A8641E",
+            1
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (teler-pitha.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "nakshi-pitha",
+      "photoNo": 71,
+      "name": {
+        "bn": "নকশি পিঠা",
+        "en": "Nakshi Pitha"
+      },
+      "aliases": [
+        "nokshi pitha",
+        "nakshi"
+      ],
+      "subcategory": "pitha",
+      "categories": [
+        "bangladeshi",
+        "mishti-pitha"
+      ],
+      "occasions": [
+        "treat",
+        "party"
+      ],
+      "popular": 50,
+      "description": {
+        "bn": "হাতে নকশা কাটা ভাজা পিঠা।",
+        "en": "Fried rice cakes carved by hand with patterns."
+      },
+      "culturalAssociations": [
+        "বিয়েবাড়ি"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/nakshi-pitha.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "flower",
+            3,
+            "#E0A85A",
+            1.15
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (nakshi-pitha.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "mishti-doi",
+      "photoNo": 72,
+      "name": {
+        "bn": "মিষ্টি দই",
+        "en": "Mishti Doi"
+      },
+      "aliases": [
+        "misti doi",
+        "mishti doi",
+        "sweet yogurt",
+        "bogurar doi",
+        "doi"
+      ],
+      "subcategory": "sweet",
+      "categories": [
+        "everyday",
+        "local",
+        "biyebari",
+        "mishti-pitha"
+      ],
+      "district": "bogura",
+      "occasions": [
+        "party",
+        "treat"
+      ],
+      "popular": 97,
+      "description": {
+        "bn": "মাটির হাঁড়িতে জমানো মিষ্টি দই।",
+        "en": "Sweet yoghurt set in a clay pot."
+      },
+      "culturalAssociations": [
+        "বগুড়া",
+        "বিয়েবাড়ি"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/mishti-doi.jpg",
+        "placeholderRecipe": [
+          "clay",
+          [
+            "l",
+            "#F2DDB4"
+          ],
+          [
+            "dots",
+            9,
+            "#D9B27A",
+            1.6
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (mishti-doi.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "roshogolla",
+      "photoNo": 73,
+      "name": {
+        "bn": "রসগোল্লা",
+        "en": "Roshogolla"
+      },
+      "aliases": [
+        "rasgulla",
+        "rosogolla",
+        "roshogolla"
+      ],
+      "subcategory": "sweet",
+      "categories": [
+        "everyday",
+        "mishti-pitha"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 95,
+      "description": {
+        "bn": "চিনির রসে ডোবানো ছানার নরম গোল্লা।",
+        "en": "Soft balls of chhana soaked in sugar syrup."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/roshogolla.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#F6EBC8"
+          ],
+          [
+            "ball",
+            4,
+            "#FFFDF4",
+            1.05
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (roshogolla.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Shared South Asian dish: no origin claim is made. Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "roshmalai",
+      "photoNo": 74,
+      "name": {
+        "bn": "রসমালাই",
+        "en": "Roshmalai"
+      },
+      "aliases": [
+        "rasmalai",
+        "rosmalai",
+        "roshmalai"
+      ],
+      "subcategory": "sweet",
+      "categories": [
+        "bangladeshi",
+        "local",
+        "mishti-pitha"
+      ],
+      "district": "cumilla",
+      "occasions": [
+        "treat",
+        "party"
+      ],
+      "popular": 90,
+      "description": {
+        "bn": "ঘন দুধে ডোবানো ছোট ছানার মিষ্টি।",
+        "en": "Small chhana sweets soaked in thickened milk."
+      },
+      "culturalAssociations": [
+        "কুমিল্লা"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/roshmalai.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#F7EFD2"
+          ],
+          [
+            "ball",
+            7,
+            "#FFF9E6",
+            0.9
+          ],
+          [
+            "dots",
+            6,
+            "#7DAA4A",
+            0.35
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (roshmalai.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chomchom",
+      "photoNo": 75,
+      "name": {
+        "bn": "চমচম",
+        "en": "Chomchom"
+      },
+      "aliases": [
+        "chamcham",
+        "chomchom",
+        "porabarir chomchom"
+      ],
+      "subcategory": "sweet",
+      "categories": [
+        "bangladeshi",
+        "local",
+        "mishti-pitha"
+      ],
+      "district": "tangail",
+      "occasions": [
+        "treat"
+      ],
+      "popular": 85,
+      "description": {
+        "bn": "লম্বাটে রসালো চমচম, গায়ে মাওয়ার গুঁড়া।",
+        "en": "Oblong syrupy sweets dusted with mawa."
+      },
+      "culturalAssociations": [
+        "টাঙ্গাইল"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/chomchom.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "oval",
+            4,
+            "#B5643C",
+            1
+          ],
+          [
+            "dots",
+            10,
+            "#F4E8CC",
+            0.35
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (chomchom.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "kalojam",
+      "photoNo": 76,
+      "name": {
+        "bn": "কালোজাম",
+        "en": "Kalojam"
+      },
+      "aliases": [
+        "kalo jam",
+        "kalojam",
+        "gulab jamun"
+      ],
+      "subcategory": "sweet",
+      "categories": [
+        "everyday",
+        "mishti-pitha"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 84,
+      "description": {
+        "bn": "গাঢ় রঙের রসে ভেজা ভাজা মিষ্টি।",
+        "en": "Dark fried sweets soaked in syrup."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/kalojam.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#E9D29A"
+          ],
+          [
+            "ball",
+            4,
+            "#3A1A12",
+            1.05
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (kalojam.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "jilapi",
+      "photoNo": 77,
+      "name": {
+        "bn": "জিলাপি",
+        "en": "Jilapi"
+      },
+      "aliases": [
+        "jalebi",
+        "jilipi",
+        "jilapi"
+      ],
+      "subcategory": "sweet",
+      "categories": [
+        "everyday",
+        "street-food",
+        "mishti-pitha"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 90,
+      "description": {
+        "bn": "রসে ডোবানো মচমচে প্যাঁচানো জিলাপি।",
+        "en": "Crisp spirals soaked in syrup."
+      },
+      "culturalAssociations": [
+        "ইফতার"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/jilapi.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "spiral",
+            4,
+            "#F28C1B",
+            1.15
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (jilapi.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Shared South Asian dish: no origin claim is made. Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "sandesh",
+      "photoNo": 78,
+      "name": {
+        "bn": "সন্দেশ",
+        "en": "Sandesh"
+      },
+      "aliases": [
+        "shondesh",
+        "sondesh"
+      ],
+      "subcategory": "sweet",
+      "categories": [
+        "everyday",
+        "mishti-pitha"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 70,
+      "description": {
+        "bn": "ছানা আর গুড়ের নরম সন্দেশ।",
+        "en": "A soft sweet of chhana and jaggery."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/sandesh.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "square",
+            5,
+            "#EBD3A0",
+            0.95
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (sandesh.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "laddu",
+      "photoNo": 79,
+      "name": {
+        "bn": "লাড্ডু",
+        "en": "Laddu"
+      },
+      "aliases": [
+        "laddu",
+        "ladoo",
+        "motichur laddu"
+      ],
+      "subcategory": "sweet",
+      "categories": [
+        "everyday",
+        "mishti-pitha"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 60,
+      "description": {
+        "bn": "বুন্দিয়ার গোল লাড্ডু।",
+        "en": "Round sweets made of tiny fried pearls."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/laddu.jpg",
+        "placeholderRecipe": [
+          "plate",
+          "none",
+          [
+            "ball",
+            5,
+            "#E89A1E",
+            1
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (laddu.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Shared South Asian dish: no origin claim is made. Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "firni",
+      "photoNo": 80,
+      "name": {
+        "bn": "ফিরনি",
+        "en": "Firni"
+      },
+      "aliases": [
+        "phirni",
+        "firni"
+      ],
+      "subcategory": "sweet",
+      "categories": [
+        "everyday",
+        "biyebari",
+        "mishti-pitha"
+      ],
+      "occasions": [
+        "party"
+      ],
+      "popular": 86,
+      "description": {
+        "bn": "চালের গুঁড়া আর দুধের ঘন ফিরনি, মাটির বাটিতে।",
+        "en": "A thick pudding of ground rice and milk, served in a clay bowl."
+      },
+      "culturalAssociations": [
+        "বিয়েবাড়ি",
+        "ঈদ"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/firni.jpg",
+        "placeholderRecipe": [
+          "clay",
+          [
+            "l",
+            "#FBF4E0"
+          ],
+          [
+            "dots",
+            5,
+            "#5B3A1E",
+            0.5
+          ],
+          [
+            "dots",
+            6,
+            "#7DAA4A",
+            0.4
+          ],
+          [
+            "dots",
+            4,
+            "#E9D9A8",
+            0.5
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (firni.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "payesh",
+      "photoNo": 81,
+      "name": {
+        "bn": "পায়েস",
+        "en": "Payesh"
+      },
+      "aliases": [
+        "paesh",
+        "payesh",
+        "kheer",
+        "khir"
+      ],
+      "subcategory": "sweet",
+      "categories": [
+        "everyday",
+        "mishti-pitha"
+      ],
+      "occasions": [
+        "treat",
+        "special"
+      ],
+      "popular": 80,
+      "description": {
+        "bn": "দুধ-চাল-গুড়ের পায়েস।",
+        "en": "Rice pudding made with milk and jaggery."
+      },
+      "culturalAssociations": [
+        "জন্মদিন"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/payesh.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#F3E2BE"
+          ],
+          [
+            "dots",
+            40,
+            "#FFFBEF",
+            0.4
+          ],
+          [
+            "dots",
+            6,
+            "#5B3A1E",
+            0.5
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (payesh.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "shemai",
+      "photoNo": 82,
+      "name": {
+        "bn": "সেমাই",
+        "en": "Shemai"
+      },
+      "aliases": [
+        "semai",
+        "shemai",
+        "vermicelli",
+        "dudh semai"
+      ],
+      "subcategory": "sweet",
+      "categories": [
+        "everyday",
+        "mishti-pitha"
+      ],
+      "occasions": [
+        "party",
+        "treat"
+      ],
+      "popular": 88,
+      "description": {
+        "bn": "দুধে রান্না সেমাই, ঈদের সকালের মিষ্টিমুখ।",
+        "en": "Vermicelli cooked in milk, the first sweet of Eid morning."
+      },
+      "culturalAssociations": [
+        "ঈদ"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/shemai.jpg",
+        "placeholderRecipe": [
+          "bowl",
+          [
+            "l",
+            "#F6E8C6"
+          ],
+          [
+            "strands",
+            34,
+            "#D9A85A"
+          ],
+          [
+            "dots",
+            6,
+            "#5B3A1E",
+            0.45
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (shemai.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "jorda",
+      "photoNo": 83,
+      "name": {
+        "bn": "জর্দা",
+        "en": "Jorda"
+      },
+      "aliases": [
+        "zarda",
+        "jorda",
+        "jarda"
+      ],
+      "subcategory": "sweet",
+      "categories": [
+        "everyday",
+        "biyebari",
+        "mishti-pitha"
+      ],
+      "occasions": [
+        "party"
+      ],
+      "popular": 68,
+      "description": {
+        "bn": "জাফরানি রঙের মিষ্টি চাল, মোরব্বা আর ছোট মিষ্টি দিয়ে।",
+        "en": "Sweet saffron-coloured rice with candied fruit and tiny sweets."
+      },
+      "culturalAssociations": [
+        "বিয়েবাড়ি"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/jorda.jpg",
+        "placeholderRecipe": [
+          "plate",
+          [
+            "g",
+            "#F2A52A",
+            "#F7BE4E",
+            "#F5B03A",
+            "#EE9A1E"
+          ],
+          [
+            "ball",
+            3,
+            "#FFFDF4",
+            0.35
+          ],
+          [
+            "dots",
+            6,
+            "#C8321E",
+            0.6
+          ],
+          [
+            "dots",
+            6,
+            "#3E8E2F",
+            0.6
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (jorda.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "dudh-cha",
+      "photoNo": 84,
+      "name": {
+        "bn": "দুধ চা",
+        "en": "Milk Tea"
+      },
+      "aliases": [
+        "cha",
+        "chai",
+        "dudh cha",
+        "milk tea",
+        "চা"
+      ],
+      "subcategory": "drink",
+      "categories": [
+        "everyday",
+        "street-food"
+      ],
+      "occasions": [
+        "treat",
+        "special"
+      ],
+      "popular": 98,
+      "description": {
+        "bn": "কড়া লিকারের ঘন দুধ চা।",
+        "en": "Strong tea with plenty of milk."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/dudh-cha.jpg",
+        "placeholderRecipe": [
+          "cup",
+          [
+            "l",
+            "#C68A52"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (dudh-cha.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "rong-cha",
+      "photoNo": 85,
+      "name": {
+        "bn": "রং চা",
+        "en": "Red Tea"
+      },
+      "aliases": [
+        "lal cha",
+        "rong cha",
+        "black tea",
+        "লাল চা"
+      ],
+      "subcategory": "drink",
+      "categories": [
+        "everyday",
+        "street-food"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 80,
+      "description": {
+        "bn": "আদা-লেবুর রং চা।",
+        "en": "Black tea with ginger and lemon."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/rong-cha.jpg",
+        "placeholderRecipe": [
+          "cup",
+          [
+            "l",
+            "#8E2F14"
+          ],
+          [
+            "lemon",
+            1,
+            "",
+            0.55
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (rong-cha.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "borhani",
+      "photoNo": 86,
+      "name": {
+        "bn": "বোরহানি",
+        "en": "Borhani"
+      },
+      "aliases": [
+        "burhani",
+        "borhani"
+      ],
+      "subcategory": "drink",
+      "categories": [
+        "everyday",
+        "biyebari"
+      ],
+      "occasions": [
+        "party"
+      ],
+      "popular": 90,
+      "description": {
+        "bn": "টক দই, পুদিনা আর সরিষার ঝাঁঝালো পানীয়।",
+        "en": "A spiced drink of sour yoghurt, mint and mustard."
+      },
+      "culturalAssociations": [
+        "বিয়েবাড়ি"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/borhani.jpg",
+        "placeholderRecipe": [
+          "glass",
+          [
+            "l",
+            "#DDE3B4"
+          ],
+          [
+            "herb",
+            9,
+            "#3E8E2F"
+          ],
+          [
+            "dots",
+            8,
+            "#5E6B2A",
+            0.25
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (borhani.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "lassi",
+      "photoNo": 87,
+      "name": {
+        "bn": "লাচ্ছি",
+        "en": "Lassi"
+      },
+      "aliases": [
+        "lacchi",
+        "lassi",
+        "lachchi"
+      ],
+      "subcategory": "drink",
+      "categories": [
+        "everyday"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 75,
+      "description": {
+        "bn": "ঠান্ডা মিষ্টি দইয়ের লাচ্ছি।",
+        "en": "A cold, sweet yoghurt drink."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/lassi.jpg",
+        "placeholderRecipe": [
+          "glass",
+          [
+            "l",
+            "#FBF6E6"
+          ],
+          [
+            "dots",
+            5,
+            "#EFE4C4",
+            1.2
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (lassi.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Shared South Asian dish: no origin claim is made. Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "lebur-shorbot",
+      "photoNo": 88,
+      "name": {
+        "bn": "লেবুর শরবত",
+        "en": "Lemon Sharbat"
+      },
+      "aliases": [
+        "shorbot",
+        "sharbat",
+        "lemonade",
+        "lebur shorbot"
+      ],
+      "subcategory": "drink",
+      "categories": [
+        "everyday",
+        "street-food"
+      ],
+      "occasions": [
+        "treat",
+        "special"
+      ],
+      "popular": 70,
+      "description": {
+        "bn": "ঠান্ডা লেবুর শরবত।",
+        "en": "Cold lemon sharbat."
+      },
+      "culturalAssociations": [
+        "ইফতার"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/lebur-shorbot.jpg",
+        "placeholderRecipe": [
+          "glass",
+          [
+            "l",
+            "#EEF0B8"
+          ],
+          [
+            "slice",
+            1,
+            "#C9C83E",
+            1.1
+          ],
+          [
+            "herb",
+            4,
+            "#3E8E2F"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (lebur-shorbot.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "daber-pani",
+      "photoNo": 89,
+      "name": {
+        "bn": "ডাবের পানি",
+        "en": "Coconut Water"
+      },
+      "aliases": [
+        "dab",
+        "daber pani",
+        "green coconut"
+      ],
+      "subcategory": "drink",
+      "categories": [
+        "everyday",
+        "street-food"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 72,
+      "description": {
+        "bn": "কচি ডাবের পানি।",
+        "en": "Water of a tender green coconut."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/daber-pani.jpg",
+        "placeholderRecipe": [
+          "leaf",
+          "none",
+          [
+            "ball",
+            1,
+            "#5E9C3F",
+            2.1
+          ],
+          [
+            "ball",
+            1,
+            "#F4F6EA",
+            0.9
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (daber-pani.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "akher-rosh",
+      "photoNo": 90,
+      "name": {
+        "bn": "আখের রস",
+        "en": "Sugarcane Juice"
+      },
+      "aliases": [
+        "akher rosh",
+        "sugarcane"
+      ],
+      "subcategory": "drink",
+      "categories": [
+        "everyday",
+        "street-food"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 55,
+      "description": {
+        "bn": "বরফ দেওয়া তাজা আখের রস।",
+        "en": "Fresh sugarcane juice over ice."
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/akher-rosh.jpg",
+        "placeholderRecipe": [
+          "glass",
+          [
+            "l",
+            "#C9CC7A"
+          ],
+          [
+            "square",
+            3,
+            "#EEF2E0",
+            0.6
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (akher-rosh.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "matha",
+      "photoNo": 91,
+      "name": {
+        "bn": "মাঠা",
+        "en": "Matha"
+      },
+      "aliases": [
+        "matha",
+        "ghol"
+      ],
+      "subcategory": "drink",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "puran-dhaka",
+      "occasions": [
+        "treat"
+      ],
+      "popular": 45,
+      "description": {
+        "bn": "পাতলা ঘোলের ঠান্ডা মাঠা।",
+        "en": "A thin, cold buttermilk drink."
+      },
+      "culturalAssociations": [
+        "পুরান ঢাকা"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/matha.jpg",
+        "placeholderRecipe": [
+          "glass",
+          [
+            "l",
+            "#FAF7EA"
+          ]
+        ]
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (matha.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-14 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Name, spelling, description and associations drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "ilish-polao",
+      "photoNo": 331,
+      "name": {
+        "bn": "ইলিশ পোলাও",
+        "en": "Hilsa Polao"
+      },
+      "aliases": [],
+      "subcategory": "rice",
+      "categories": [
+        "bangladeshi"
+      ],
+      "occasions": [
+        "party"
+      ],
+      "popular": 60,
+      "description": {
+        "bn": "সুগন্ধি পোলাওয়ের ভেতরে দমে রান্না ইলিশের টুকরো।",
+        "en": "Fragrant polao rice cooked on dum with pieces of hilsa fish, fried onion on top"
+      },
+      "culturalAssociations": [
+        "বর্ষাকাল"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/ilish-polao.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (331-ilish-polao.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling, description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "kachki-chorchori",
+      "photoNo": 332,
+      "name": {
+        "bn": "কাচকি মাছের চচ্চড়ি",
+        "en": "Kachki Fish Chorchori"
+      },
+      "aliases": [],
+      "subcategory": "fish",
+      "categories": [
+        "bangladeshi"
+      ],
+      "occasions": [],
+      "popular": 45,
+      "description": {
+        "bn": "ছোট কাচকি মাছ, পেঁয়াজ আর কাঁচা মরিচের শুকনো চচ্চড়ি।",
+        "en": "Tiny kachki fish cooked dry with onion, turmeric and green chilli"
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/kachki-chorchori.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (332-kachki-chorchori.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling, description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "tel-koi",
+      "photoNo": 333,
+      "name": {
+        "bn": "তেল কই",
+        "en": "Tel Koi"
+      },
+      "aliases": [],
+      "subcategory": "fish",
+      "categories": [
+        "bangladeshi"
+      ],
+      "occasions": [],
+      "popular": 45,
+      "description": {
+        "bn": "আস্ত কই মাছ সরষের তেলে ঝাল ঝোলে রান্না।",
+        "en": "Whole climbing perch (koi) in a spicy mustard-oil gravy with green chilli"
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/tel-koi.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (333-tel-koi.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also eaten across the border in West Bengal or northeast India: no origin claim is made; the district is where it is famous in Bangladesh. Dish choice, Bangla spelling, description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "shol-macher-jhol",
+      "photoNo": 334,
+      "name": {
+        "bn": "শোল মাছের ঝোল",
+        "en": "Shol Fish Curry"
+      },
+      "aliases": [],
+      "subcategory": "fish",
+      "categories": [
+        "bangladeshi"
+      ],
+      "occasions": [],
+      "popular": 40,
+      "description": {
+        "bn": "শোল মাছের টুকরো আলু আর ধনেপাতা দিয়ে ঝোলে রান্না।",
+        "en": "Pieces of snakehead (shol) fish in a light curry with potato and coriander leaves"
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/shol-macher-jhol.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (334-shol-macher-jhol.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also eaten across the border in West Bengal or northeast India: no origin claim is made; the district is where it is famous in Bangladesh. Dish choice, Bangla spelling, description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chingri-bhorta",
+      "photoNo": 335,
+      "name": {
+        "bn": "চিংড়ি ভর্তা",
+        "en": "Prawn Bhorta"
+      },
+      "aliases": [],
+      "subcategory": "bhorta",
+      "categories": [
+        "bangladeshi"
+      ],
+      "occasions": [],
+      "popular": 50,
+      "description": {
+        "bn": "ভাজা ছোট চিংড়ি, পেঁয়াজ, মরিচ আর সরষের তেলে মাখা ভর্তা।",
+        "en": "Small fried prawns mashed with onion, dried chilli and mustard oil, shaped into a mound"
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/chingri-bhorta.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (335-chingri-bhorta.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling, description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "kalojira-bhorta",
+      "photoNo": 336,
+      "name": {
+        "bn": "কালোজিরা ভর্তা",
+        "en": "Black Cumin Bhorta"
+      },
+      "aliases": [],
+      "subcategory": "bhorta",
+      "categories": [
+        "bangladeshi"
+      ],
+      "occasions": [],
+      "popular": 35,
+      "description": {
+        "bn": "ভাজা কালোজিরা বাটা, রসুন আর মরিচের ঝাঁঝালো ভর্তা।",
+        "en": "A dark mound of roasted black cumin seeds ground with garlic and chilli"
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/kalojira-bhorta.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (336-kalojira-bhorta.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling, description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "shutki-shira",
+      "photoNo": 337,
+      "name": {
+        "bn": "শুঁটকি শিরা",
+        "en": "Shutki Shira"
+      },
+      "aliases": [],
+      "subcategory": "fish",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "sylhet",
+      "occasions": [],
+      "popular": 35,
+      "description": {
+        "bn": "সিলেটি ঘরানার শুঁটকি মাছের ঝাল ঝোল, সঙ্গে সবজি।",
+        "en": "Sylheti-style dried fish in a fiery thin gravy with vegetables"
+      },
+      "culturalAssociations": [
+        "সিলেট"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/shutki-shira.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (337-shutki-shira.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "morog-musallam",
+      "photoNo": 338,
+      "name": {
+        "bn": "মোরগ মুসাল্লাম",
+        "en": "Morog Musallam"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "bangladeshi"
+      ],
+      "occasions": [
+        "party"
+      ],
+      "popular": 40,
+      "description": {
+        "bn": "আস্ত মুরগি মসলা মেখে রান্না, ভেতরে সেদ্ধ ডিম।",
+        "en": "A whole chicken cooked in a rich spiced gravy, with boiled eggs, garnished with fried onion"
+      },
+      "culturalAssociations": [
+        "বিয়েবাড়ি"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/morog-musallam.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (338-morog-musallam.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also eaten across the border in West Bengal or northeast India: no origin claim is made; the district is where it is famous in Bangladesh. Dish choice, Bangla spelling, description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "dudh-chitoi",
+      "photoNo": 339,
+      "name": {
+        "bn": "দুধ চিতই",
+        "en": "Dudh Chitoi"
+      },
+      "aliases": [],
+      "subcategory": "pitha",
+      "categories": [
+        "bangladeshi"
+      ],
+      "occasions": [
+        "treat"
+      ],
+      "popular": 50,
+      "description": {
+        "bn": "চিতই পিঠা খেজুর গুড়ের মিষ্টি দুধে ভেজানো।",
+        "en": "Round chitoi rice cakes soaked in sweet milk with date-palm jaggery"
+      },
+      "culturalAssociations": [
+        "শীতকাল"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/dudh-chitoi.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (339-dudh-chitoi.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also eaten across the border in West Bengal or northeast India: no origin claim is made; the district is where it is famous in Bangladesh. Dish choice, Bangla spelling, description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "khejur-gurer-payesh",
+      "photoNo": 340,
+      "name": {
+        "bn": "খেজুর গুড়ের পায়েস",
+        "en": "Date Jaggery Payesh"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "jashore",
+      "occasions": [
+        "treat"
+      ],
+      "popular": 45,
+      "description": {
+        "bn": "খেজুরের নতুন গুড় দিয়ে রান্না ঘন দুধের পায়েস।",
+        "en": "Creamy rice pudding cooked with new date-palm jaggery, light brown in colour"
+      },
+      "culturalAssociations": [
+        "শীতকাল",
+        "যশোর"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/khejur-gurer-payesh.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (340-khejur-gurer-payesh.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also eaten across the border in West Bengal or northeast India: no origin claim is made; the district is where it is famous in Bangladesh. Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "doi-chira",
+      "photoNo": 341,
+      "name": {
+        "bn": "দই-চিড়া",
+        "en": "Doi Chira"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "bangladeshi"
+      ],
+      "occasions": [],
+      "popular": 35,
+      "description": {
+        "bn": "চিড়া, দই, কলা আর গুড় মেখে খাওয়া।",
+        "en": "Flattened rice mixed with yogurt, sliced banana and jaggery"
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/doi-chira.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (341-doi-chira.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also eaten across the border in West Bengal or northeast India: no origin claim is made; the district is where it is famous in Bangladesh. Dish choice, Bangla spelling, description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "kumra-fuler-bora",
+      "photoNo": 342,
+      "name": {
+        "bn": "কুমড়া ফুলের বড়া",
+        "en": "Pumpkin Flower Fritters"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "bangladeshi"
+      ],
+      "occasions": [],
+      "popular": 35,
+      "description": {
+        "bn": "বেসনে ডুবিয়ে ভাজা কুমড়ার ফুল।",
+        "en": "Pumpkin flowers dipped in gram-flour batter and fried golden"
+      },
+      "culturalAssociations": [],
+      "origin": null,
+      "image": {
+        "asset": "photos/kumra-fuler-bora.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (342-kumra-fuler-bora.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also eaten across the border in West Bengal or northeast India: no origin claim is made; the district is where it is famous in Bangladesh. Dish choice, Bangla spelling, description drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "shahi-jilapi",
+      "photoNo": 343,
+      "name": {
+        "bn": "শাহী জিলাপি",
+        "en": "Shahi Jilapi"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "puran-dhaka",
+      "occasions": [],
+      "popular": 40,
+      "description": {
+        "bn": "চকবাজারের ইফতারের বিশাল আকারের জিলাপি।",
+        "en": "One giant coil of jilapi, as sold at Chawkbazar's Iftar market"
+      },
+      "culturalAssociations": [
+        "পুরান ঢাকা",
+        "ইফতার"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/shahi-jilapi.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (343-shahi-jilapi.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "bikrampur-doi",
+      "photoNo": 344,
+      "name": {
+        "bn": "বিক্রমপুরের দই",
+        "en": "Bikrampur Doi"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "munshiganj",
+      "occasions": [],
+      "popular": 30,
+      "description": {
+        "bn": "মুন্সীগঞ্জের বিক্রমপুরের মাটির পাত্রে জমানো দই।",
+        "en": "Set yogurt in a terracotta pot, as made in Bikrampur"
+      },
+      "culturalAssociations": [
+        "মুন্সীগঞ্জ"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/bikrampur-doi.jpg",
+        "vessel": "clay"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (344-bikrampur-doi.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chandpur-ilish",
+      "photoNo": 345,
+      "name": {
+        "bn": "চাঁদপুরের ইলিশ",
+        "en": "Chandpur Hilsa"
+      },
+      "aliases": [],
+      "subcategory": "fish",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "chandpur",
+      "occasions": [],
+      "popular": 55,
+      "description": {
+        "bn": "পদ্মা-মেঘনার তাজা ইলিশ, ঝোলে বা ভাজায়।",
+        "en": "Fresh hilsa from the Meghna at Chandpur, pieces in a light mustard curry"
+      },
+      "culturalAssociations": [
+        "চাঁদপুর"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/chandpur-ilish.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (345-chandpur-ilish.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "bamboo-chicken",
+      "photoNo": 346,
+      "name": {
+        "bn": "বাঁশের মুরগি",
+        "en": "Bamboo Chicken"
+      },
+      "aliases": [],
+      "subcategory": "meat",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "bandarban",
+      "occasions": [],
+      "popular": 35,
+      "description": {
+        "bn": "বাঁশের চোঙে ভরে আগুনে রান্না করা মসলাদার মুরগি।",
+        "en": "Spiced chicken cooked inside a bamboo tube over fire, served on a banana leaf beside the split bamboo"
+      },
+      "culturalAssociations": [
+        "বান্দরবান"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/bamboo-chicken.jpg",
+        "vessel": "leaf"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (346-bamboo-chicken.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also eaten across the border in West Bengal or northeast India: no origin claim is made; the district is where it is famous in Bangladesh. Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "narkel-naru",
+      "photoNo": 347,
+      "name": {
+        "bn": "নারকেলের নাড়ু",
+        "en": "Coconut Naru"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "noakhali",
+      "occasions": [
+        "treat"
+      ],
+      "popular": 40,
+      "description": {
+        "bn": "নারকেল আর গুড় দিয়ে বানানো গোল নাড়ু।",
+        "en": "Round balls of grated coconut cooked with jaggery"
+      },
+      "culturalAssociations": [
+        "নোয়াখালী"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/narkel-naru.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (347-narkel-naru.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also eaten across the border in West Bengal or northeast India: no origin claim is made; the district is where it is famous in Bangladesh. Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "akhni-polao",
+      "photoNo": 348,
+      "name": {
+        "bn": "আখনি পোলাও",
+        "en": "Akhni Polao"
+      },
+      "aliases": [],
+      "subcategory": "rice",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "sylhet",
+      "occasions": [
+        "party"
+      ],
+      "popular": 40,
+      "description": {
+        "bn": "সিলেটি ঘরানার মাংস আর চালের একসাথে রান্না পোলাও।",
+        "en": "Sylheti rice cooked together with meat and whole spices"
+      },
+      "culturalAssociations": [
+        "সিলেট",
+        "বিয়েবাড়ি"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/akhni-polao.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (348-akhni-polao.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "chunga-pitha",
+      "photoNo": 349,
+      "name": {
+        "bn": "চুঙ্গা পিঠা",
+        "en": "Chunga Pitha"
+      },
+      "aliases": [],
+      "subcategory": "pitha",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "moulvibazar",
+      "occasions": [],
+      "popular": 30,
+      "description": {
+        "bn": "বাঁশের চোঙে ভরে পোড়ানো বিন্নি চালের পিঠা।",
+        "en": "Sticky rice baked inside a bamboo tube, served as white rolls"
+      },
+      "culturalAssociations": [
+        "মৌলভীবাজার",
+        "শীতকাল"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/chunga-pitha.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (349-chunga-pitha.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also eaten across the border in West Bengal or northeast India: no origin claim is made; the district is where it is famous in Bangladesh. Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "seven-layer-tea",
+      "photoNo": 350,
+      "name": {
+        "bn": "সাত রঙের চা",
+        "en": "Seven-Layer Tea"
+      },
+      "aliases": [],
+      "subcategory": "drink",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "sreemangal",
+      "occasions": [],
+      "popular": 45,
+      "description": {
+        "bn": "শ্রীমঙ্গলের সাত স্তরের রঙিন চা।",
+        "en": "Tea poured in seven coloured layers in one tall glass, the top layer pale and milky"
+      },
+      "culturalAssociations": [
+        "শ্রীমঙ্গল"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/seven-layer-tea.jpg",
+        "vessel": "glass"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (350-seven-layer-tea.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "kachagolla",
+      "photoNo": 351,
+      "name": {
+        "bn": "কাঁচাগোল্লা",
+        "en": "Kachagolla"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "natore",
+      "occasions": [],
+      "popular": 45,
+      "description": {
+        "bn": "নাটোরের নরম ছানার মিষ্টি।",
+        "en": "Soft, crumbly sweet made from fresh chhana, as made in Natore"
+      },
+      "culturalAssociations": [
+        "নাটোর"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/kachagolla.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (351-kachagolla.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "kalai-ruti",
+      "photoNo": 352,
+      "name": {
+        "bn": "কালাই রুটি ও হাঁসের মাংস",
+        "en": "Kalai Ruti with Duck"
+      },
+      "aliases": [],
+      "subcategory": "bread",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "chapainawabganj",
+      "occasions": [],
+      "popular": 40,
+      "description": {
+        "bn": "মাষকলাইয়ের আটার মোটা রুটি, সঙ্গে হাঁসের মাংস আর বেগুন ভর্তা।",
+        "en": "Thick flatbread of black-gram flour, with duck curry and a little eggplant bhorta"
+      },
+      "culturalAssociations": [
+        "চাঁপাইনবাবগঞ্জ",
+        "রাজশাহী"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/kalai-ruti.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (352-kalai-ruti.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also eaten across the border in West Bengal or northeast India: no origin claim is made; the district is where it is famous in Bangladesh. Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "pera-sandesh",
+      "photoNo": 353,
+      "name": {
+        "bn": "প্যাড়া সন্দেশ",
+        "en": "Pera Sandesh"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "naogaon",
+      "occasions": [],
+      "popular": 30,
+      "description": {
+        "bn": "নওগাঁর ক্ষীর জ্বাল দিয়ে বানানো প্যাড়া সন্দেশ।",
+        "en": "Small flat discs of sandesh made from reduced milk, as made in Naogaon"
+      },
+      "culturalAssociations": [
+        "নওগাঁ"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/pera-sandesh.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (353-pera-sandesh.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also eaten across the border in West Bengal or northeast India: no origin claim is made; the district is where it is famous in Bangladesh. Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "satkhira-sandesh",
+      "photoNo": 354,
+      "name": {
+        "bn": "সাতক্ষীরার সন্দেশ",
+        "en": "Satkhira Sandesh"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "satkhira",
+      "occasions": [],
+      "popular": 30,
+      "description": {
+        "bn": "সাতক্ষীরার ছানার সন্দেশ।",
+        "en": "Chhana sandesh pressed into shapes, as made in Satkhira"
+      },
+      "culturalAssociations": [
+        "সাতক্ষীরা"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/satkhira-sandesh.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (354-satkhira-sandesh.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also eaten across the border in West Bengal or northeast India: no origin claim is made; the district is where it is famous in Bangladesh. Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "jamtola-roshogolla",
+      "photoNo": 355,
+      "name": {
+        "bn": "জামতলার রসগোল্লা",
+        "en": "Jamtola Roshogolla"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "jashore",
+      "occasions": [],
+      "popular": 35,
+      "description": {
+        "bn": "যশোরের জামতলার রসে ভেজা রসগোল্লা।",
+        "en": "Roshogolla in syrup, as made at Jamtola in Jashore"
+      },
+      "culturalAssociations": [
+        "যশোর"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/jamtola-roshogolla.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (355-jamtola-roshogolla.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also eaten across the border in West Bengal or northeast India: no origin claim is made; the district is where it is famous in Bangladesh. Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "tiler-khaja",
+      "photoNo": 356,
+      "name": {
+        "bn": "তিলের খাজা",
+        "en": "Tiler Khaja"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "kushtia",
+      "occasions": [],
+      "popular": 35,
+      "description": {
+        "bn": "কুষ্টিয়ার তিল আর চিনির মচমচে খাজা।",
+        "en": "Crisp sticks of sesame and sugar, as made in Kushtia"
+      },
+      "culturalAssociations": [
+        "কুষ্টিয়া"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/tiler-khaja.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (356-tiler-khaja.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also eaten across the border in West Bengal or northeast India: no origin claim is made; the district is where it is famous in Bangladesh. Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "mohisher-doi",
+      "photoNo": 357,
+      "name": {
+        "bn": "মহিষের দই",
+        "en": "Buffalo Milk Doi"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "bhola",
+      "occasions": [],
+      "popular": 30,
+      "description": {
+        "bn": "ভোলার মহিষের দুধের টক-মিষ্টি দই।",
+        "en": "Thick set yogurt from buffalo milk in a terracotta pot, as made in Bhola"
+      },
+      "culturalAssociations": [
+        "ভোলা"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/mohisher-doi.jpg",
+        "vessel": "clay"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (357-mohisher-doi.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "ilish-bhapa",
+      "photoNo": 358,
+      "name": {
+        "bn": "ভাপা ইলিশ",
+        "en": "Steamed Hilsa"
+      },
+      "aliases": [],
+      "subcategory": "fish",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "barishal",
+      "occasions": [],
+      "popular": 45,
+      "description": {
+        "bn": "সরষে বাটা দিয়ে ভাপে রান্না ইলিশ।",
+        "en": "Hilsa pieces steamed in mustard paste, served on a plate"
+      },
+      "culturalAssociations": [
+        "বরিশাল"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/ilish-bhapa.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (358-ilish-bhapa.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also eaten across the border in West Bengal or northeast India: no origin claim is made; the district is where it is famous in Bangladesh. Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "amrar-achar",
+      "photoNo": 359,
+      "name": {
+        "bn": "আমড়ার আচার",
+        "en": "Amra Pickle"
+      },
+      "aliases": [],
+      "subcategory": "snack",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "barishal",
+      "occasions": [],
+      "popular": 30,
+      "description": {
+        "bn": "বরিশালের আমড়ার টক-ঝাল-মিষ্টি আচার।",
+        "en": "Hog-plum (amra) pickle, sweet, sour and spicy"
+      },
+      "culturalAssociations": [
+        "বরিশাল"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/amrar-achar.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (359-amrar-achar.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "shidol-bhorta",
+      "photoNo": 360,
+      "name": {
+        "bn": "শিদল ভর্তা",
+        "en": "Shidol Bhorta"
+      },
+      "aliases": [],
+      "subcategory": "bhorta",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "rangpur",
+      "occasions": [],
+      "popular": 30,
+      "description": {
+        "bn": "রংপুরের শিদল শুঁটকির ঝাল ভর্তা।",
+        "en": "Fiery bhorta of shidol (fermented dried fish), as made in Rangpur"
+      },
+      "culturalAssociations": [
+        "রংপুর"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/shidol-bhorta.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (360-shidol-bhorta.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "roshomonjori",
+      "photoNo": 361,
+      "name": {
+        "bn": "রসমঞ্জরী",
+        "en": "Roshomonjori"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "gaibandha",
+      "occasions": [],
+      "popular": 35,
+      "description": {
+        "bn": "গাইবান্ধার ঘন ক্ষীরে ডোবানো ছোট রসগোল্লা।",
+        "en": "Small chhana balls in thick, creamy reduced milk, as made in Gaibandha"
+      },
+      "culturalAssociations": [
+        "গাইবান্ধা"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/roshomonjori.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (361-roshomonjori.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "kataribhog-polao",
+      "photoNo": 362,
+      "name": {
+        "bn": "কাটারিভোগ পোলাও",
+        "en": "Kataribhog Polao"
+      },
+      "aliases": [],
+      "subcategory": "rice",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "dinajpur",
+      "occasions": [],
+      "popular": 30,
+      "description": {
+        "bn": "দিনাজপুরের কাটারিভোগ চালের সুগন্ধি পোলাও।",
+        "en": "Fragrant polao made with Dinajpur's kataribhog rice"
+      },
+      "culturalAssociations": [
+        "দিনাজপুর"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/kataribhog-polao.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (362-kataribhog-polao.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "muktagachar-monda",
+      "photoNo": 363,
+      "name": {
+        "bn": "মুক্তাগাছার মণ্ডা",
+        "en": "Muktagacha Monda"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "muktagacha",
+      "occasions": [],
+      "popular": 35,
+      "description": {
+        "bn": "মুক্তাগাছার চ্যাপ্টা গোল ছানার মণ্ডা।",
+        "en": "Flat round sweets of chhana and sugar, as made in Muktagacha"
+      },
+      "culturalAssociations": [
+        "মুক্তাগাছা"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/muktagachar-monda.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (363-muktagachar-monda.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "balish-mishti",
+      "photoNo": 364,
+      "name": {
+        "bn": "বালিশ মিষ্টি",
+        "en": "Balish Mishti"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "netrokona",
+      "occasions": [],
+      "popular": 35,
+      "description": {
+        "bn": "নেত্রকোনার বালিশের মতো বড় মিষ্টি।",
+        "en": "A large pillow-shaped sweet in syrup topped with thickened milk, as made in Netrokona"
+      },
+      "culturalAssociations": [
+        "নেত্রকোনা"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/balish-mishti.jpg",
+        "vessel": "plate"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (364-balish-mishti.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai"
+        ],
+        "note": "Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    },
+    {
+      "id": "tulshimala-payesh",
+      "photoNo": 365,
+      "name": {
+        "bn": "তুলসীমালা চালের পায়েস",
+        "en": "Tulshimala Rice Payesh"
+      },
+      "aliases": [],
+      "subcategory": "sweet",
+      "categories": [
+        "bangladeshi",
+        "local"
+      ],
+      "district": "sherpur",
+      "occasions": [],
+      "popular": 30,
+      "description": {
+        "bn": "শেরপুরের সুগন্ধি তুলসীমালা চালের পায়েস।",
+        "en": "Rice pudding made with Sherpur's small fragrant tulshimala rice"
+      },
+      "culturalAssociations": [
+        "শেরপুর"
+      ],
+      "origin": null,
+      "image": {
+        "asset": "photos/tulshimala-payesh.jpg",
+        "vessel": "bowl"
+      },
+      "rights": {
+        "status": "owner-supplied",
+        "source": "Supplied by the owner (365-tulshimala-payesh.png), generated with ChatGPT",
+        "license": "AI-generated image supplied by the owner; confirm usage terms before launch",
+        "productionImageNeeded": false,
+        "note": "Imported 2026-11-19 from a 1254×1254 source."
+      },
+      "review": {
+        "status": "needs_review",
+        "flags": [
+          "drafted-by-ai",
+          "origin-shared"
+        ],
+        "note": "Also eaten across the border in West Bengal or northeast India: no origin claim is made; the district is where it is famous in Bangladesh. Dish choice, Bangla spelling, description and district drafted by Claude; needs Imran's review."
+      }
+    }
+  ]
+}

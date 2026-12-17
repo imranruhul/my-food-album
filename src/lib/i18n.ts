@@ -1,0 +1,421 @@
+import type { Lang } from "./catalog";
+
+export const DOMAIN = "myfoodalbum.com";
+
+const BN_DIGITS = "০১২৩৪৫৬৭৮৯";
+/** Number in the digits of the language. */
+export function num(n: number | string, lang: Lang): string {
+  const s = String(n);
+  return lang === "bn" ? s.replace(/\d/g, (d) => BN_DIGITS[+d]) : s;
+}
+
+const BN_MONTHS = ["জানুয়ারি", "ফেব্রুয়ারি", "মার্চ", "এপ্রিল", "মে", "জুন", "জুলাই", "আগস্ট", "সেপ্টেম্বর", "অক্টোবর", "নভেম্বর", "ডিসেম্বর"];
+const EN_MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
+/** "2026-11-13" → "১৩ নভেম্বর ২০২৬" / "13 November 2026" */
+export function formatDate(iso: string, lang: Lang): string {
+  const [y, m, d] = iso.split("-").map(Number);
+  if (!y || !m || !d) return iso;
+  return lang === "bn" ? `${num(d, lang)} ${BN_MONTHS[m - 1]} ${num(y, lang)}` : `${d} ${EN_MONTHS[m - 1]} ${y}`;
+}
+
+export const dishCount = (n: number, lang: Lang) => (lang === "bn" ? `${num(n, lang)}টি পদ` : `${n} ${n === 1 ? "dish" : "dishes"}`);
+export const moreCount = (n: number, lang: Lang) => (lang === "bn" ? `আরও ${num(n, lang)}টি পদ` : `+${n} more`);
+export const outOf = (tasted: number, total: number, lang: Lang) =>
+  lang === "bn" ? `${num(total, lang)}টির মধ্যে ${num(tasted, lang)}টি` : `${tasted} of ${total}`;
+export const pct = (p: number, lang: Lang) => `${num(p, lang)}%`;
+/** Score percentage with one decimal place, cut off (never rounded up): 12 of 91 → "১৩.১%". */
+export function pct1(tasted: number, total: number, lang: Lang): string {
+  const tenths = total > 0 ? Math.floor((tasted * 1000) / total) : 0;
+  return `${num(tenths % 10 === 0 ? tenths / 10 : (tenths / 10).toFixed(1), lang)}%`;
+}
+/** "১২/৯১" */
+export const ratio = (tasted: number, total: number, lang: Lang) => `${num(tasted, lang)}/${num(total, lang)}`;
+/** The heading of every plate picture: "ইমরান-এর খাবারের অ্যালবাম", or "আমার খাবারের অ্যালবাম" when no name is given. */
+export function ownerTitle(name: string | undefined, lang: Lang): string {
+  const n = (name ?? "").trim();
+  if (!n) return STRINGS[lang].brand;
+  return lang === "bn" ? `${n}-এর খাবারের অ্যালবাম` : `${n}'s Food Album`;
+}
+
+const bn = {
+  brand: "আমার খাবারের অ্যালবাম",
+  headline: "আপনার খাবারের গল্প, আপনার অ্যালবামে!",
+  tagline: "কত রকম খাবারের স্বাদ নিয়েছেন আপনি?",
+  cta: "আমার অ্যালবাম তৈরি করুন",
+  langToggle: "English",
+  langToggleLabel: "ভাষা বদলে English করুন",
+  skip: "মূল অংশে যান",
+  draftBanner: "খসড়া প্রিভিউ: খাবারের নাম ও ছবি এখনো যাচাই করা হয়নি।",
+
+  homeIntro: "পছন্দের খাবার, আজকের ম্যানু বা জীবনে চেখে দেখা সব পদ দিয়ে নিজের অ্যালবাম সাজান। ছবি নামিয়ে নিন, বন্ধুদের দেখান। অ্যাকাউন্ট ছাড়াই ছবি তৈরি, ডাউনলোড ও শেয়ার করা যাবে ইচ্ছেমতো।",
+  sample: "নমুনা অ্যালবাম",
+  sampleNote: "এটি একটি নমুনা। আপনার অ্যালবামে থাকবে আপনার বাছাই করা খাবার।",
+  chooseTitle: "কোন অ্যালবামটা সাজাবেন?",
+  chooseSub: "একটা বেছে নিন। পরে চাইলে অন্যগুলোও বানাতে পারবেন।",
+  howTitle: "তিন ধাপে অ্যালবাম",
+  how1: "অ্যালবাম বাছুন",
+  how2: "খাবারে ট্যাপ করুন",
+  how3: "ডাউনলোড বা শেয়ার করুন",
+  demoTitle: "দেখতে যেমন হবে",
+  demoOneCountry: "আমি যেসব খাবার খেয়েছি · শুধু বাংলাদেশি",
+  demoSeveralCountries: "আমি যেসব খাবার খেয়েছি · কয়েকটি দেশ একসাথে",
+  moreSoon: "আরও ক্যাটাগরি শিগগিরই আসছে।",
+
+  tastedName: "আমি যেসব খাবার খেয়েছি",
+  tastedDesc: "জীবনে যা যা খেয়েছেন, টিক দিন। কোন দেশের কতগুলো খাবার হলো, এক ছবিতে দেখুন।",
+  totalScore: "মোট স্কোর",
+  byCountry: "দেশ অনুযায়ী",
+  countryAlbums: "দেশভিত্তিক অ্যালবাম",
+  countryAlbumsHelp: "প্রতিটি দেশের খাবার নিয়ে আলাদা অ্যালবাম তৈরি করুন, সেই দেশের নিজের স্কোর আর নকশায়।",
+  makeCountryAlbum: "অ্যালবাম তৈরি করুন",
+  noCountryDishes: "এখনো কোনো খাবার নেই",
+  pickCountryDishes: "খাবার বাছুন",
+  cuisineFilter: "কোন দেশের খাবার",
+  profileTitle: "নির্মাতা",
+  profileOpen: "Imran Ruhul-এর পরিচিতি খুলুন",
+  favName: "আমার পছন্দের খাবার",
+  favDesc: "সব সময়ের প্রিয় খাবারগুলো এক অ্যালবামে।",
+  favHint: "দেশি-বিদেশি যেকোনো খাবার, যতগুলো খুশি ♥",
+  specialName: "আজকের স্পেশাল",
+  specialDesc: "আজ কী খেলেন বা খাচ্ছেন? সেটাই অ্যালবামে তুলুন।",
+  partyName: "আজকের পার্টি",
+  partyDesc: "দাওয়াত, বিয়েবাড়ি বা উৎসবের ম্যানু।",
+  treatName: "আজকের ট্রিট",
+  treatDesc: "নাস্তা, মিষ্টি বা চায়ের আড্ডার খাবার।",
+  todayGroup: "আজকের অ্যালবাম",
+  todayGroupSub: "প্রতিদিনের জন্য আলাদা খসড়া থাকে।",
+  lifetimeGroup: "আপনার জীবনের খাবার অভিজ্ঞতা",
+  lifetimeGroupSub: "যত খাবার খেয়েছেন, টিক দিন। দেখুন তালিকার কতটা হলো।",
+  moreAlbums: "আরও অ্যালবাম",
+  foreignGroup: "বিদেশি খাবারের অ্যালবাম",
+  foreignGroupSub: "প্রতিটি দেশের আলাদা অ্যালবাম, সেই দেশের পতাকা আর নকশায়। যে দেশের খাবার চেখেছেন, সেটা বেছে নিন।",
+  start: "শুরু করুন",
+  continue: "চালিয়ে যান",
+  selectedSoFar: "বাছাই করা",
+  earlierDrafts: "আগের দিনের খসড়া",
+  open: "খুলুন",
+
+  searchPlaceholder: "খাবার খুঁজুন, যেমন কাচ্চি বা kacchi",
+  searchLabel: "খাবার খুঁজুন",
+  clearSearch: "খোঁজা মুছুন",
+  all: "সব",
+  familiar: "পরিচিত পদ",
+  allDishes: "সব পদ",
+  results: "খোঁজার ফল",
+  noResultsTitle: "এই নামে কিছু পাওয়া গেল না",
+  noResultsBody: "বানানটা একটু বদলে দেখুন, বাংলা বা ইংরেজি দুভাবেই খোঁজা যায়।",
+  noResultsBack: "সব পদ দেখুন",
+  viewPlate: "আমার অ্যালবাম দেখুন",
+  selectedCount: "বাছাই হয়েছে",
+  added: "অ্যালবামে যোগ হয়েছে",
+  removed: "অ্যালবাম থেকে বাদ গেছে",
+  total: "মোট",
+  selected: "বাছাই করা",
+  notSelected: "বাছাই করা হয়নি",
+  remove: "বাদ দিন",
+  close: "বন্ধ করুন",
+  yourPlate: "আপনার অ্যালবাম",
+  emptyPlateTitle: "অ্যালবাম এখনো খালি",
+  emptyPlateBody: "পছন্দের খাবারে ট্যাপ করলেই অ্যালবামে উঠে যাবে।",
+  emptyPlateShort: "খাবারে ট্যাপ করুন",
+  pickDishes: "খাবার বাছুন",
+  seeResult: "ফলাফল দেখুন",
+  reset: "সব মুছে নতুন করে শুরু",
+  resetConfirm: "এই অ্যালবামের সব বাছাই মুছে যাবে। মুছবেন?",
+  resetYes: "হ্যাঁ, মুছুন",
+  cancel: "থাক",
+  back: "ফিরে যান",
+  tastedHint: "যেগুলো জীবনে অন্তত একবার খেয়েছেন, সেগুলোতে ট্যাপ করুন।",
+
+  resultTitle: "আপনার অ্যালবাম তৈরি!",
+  fullList: "অ্যালবামের সব পদ",
+  editPlate: "খাবার বদলান",
+  download: "ছবি নামান",
+  shareFb: "ফেসবুকে শেয়ার করুন",
+  nameLabel: "আপনার নাম (ঐচ্ছিক)",
+  namePlaceholder: "যেমন: ইমরান",
+  nameLabel2: "ছবিতে কার নাম থাকবে?",
+  nameHelp: "নাম লিখলে ছবির শিরোনাম হবে “ইমরান-এর খাবারের অ্যালবাম”-এর মতো। না লিখলে থাকবে “আমার খাবারের অ্যালবাম”। পাবলিক কার্ডে নাম দেখাতে আলাদা করে অনুমতি দিতে হবে।",
+  completion: "তালিকার কতটা হলো",
+  bySubcategory: "ধরন অনুযায়ী",
+  overall: "সব ক্যাটাগরি মিলিয়ে",
+  overallNote: "একই খাবার একাধিক ক্যাটাগরিতে থাকলেও এখানে একবারই গোনা হয়।",
+  yourTitle: "আপনার খেতাব",
+  titleRulesLink: "খেতাব কীভাবে ঠিক হয়?",
+  privateNote: "এই পাতা শুধু আপনার ব্রাউজারে আছে। আপনি শেয়ার না করলে কেউ দেখতে পাবে না।",
+  occasionOn: "তারিখ",
+
+  exportTitle: "ছবি নামান",
+  size: "মাপ",
+  sizeSquare: "চৌকো",
+  sizePortrait: "লম্বা",
+  sizeStory: "স্টোরি",
+  sizeOg: "লিংক প্রিভিউ",
+  format: "ফরম্যাট",
+  preview: "প্রিভিউ",
+  preparing: "ছবি তৈরি হচ্ছে…",
+  downloadNow: "ডাউনলোড করুন",
+  exportFailTitle: "ছবিটা তৈরি করা গেল না",
+  exportFailBody: "ফোনের মেমোরি কম থাকলে এমন হতে পারে। আবার চেষ্টা করুন, অথবা ছোট মাপ বা JPEG বেছে নিন। আপনার বাছাই ঠিকই আছে।",
+  retry: "আবার চেষ্টা করুন",
+  photoPostTip: "ফেসবুকে ছবি হিসেবে পোস্ট করতে চাইলে ছবিটা নামিয়ে ফেসবুক অ্যাপ থেকে আপলোড করুন।",
+
+  consentTitle: "শেয়ার করার আগে দেখে নিন",
+  consentBody: "ফেসবুকে শেয়ার করতে হলে এই কার্ডটির একটি পাবলিক লিংক তৈরি হবে। লিংক যার কাছে থাকবে, সে-ই কার্ড আর খাবারের তালিকা দেখতে পাবে।",
+  consentWhat: "যা পাবলিক হবে",
+  consentWhat1: "নিচের কার্ড ও আপনার বাছাই করা খাবারের তালিকা",
+  consentWhat2: "আপনি চাইলে তবেই আপনার নাম",
+  consentNot: "আপনার অন্য অ্যালবাম বা ব্রাউজারের কোনো তথ্য পাবলিক হবে না।",
+  consentExpiry: (days: string) => `লিংকটি ${days} দিন পর নিজে থেকেই বন্ধ হয়ে যাবে। তার আগেও এই ব্রাউজার থেকে যেকোনো সময় বন্ধ করতে পারবেন।`,
+  showName: "কার্ডে আমার নাম দেখান",
+  agree: "ঠিক আছে, পাবলিক লিংক তৈরি করুন",
+  publishing: "লিংক তৈরি হচ্ছে…",
+  publishFail: "লিংক তৈরি করা গেল না। ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।",
+  shareReady: "আপনার পাবলিক লিংক তৈরি",
+  openFb: "ফেসবুকে পোস্ট করুন",
+  copyLink: "লিংক কপি করুন",
+  copyCaption: "ক্যাপশন কপি করুন",
+  copied: "কপি হয়েছে",
+  copyFail: "কপি করা গেল না। লেখাটি চেপে ধরে নিজে কপি করুন।",
+  nativeShare: "অন্য অ্যাপে শেয়ার করুন",
+  nativeUnsupported: "এই ব্রাউজারে সরাসরি শেয়ার করা যায় না। লিংক কপি করে যেখানে খুশি পেস্ট করুন।",
+  captionHelp: "ফেসবুক নিজে থেকে লেখা বসাতে দেয় না। ক্যাপশন কপি করে পোস্টে পেস্ট করুন।",
+  expiresOn: "লিংক চালু থাকবে",
+  revoke: "পাবলিক লিংক বন্ধ করুন",
+  revokeConfirm: "লিংকটি বন্ধ করলে আর কেউ এই কার্ড দেখতে পাবে না। ফেসবুকে আগে করা পোস্ট আপনাকেই মুছতে হবে।",
+  revokeYes: "হ্যাঁ, বন্ধ করুন",
+  revoked: "লিংক বন্ধ করা হয়েছে।",
+  revokeFail: "লিংক বন্ধ করা গেল না। আবার চেষ্টা করুন।",
+  publicLinks: "আপনার পাবলিক লিংক",
+  changedSince: "লিংক তৈরির পর অ্যালবাম বদলেছে। নতুন অ্যালবাম শেয়ার করতে নতুন লিংক বানান।",
+  newLink: "নতুন লিংক বানান",
+  caption: (plate: string, count: string, url: string) => `${plate}: ${count}! আপনার অ্যালবামে কী কী থাকবে? বানিয়ে দেখুন 👉 ${url}`,
+
+  rulesTitle: "খেতাব ও হিসাবের নিয়ম",
+  rulesIntro: "জীবনে চেখে দেখা খাবারের অ্যালবামে আমরা দেখাই তালিকার কতগুলো পদ আপনি খেয়েছেন, আর সেই অনুযায়ী একটা মজার খেতাব দিই। হিসাবটা এ রকম:",
+  rulesPercent: "শতাংশ = আপনার খাওয়া পদ ÷ ওই ক্যাটাগরির মোট পদ × ১০০। দশমিকের পর এক ঘর দেখানো হয় এবং কখনো বাড়িয়ে দেখানো হয় না, যেমন ৪২টির মধ্যে ১৮টি হলে ৪২.৮%। খেতাব ঠিক হয় পূর্ণসংখ্যা অংশ (৪২) দিয়ে।",
+  rulesDedupe: "সব ক্যাটাগরি মিলিয়ে যে হিসাব দেখানো হয়, সেখানে প্রতিটি খাবার একবারই গোনা হয়, খাবারটি যত ক্যাটাগরিতেই থাকুক। প্রতিটি ক্যাটাগরির নিজের হিসাব আলাদা থাকে।",
+  rulesCountries: "“আমি যেসব খাবার খেয়েছি” অ্যালবামের মোট স্কোর শুধু অ্যালবামে থাকা দেশগুলোর পদ নিয়ে হিসাব হয়। শুধু বাংলাদেশি খাবার থাকলে মোট বাংলাদেশি পদের মধ্যে; থাই খাবার যোগ করলে বাংলাদেশি ও থাই পদ মিলিয়ে; এভাবে যতগুলো দেশ, ততগুলো দেশের পদ মিলিয়ে।",
+  rulesChange: "তালিকায় নতুন খাবার যোগ হলে মোট সংখ্যা বাড়বে, তাই শতাংশ একটু বদলাতে পারে।",
+  rulesTable: "কত শতাংশে কোন খেতাব",
+  rulesFrom: "থেকে",
+  rulesNone: "একটি পদও বাছাই না করলে কোনো খেতাব নেই।",
+  rulesFav: "পছন্দের খাবার আর আজকের অ্যালবামে কোনো স্কোর নেই, শুধু পদের সংখ্যা দেখানো হয়।",
+  privacyTitle: "আপনার তথ্য",
+  privacyBody: "আপনার বাছাই শুধু এই ব্রাউজারেই জমা থাকে, আমাদের সার্ভারে যায় না। আপনি নিজে পাবলিক লিংক তৈরি করলে শুধু সেই কার্ডটি সার্ভারে রাখা হয়, আর নির্দিষ্ট দিন পর তা মুছে যায়।",
+
+  notFoundTitle: "পাতাটি খুঁজে পাওয়া গেল না",
+  notFoundBody: "ঠিকানাটা হয়তো ভুল। চলুন, নতুন একটা অ্যালবাম সাজাই।",
+  goneTitle: "এই অ্যালবামটি আর নেই",
+  goneBody: "লিংকটির মেয়াদ শেষ হয়ে গেছে, অথবা যিনি বানিয়েছিলেন তিনি এটি বন্ধ করে দিয়েছেন।",
+  goneCta: "আপনার নিজের অ্যালবামটা কেমন হবে? বানিয়ে দেখুন।",
+  publicBy: (name: string) => `${name}-এর খাবারের অ্যালবাম`,
+  publicInvite: "আপনার অ্যালবামে কী কী থাকবে?",
+  publicMadeOn: "তৈরি",
+  footerNote: "খাবারের ছবিগুলো আপাতত হাতে আঁকা নমুনা।",
+  rulesLink: "নিয়ম ও গোপনীয়তা",
+  home: "প্রথম পাতা",
+};
+
+type Dict = typeof bn;
+
+const en: Dict = {
+  brand: "My Food Album",
+  headline: "Your food story, in your album!",
+  tagline: "How many kinds of food have you tasted?",
+  cta: "Make my album",
+  langToggle: "বাংলা",
+  langToggleLabel: "Switch language to Bangla",
+  skip: "Skip to content",
+  draftBanner: "Draft preview: dish names and images have not been reviewed yet.",
+
+  homeIntro: "Build an album from your favourite foods, today's menu, or everything you have tasted in your life. Download the picture and show your friends. No account needed: make, download and share pictures as you like.",
+  sample: "Sample album",
+  sampleNote: "This is a sample. Your album will show the dishes you pick.",
+  chooseTitle: "Which album will you make?",
+  chooseSub: "Pick one. You can make the others later.",
+  howTitle: "An album in three steps",
+  how1: "Choose an album",
+  how2: "Tap the dishes",
+  how3: "Download or share",
+  demoTitle: "What it looks like",
+  demoOneCountry: "Foods I Have Eaten · Bangladeshi only",
+  demoSeveralCountries: "Foods I Have Eaten · several countries together",
+  moreSoon: "More categories are coming soon.",
+
+  tastedName: "Foods I Have Eaten",
+  tastedDesc: "Tick everything you have ever eaten and see, in one picture, how many dishes you have tried from each country.",
+  totalScore: "Total score",
+  byCountry: "By country",
+  countryAlbums: "Country albums",
+  countryAlbumsHelp: "Make a separate album for each country, with that country's own score and look.",
+  makeCountryAlbum: "Make album",
+  noCountryDishes: "No dishes yet",
+  pickCountryDishes: "Pick dishes",
+  cuisineFilter: "Country cuisine",
+  profileTitle: "Maker",
+  profileOpen: "Open Imran Ruhul's profile",
+  favName: "My Favorite Food",
+  favDesc: "Your all-time favourites in one album.",
+  favHint: "Any dish from home or abroad, as many as you like ♥",
+  specialName: "Today's Special",
+  specialDesc: "What did you eat today? Put it in an album.",
+  partyName: "Today's Party",
+  partyDesc: "The menu of a feast, wedding or celebration.",
+  treatName: "Today's Treat",
+  treatDesc: "Snacks, sweets and tea-time bites.",
+  todayGroup: "Today's albums",
+  todayGroupSub: "Each day gets its own draft.",
+  lifetimeGroup: "Your lifetime of food",
+  lifetimeGroupSub: "Tick every dish you have eaten and see how much of the list you have covered.",
+  moreAlbums: "More albums",
+  foreignGroup: "Food from other countries",
+  foreignGroupSub: "Each country has its own album, with its flag and its own look. Pick a country whose food you have tasted.",
+  start: "Start",
+  continue: "Continue",
+  selectedSoFar: "selected",
+  earlierDrafts: "Drafts from earlier days",
+  open: "Open",
+
+  searchPlaceholder: "Search dishes, e.g. kacchi",
+  searchLabel: "Search dishes",
+  clearSearch: "Clear search",
+  all: "All",
+  familiar: "Familiar dishes",
+  allDishes: "All dishes",
+  results: "Search results",
+  noResultsTitle: "Nothing found by that name",
+  noResultsBody: "Try a different spelling. You can search in Bangla or English.",
+  noResultsBack: "Show all dishes",
+  viewPlate: "View my album",
+  selectedCount: "selected",
+  added: "added to the album",
+  removed: "removed from the album",
+  total: "Total",
+  selected: "Selected",
+  notSelected: "Not selected",
+  remove: "Remove",
+  close: "Close",
+  yourPlate: "Your album",
+  emptyPlateTitle: "Your album is empty",
+  emptyPlateBody: "Tap a dish you like and it goes straight into the album.",
+  emptyPlateShort: "Tap a dish",
+  pickDishes: "Pick dishes",
+  seeResult: "See result",
+  reset: "Clear all and start over",
+  resetConfirm: "This clears every selection in this album. Clear it?",
+  resetYes: "Yes, clear",
+  cancel: "Cancel",
+  back: "Back",
+  tastedHint: "Tap every dish you have eaten at least once.",
+
+  resultTitle: "Your album is ready!",
+  fullList: "Everything in the album",
+  editPlate: "Change dishes",
+  download: "Download image",
+  shareFb: "Share on Facebook",
+  nameLabel: "Your name (optional)",
+  namePlaceholder: "e.g. Imran",
+  nameLabel2: "Whose name goes on the picture?",
+  nameHelp: "With a name, the picture is headed like “Imran's Food Album”. Without one it says “My Food Album”. Showing the name on a public card needs separate permission.",
+  completion: "How much of the list",
+  bySubcategory: "By type",
+  overall: "Across all categories",
+  overallNote: "A dish that sits in several categories is counted once here.",
+  yourTitle: "Your title",
+  titleRulesLink: "How are titles decided?",
+  privateNote: "This page exists only in your browser. Nobody can see it unless you share it.",
+  occasionOn: "Date",
+
+  exportTitle: "Download image",
+  size: "Size",
+  sizeSquare: "Square",
+  sizePortrait: "Portrait",
+  sizeStory: "Story",
+  sizeOg: "Link preview",
+  format: "Format",
+  preview: "Preview",
+  preparing: "Preparing image…",
+  downloadNow: "Download",
+  exportFailTitle: "The image could not be made",
+  exportFailBody: "This can happen when the phone is low on memory. Try again, or pick a smaller size or JPEG. Your selections are safe.",
+  retry: "Try again",
+  photoPostTip: "To post it as a photo, download the image and upload it from the Facebook app.",
+
+  consentTitle: "Check before you share",
+  consentBody: "Sharing on Facebook creates a public link for this card. Anyone with the link can see the card and the dish list.",
+  consentWhat: "What becomes public",
+  consentWhat1: "The card below and your list of selected dishes",
+  consentWhat2: "Your name, only if you choose to show it",
+  consentNot: "Your other albums and anything else in your browser stay private.",
+  consentExpiry: (days: string) => `The link closes by itself after ${days} days. You can close it earlier from this browser at any time.`,
+  showName: "Show my name on the card",
+  agree: "OK, create the public link",
+  publishing: "Creating link…",
+  publishFail: "The link could not be created. Check your connection and try again.",
+  shareReady: "Your public link is ready",
+  openFb: "Post on Facebook",
+  copyLink: "Copy link",
+  copyCaption: "Copy caption",
+  copied: "Copied",
+  copyFail: "Could not copy. Press and hold the text to copy it yourself.",
+  nativeShare: "Share to another app",
+  nativeUnsupported: "This browser cannot share directly. Copy the link and paste it anywhere.",
+  captionHelp: "Facebook does not allow sites to fill in post text. Copy the caption and paste it into your post.",
+  expiresOn: "Link stays live until",
+  revoke: "Close the public link",
+  revokeConfirm: "Once closed, nobody can see this card. Posts already on Facebook have to be deleted by you.",
+  revokeYes: "Yes, close it",
+  revoked: "The link has been closed.",
+  revokeFail: "The link could not be closed. Please try again.",
+  publicLinks: "Your public link",
+  changedSince: "The album has changed since this link was made. Create a new link to share the new album.",
+  newLink: "Create a new link",
+  caption: (plate: string, count: string, url: string) => `${plate}: ${count}! What would be in your album? Make yours 👉 ${url}`,
+
+  rulesTitle: "Titles and scoring rules",
+  rulesIntro: "On lifetime-tasted albums we show how many dishes on the list you have eaten, and give a playful title to match. Here is the arithmetic:",
+  rulesPercent: "Percentage = dishes you have tasted ÷ dishes in that category × 100, shown to one decimal place and never rounded up. For example, 18 of 42 is 42.8%. Titles use the whole-number part (42).",
+  rulesDedupe: "In the score across all categories, every dish is counted once, however many categories it belongs to. Each category keeps its own separate completion.",
+  rulesCountries: "The total score of \"Foods I Have Eaten\" counts only the countries in your album. With Bangladeshi dishes alone it is out of all Bangladeshi dishes; add Thai dishes and it is out of the Bangladeshi and Thai dishes together; and so on for every country you add.",
+  rulesChange: "When new dishes join the list the total grows, so your percentage may shift a little.",
+  rulesTable: "Which percentage earns which title",
+  rulesFrom: "from",
+  rulesNone: "With no dishes selected there is no title.",
+  rulesFav: "Favourite and Today albums have no score, only a dish count.",
+  privacyTitle: "Your data",
+  privacyBody: "Your selections are stored only in this browser and are not sent to our server. If you create a public link, only that card is kept on the server, and it is deleted after a set number of days.",
+
+  notFoundTitle: "Page not found",
+  notFoundBody: "The address may be wrong. Let's make a new album instead.",
+  goneTitle: "This album is no longer here",
+  goneBody: "The link has expired, or the person who made it has closed it.",
+  goneCta: "What would your own album look like? Make one.",
+  publicBy: (name: string) => `${name}'s Food Album`,
+  publicInvite: "What would be in your album?",
+  publicMadeOn: "Made on",
+  footerNote: "Dish pictures are hand-drawn placeholders for now.",
+  rulesLink: "Rules & privacy",
+  home: "Home",
+};
+
+export const STRINGS: Record<Lang, Dict> = { bn, en };
+export type Strings = Dict;
+
+import type { PlateSpec } from "./catalog";
+
+/** Name of a plate in the given language. */
+export function plateName(plate: PlateSpec, lang: Lang): string {
+  const t = STRINGS[lang];
+  if (plate.kind === "favorites") return t.favName;
+  if (plate.kind === "occasion") return plate.variant === "special" ? t.specialName : plate.variant === "party" ? t.partyName : t.treatName;
+  if (plate.kind === "passport") return t.tastedName;
+  return lang === "bn" ? plate.category.bn : plate.category.en;
+}
+export function plateDesc(plate: PlateSpec, lang: Lang): string {
+  const t = STRINGS[lang];
+  if (plate.kind === "favorites") return t.favDesc;
+  if (plate.kind === "occasion") return plate.variant === "special" ? t.specialDesc : plate.variant === "party" ? t.partyDesc : t.treatDesc;
+  if (plate.kind === "passport") return t.tastedDesc;
+  return lang === "bn" ? plate.category.blurbBn : plate.category.blurbEn;
+}
